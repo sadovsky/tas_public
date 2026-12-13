@@ -12,7 +12,6 @@ the category, time, timing rule, comparison and how to verify it.
 
 | Game | Category | Time | Frames | Compared to |
 |---|---|---|---|---|
-| [Crystal Mines](nes/crystal-mines/) | any% | 1:00.07 | 3,610 | none published |
 | [Palamedes](nes/palamedes/) | Tournament mode, 3 SET | 5:25.08 | 19,537 | [submission #5104](https://tasvideos.org/5104S) (rejected), 23,232 frames: 3,695 faster |
 | [Dash Galaxy in the Alien Asylum](nes/dash-galaxy/) | any% (baseline, no level select) | 6:07.86 | 22,108 | [publication 4254M](https://tasvideos.org/4254M), 22,133 frames: 25 faster |
 | [Hollywood Squares](nes/hollywood-squares/) | baseline (one player vs. the computer, win the car) | 0:50.70 | 3,047 | [publication 4915M](https://tasvideos.org/4915M), 3,275 frames: 228 faster |
@@ -28,6 +27,8 @@ Runs that use a debug menu, level select or cheat code the game itself offers, e
 | [The Rocketeer](nes/rocketeer/) | 0:25.62 | 1,540 | none published |
 | [Menace Beach](nes/menace-beach/) | 0:03.13 | 188 | none published (no run of this game in any category) |
 | [Vice: Project Doom](nes/vice-project-doom/) | 0:00.32 | 19 | none published |
+| [Zombie Nation](nes/zombie-nation/) | 0:09.52 | 572 | none published (uses 25 console resets) |
+| [Crystal Mines](nes/crystal-mines/) | 1:00.07 | 3,610 | none published (title code, then the last level at once) |
 
 Times count frames from power-on at the NES rate (60.0988 fps). ROMs are
 not included.

@@ -1,6 +1,13 @@
-# Crystal Mines – any% in 1:00.07 (3,610 frames)
+# Crystal Mines – debug code in 1:00.07 (3,610 frames)
 
 A tool-assisted speedrun made by AI agents (Claude) under human direction.
+
+**Category: debug code.** The run enters the game's hidden title-screen code,
+which turns on a debug level select; on the first level intro, B then wraps
+the level from 1 straight to 100, the last level. Without the code the level
+intro only allows steps of 5 up to level 81. TASVideos does not accept runs
+built on a debug code, so this is listed in our debug-code category. A
+code-free run (from level 81 at best) would be a separate, longer category.
 
 **How:** The agents disassembled the ROM with R.O.B., an annotated 6502
 disassembler ([github.com/sadovsky/rob](https://github.com/sadovsky/rob)), and
