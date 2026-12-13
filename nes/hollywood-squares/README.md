@@ -10,7 +10,7 @@ person.
 
 **Timing:** power-on to the key press that decides the car, the same end point as the publication. hollywood-squares-full.bk2 (3,454 frames) goes on to turn the key: "You have won the Car !!".
 
-**Compared to:** TASVideos publication #4915, 0:54.49 (3,275 frames): 54 frames faster.
+**Compared to:** [TASVideos publication 4915M](https://tasvideos.org/4915M), 0:54.49 (3,275 frames): 54 frames faster.
 
 **Verify it:** BizHawk 2.11.1 (checked), QuickNes core, default settings,
 power-on start · ROM: Hollywood Squares (USA), SHA-1 6E4DF921A752FCBB7F3C44064E94BEF6F945E05E (as BizHawk shows it) ·

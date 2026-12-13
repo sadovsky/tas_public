@@ -12,11 +12,11 @@ the category, time, timing rule, comparison and how to verify it.
 
 | Game | Category | Time | Frames | Compared to |
 |---|---|---|---|---|
-| [Crystal Mines](nes/crystal-mines/) | any% | 1:22.73 | 4,972 | none published (TASVideos has no submission for this game) |
-| [Palamedes](nes/palamedes/) | Tournament mode, 3 SET | 5:25.08 | 19,537 | TASVideos submission #5104 (rejected, 2016), 6 |
-| [Dash Galaxy in the Alien Asylum](nes/dash-galaxy/) | any% (baseline, no level select) | 6:07.93 | 22,112 | TASVideos publication 4254M by tormented, 6 |
-| [Hollywood Squares](nes/hollywood-squares/) | baseline (one player vs. the computer, win the car) | 0:53.60 | 3,221 | TASVideos publication #4915, 0 |
-| [Zombie Nation](nes/zombie-nation/) | any% (no resets, no debug menu) | 17:32.63 | 63,262 | none published (TASVideos has no submission for any version) |
+| [Crystal Mines](nes/crystal-mines/) | any% | 1:22.73 | 4,972 | none published |
+| [Palamedes](nes/palamedes/) | Tournament mode, 3 SET | 5:25.08 | 19,537 | [submission #5104](https://tasvideos.org/5104S) (rejected), 23,232 frames: 3,695 faster |
+| [Dash Galaxy in the Alien Asylum](nes/dash-galaxy/) | any% (baseline, no level select) | 6:07.93 | 22,112 | [publication 4254M](https://tasvideos.org/4254M), 22,133 frames: 21 faster |
+| [Hollywood Squares](nes/hollywood-squares/) | baseline (one player vs. the computer, win the car) | 0:53.60 | 3,221 | [publication 4915M](https://tasvideos.org/4915M), 3,275 frames: 54 faster |
+| [Zombie Nation](nes/zombie-nation/) | any% (no resets, no debug menu) | 17:32.63 | 63,262 | none published |
 
 Times count frames from power-on at the NES rate (60.0988 fps). ROMs are
 not included.

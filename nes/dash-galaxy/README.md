@@ -10,7 +10,7 @@ person.
 
 **Timing:** power-on to the last input.
 
-**Compared to:** TASVideos publication 4254M by tormented, 6:08.28 (22,133 frames): 21 frames faster.
+**Compared to:** [TASVideos publication 4254M](https://tasvideos.org/4254M) by tormented, 6:08.28 (22,133 frames): 21 frames faster.
 
 **Verify it:** BizHawk 2.11.1 (checked), QuickNes core, default settings,
 power-on start · ROM: Dash Galaxy in the Alien Asylum (USA), SHA-1 A0A70EEF5948F05236099A14AEB1657B43F90624 (as BizHawk shows it) ·
