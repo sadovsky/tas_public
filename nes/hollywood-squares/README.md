@@ -1,4 +1,4 @@
-# Hollywood Squares – baseline (one player vs. the computer, win the car) in 0:53.60 (3,221 frames)
+# Hollywood Squares – baseline (one player vs. the computer, win the car) in 0:50.70 (3,047 frames)
 
 A tool-assisted speedrun made by AI agents (Claude) under human direction.
 
@@ -8,9 +8,9 @@ read the game's code to understand the random number routine and when the comput
 search programs to find the inputs. No inputs were played or entered by a
 person.
 
-**Timing:** power-on to the key press that decides the car, the same end point as the publication. hollywood-squares-full.bk2 (3,454 frames) goes on to turn the key: "You have won the Car !!".
+**Timing:** power-on to the key press that decides the car, the same end point as the publication. hollywood-squares-full.bk2 (3,280 frames) goes on to turn the key: "You have won the Car !!".
 
-**Compared to:** [TASVideos publication 4915M](https://tasvideos.org/4915M), 0:54.49 (3,275 frames): 54 frames faster.
+**Compared to:** [TASVideos publication 4915M](https://tasvideos.org/4915M), 0:54.49 (3,275 frames): 228 frames faster.
 
 **Verify it:** BizHawk 2.11.1 (checked), QuickNes core, default settings,
 power-on start · ROM: Hollywood Squares (USA), SHA-1 6E4DF921A752FCBB7F3C44064E94BEF6F945E05E (as BizHawk shows it) ·
