@@ -25,6 +25,7 @@ Runs that use a debug menu, level select or cheat code the game itself offers, e
 | Game | Time | Frames | Compared to |
 |---|---|---|---|
 | [Ghoul School](nes/ghoul-school/) | 0:03.51 | 211 | [submission 3533S](https://tasvideos.org/3533S) (rejected), same inputs, 213 frames on FCEUX |
+| [The Rocketeer](nes/rocketeer/) | 0:25.62 | 1,540 | none published |
 
 Times count frames from power-on at the NES rate (60.0988 fps). ROMs are
 not included.
