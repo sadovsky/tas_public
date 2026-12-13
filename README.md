@@ -29,7 +29,7 @@ Runs that use a debug menu, level select or cheat code the game itself offers, e
 | [Raid 2020](nes/raid-2020/) | 0:01.71 | 103 | none published (no run of this game in any category) |
 | [Vice: Project Doom](nes/vice-project-doom/) | 0:00.32 | 19 | none published |
 | [Zombie Nation](nes/zombie-nation/) | 0:09.52 | 572 | none published (uses 25 console resets) |
-| [Crystal Mines](nes/crystal-mines/) | 1:00.07 | 3,610 | none published (title code, then the last level at once) |
+| [Crystal Mines](nes/crystal-mines/) | 0:57.80 | 3,474 | none published (title code, then the last level at once) |
 
 Times count frames from power-on at the NES rate (60.0988 fps). ROMs are
 not included.
