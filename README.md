@@ -29,6 +29,7 @@ Runs that use a debug menu, level select or cheat code the game itself offers, e
 | [Raid 2020](nes/raid-2020/) | 0:01.71 | 103 | none published (no run of this game in any category) |
 | [Vice: Project Doom](nes/vice-project-doom/) | 0:00.32 | 19 | none published |
 | [Commando](nes/commando/) | 2:13.35 | 8,014 | none published (the final area is played) |
+| [Destination Earthstar](nes/destination-earthstar/) | 1:43.38 | 6,213 | none published (no run of this game in any category) |
 | [Zombie Nation](nes/zombie-nation/) | 0:09.52 | 572 | none published (uses 25 console resets) |
 | [Crystal Mines](nes/crystal-mines/) | 0:55.54 | 3,338 | none published (title code, then the last level at once) |
 
