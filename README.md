@@ -14,7 +14,7 @@ the category, time, timing rule, comparison and how to verify it.
 |---|---|---|---|---|
 | [Crystal Mines](nes/crystal-mines/) | any% | 1:00.07 | 3,610 | none published |
 | [Palamedes](nes/palamedes/) | Tournament mode, 3 SET | 5:25.08 | 19,537 | [submission #5104](https://tasvideos.org/5104S) (rejected), 23,232 frames: 3,695 faster |
-| [Dash Galaxy in the Alien Asylum](nes/dash-galaxy/) | any% (baseline, no level select) | 6:07.93 | 22,112 | [publication 4254M](https://tasvideos.org/4254M), 22,133 frames: 21 faster |
+| [Dash Galaxy in the Alien Asylum](nes/dash-galaxy/) | any% (baseline, no level select) | 6:07.86 | 22,108 | [publication 4254M](https://tasvideos.org/4254M), 22,133 frames: 25 faster |
 | [Hollywood Squares](nes/hollywood-squares/) | baseline (one player vs. the computer, win the car) | 0:53.60 | 3,221 | [publication 4915M](https://tasvideos.org/4915M), 3,275 frames: 54 faster |
 | [Zombie Nation](nes/zombie-nation/) | any% (no resets, no debug menu) | 17:32.63 | 63,262 | none published |
 
