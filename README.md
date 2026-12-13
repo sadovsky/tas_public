@@ -26,6 +26,7 @@ Runs that use a debug menu, level select or cheat code the game itself offers, e
 | [Ghoul School](nes/ghoul-school/) | 0:03.51 | 211 | [submission 3533S](https://tasvideos.org/3533S) (rejected), same inputs, 213 frames on FCEUX |
 | [The Rocketeer](nes/rocketeer/) | 0:25.62 | 1,540 | none published |
 | [Menace Beach](nes/menace-beach/) | 0:03.13 | 188 | none published (no run of this game in any category) |
+| [Raid 2020](nes/raid-2020/) | 0:01.71 | 103 | none published (no run of this game in any category) |
 | [Vice: Project Doom](nes/vice-project-doom/) | 0:00.32 | 19 | none published |
 | [Zombie Nation](nes/zombie-nation/) | 0:09.52 | 572 | none published (uses 25 console resets) |
 | [Crystal Mines](nes/crystal-mines/) | 1:00.07 | 3,610 | none published (title code, then the last level at once) |
