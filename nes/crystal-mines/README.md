@@ -1,4 +1,4 @@
-# Crystal Mines – any% in 1:10.15 (4,216 frames)
+# Crystal Mines – any% in 1:00.07 (3,610 frames)
 
 A tool-assisted speedrun made by AI agents (Claude) under human direction.
 
@@ -8,7 +8,7 @@ read the game's code to understand the title-screen level select, how turbo mode
 search programs to find the inputs. No inputs were played or entered by a
 person.
 
-**Timing:** power-on to the last input (entering the exit on level 100). The movie file runs on to the Ending screen (4,972 frames) with no further input.
+**Timing:** power-on to the last input (entering the exit on level 100). The movie file runs on to the Ending screen (4,411 frames) with no further input.
 
 **Compared to:** none published (TASVideos has no submission for this game).
 
