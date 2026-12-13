@@ -18,5 +18,13 @@ the category, time, timing rule, comparison and how to verify it.
 | [Hollywood Squares](nes/hollywood-squares/) | baseline (one player vs. the computer, win the car) | 0:53.60 | 3,221 | [publication 4915M](https://tasvideos.org/4915M), 3,275 frames: 54 faster |
 | [Zombie Nation](nes/zombie-nation/) | any% (no resets, no debug menu) | 17:32.63 | 63,262 | none published |
 
+## Debug code category
+
+Runs that use a debug menu, level select or cheat code the game itself offers, entered on the controller (no Game Genie or RAM edits). TASVideos does not publish this category; they are here to show what the games hide.
+
+| Game | Time | Frames | Compared to |
+|---|---|---|---|
+| [Ghoul School](nes/ghoul-school/) | 0:03.51 | 211 | [submission 3533S](https://tasvideos.org/3533S) (rejected), same inputs, 213 frames on FCEUX |
+
 Times count frames from power-on at the NES rate (60.0988 fps). ROMs are
 not included.
