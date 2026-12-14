@@ -8,6 +8,72 @@ read the game's code to understand energy, boss hit points and how the bosses' p
 search programs to find the inputs. No inputs were played or entered by a
 person.
 
+## How the run works
+
+1. **Boot (frames 0-632).**
+   - The copyright screen can't be skipped: play reaches the intro at frame
+     276 whatever is pressed.
+   - The intro skips on any held button, and Start works on the title. The
+     map takes Start only after its own wait.
+   - A breadth-first search over {nothing, A, Start}, merging equal RAM
+     states, found the map at frame 459 and the first play frame at 632.
+   - Round I is the default cursor. Only the first round is chosen: after
+     each boss, `L_ee17` picks the next uncleared round in the order I, II,
+     III, IV, then the final area. All rounds are played either way, so
+     picking another start would only cost cursor frames.
+2. **The scrolling areas (seven of them, about 49,800 frames).**
+   - `Scroll_Advance` ($e1d8) adds `Scroll_Speed` ($93) = 8 (half a pixel)
+     every frame until the scroll ($77) reaches $f0. Then `AreaEnd_Timer`
+     ($98) runs 200 frames.
+   - The speed comes from a table and nothing the player does changes it, so
+     each area is fixed at 7,674 frames (7,168 for the three that start
+     further in). No lag frames were seen.
+   - In these areas the run only has to survive. A beam search (`bot.py`)
+     holds one action for several frames, merges lines with equal RAM, keeps
+     lines spread over screen positions, and scores scroll, `Energy` ($17)
+     and distance from the left edge (X below $15 means crushed).
+   - B held fires automatically: `$37` = $40 masks held B into the fire
+     bits. Shots are limited to one per channel, two channels, every 13
+     frames.
+   - Energy carries over between areas; it is only refilled at a new game or
+     a continue.
+   - The random number ($c8/$c9) steps once per game frame. Enemies
+     therefore follow the frame count, and each segment was searched on top
+     of the ones before it.
+3. **Bosses.** EASY (the default) gives bosses 30 hit points instead of 40.
+   - **Boss 1, the Statue of Liberty** (frames 16,527-17,346): it counts
+     shots that reach its outline in $7c and needs 121. At 2 shots per 13
+     frames that is at least ~790 frames; the run takes 819.
+     - Touching it halves energy every frame. That never kills, but it would
+       start Round II at 0 energy, so the search stays off it.
+   - **Boss 2** (frames 33,714-33,952): each hit takes one off
+     `Scroll_Speed` ($93), which holds a boss's hit points in boss areas.
+   - After a boss dies, `AreaEnd_Timer` counts 20 steps, one every 16 frames
+     when an explosion slot is free: about 320 frames that can't be cut. The
+     round-clear screen then takes any held button.
+4. **Round III's last area (frames 49,286-54,067).**
+   - Area $18 runs its own speed script, which ends in a back-and-forth loop
+     and never reaches the end of the scroll.
+   - The area ends only when one of its actors is in state $86, which sets
+     `Scroll_Speed` to 0 (`$eccb`). The $86 comes from the area's boss actor
+     (state $c2, 50 hit points in $03b5,X).
+   - A shot takes 1 hit point. While the head's centre is within 16 px of
+     the actor, it loses 1 hit point every frame (`$aa9f`), and the head
+     loses 4 energy a frame.
+   - So the run rams it: it appears around frame 53,410 and dies at 53,801.
+     The first run shot it instead, which was about 830 frames slower.
+   - The search kept energy at 40 or more (42 left), so the Round IV boss
+     could be fought safely. A lower floor (15) was faster here but slower
+     overall.
+5. **Boss 4** (frames 61,598-62,163): it ends when its four parts
+   ($05a8-$05ab) have all been destroyed. Boss searches score damage, then
+   energy, then points. Seeds gave between 954 and 2,119 frames; the run
+   uses the best, and finishes with 4 energy.
+6. **Final boss** (frames 62,632-62,885): 30 hit points in $93 again. With
+   4 energy, any hit could kill, so the search avoids nearly all damage.
+   - `Stages_Cleared` ($0113) reaches $1f, and the ending starts at frame
+     63,261. The last input is frame 63,262.
+
 **Timing:** power-on to the last input; the ending follows.
 
 **Compared to:** none published (TASVideos has no submission for any version).
