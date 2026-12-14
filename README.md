@@ -40,6 +40,7 @@ Runs that use a debug menu, level select or cheat code the game itself offers, e
 | [Rollerblade Racer](nes/rollerblade-racer/) | 0:10.15 | 610 | [4211M](https://tasvideos.org/4211M) is 15,308 (normal run); lowest-score ending |
 | [Zombie Nation](nes/zombie-nation/) | 0:09.52 | 572 | none published (uses 25 console resets) |
 | [Crystal Mines](nes/crystal-mines/) | 0:55.54 | 3,338 | none published (title code, then the last level at once) |
+| [Moon Ranger](nes/moon-ranger/) | 0:20.17 | 1,212 | none published (no run of this game in any category); skips, then loses 3 lives for the game-over-to-ending skip |
 
 Times count frames from power-on at the NES rate (60.0988 fps). ROMs are
 not included.
