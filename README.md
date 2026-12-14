@@ -37,6 +37,7 @@ Runs that use a debug menu, level select or cheat code the game itself offers, e
 | [Shockwave](nes/shockwave/) | 0:02.66 | 160 | none published (no run of this game in any category) |
 | [Castle of Deceit](nes/castle-of-deceit/) | 0:00.93 | 56 | none published (no run of this game in any category); needs the header-fixed ROM |
 | [King Neptune's Adventure](nes/king-neptunes-adventure/) | 0:00.25 | 15 | none published (no run of this game in any category) |
+| [Rollerblade Racer](nes/rollerblade-racer/) | 0:10.15 | 610 | [4211M](https://tasvideos.org/4211M) is 15,308 (normal run); lowest-score ending |
 | [Zombie Nation](nes/zombie-nation/) | 0:09.52 | 572 | none published (uses 25 console resets) |
 | [Crystal Mines](nes/crystal-mines/) | 0:55.54 | 3,338 | none published (title code, then the last level at once) |
 
