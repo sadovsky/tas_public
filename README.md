@@ -12,7 +12,7 @@ the category, time, timing rule, comparison and how to verify it.
 
 | Game | Category | Time | Frames | Compared to |
 |---|---|---|---|---|
-| [Palamedes](nes/palamedes/) | Tournament mode, 3 SET | 5:12.54 | 18,783 | [submission #5104](https://tasvideos.org/5104S) (rejected), 23,232 frames: 4,449 faster |
+| [Palamedes](nes/palamedes/) | Tournament mode, 3 SET | 5:12.44 | 18,777 | [submission #5104](https://tasvideos.org/5104S) (rejected), 23,232 frames: 4,455 faster |
 | [Dash Galaxy in the Alien Asylum](nes/dash-galaxy/) | any% (baseline, no level select) | 6:07.35 | 22,077 | [publication 4254M](https://tasvideos.org/4254M), 22,133 frames: 56 faster |
 | [Hollywood Squares](nes/hollywood-squares/) | baseline (one player vs. the computer, win the car) | 0:50.70 | 3,047 | [publication 4915M](https://tasvideos.org/4915M), 3,275 frames: 228 faster |
 | [Zombie Nation](nes/zombie-nation/) | any% (no resets, no debug menu) | 17:32.63 | 63,262 | none published |
