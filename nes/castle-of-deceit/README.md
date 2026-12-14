@@ -16,6 +16,25 @@ scenes with nine skips to the closing text: "...Well done! Well played!
 Congratulations". None of the 24 levels is played. No inputs were played or
 entered by a person.
 
+## How the run works
+
+It uses the same Color Dreams tester code and scene-skip trick as the
+Robodemons and Raid 2020 runs:
+
+1. **Start on the title (frame 8)** opens the story text: Level_Request
+   ($0500) = $80. Frame 7 is too early; the title ignores it.
+2. **The tester code (frame 15).** B pressed while pad 1 holds exactly
+   A+B+Up and pad 2 holds Up sets `Debug_Enabled` ($05cf). It works during
+   text scenes, so there is no level to wait for. That is why the movie uses
+   both controllers.
+3. **B+Select, nine times (frames 16-56, one every 5 frames).**
+   - With Debug_Enabled set, `Pad_Select` ($fd84) requests Level ($0501) +
+     1. Text scenes are numbered $80 and up, so the presses step $81 to $88
+     (the castle titles) and land on **$89, the ending text**.
+   - Each press goes in as soon as the previous scene has loaded.
+4. The ending text is on screen in full at frame 62. None of the 24 levels
+   is played.
+
 **Timing:** power-on to the last input (frame 56). The ending text is on
 screen in full from frame 62.
 

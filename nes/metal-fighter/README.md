@@ -19,6 +19,32 @@ dodges to take the boss's 128 HP without losing a life. The ending plays on
 its own, ending with the credits "PROGRAMMER : YEH / DIRECTOR : JEAN /
 PATTERN BY : BON". No inputs were played or entered by a person.
 
+## How the run works
+
+1. **Stage select (frames 5-15).** Each Select on the title adds 1 to
+   `Stage` ($16) (`TitleSelect`, $83c5), with nothing shown on screen. Six
+   presses, every other frame because each must be a new press, choose
+   stage 7.
+2. **Start+Select on one frame (frame 17): straight to the boss.**
+   - The title runs its Start handler first ($a99d → $aae6), which sets
+     `TitleMode` ($bd) to 0 to begin play.
+   - It then calls `TitleSelect`, which checks TitleMode: on the title it
+     adds 1 to Stage, but with TitleMode 0 it runs `BossStart`.
+   - So pressing both on the same frame starts the game in stage 7's boss
+     scene. That skips the stage's 119 seconds of scrolling and its guardian
+     rooms.
+3. **The boss fight (frames 151-684).** The stage 7 boss has 128 hit points
+   (`BossHP`, $04f0); a shot from B does 2.
+   - A beam search (`boss.py`) tried each direction every 2 frames, with B
+     pressed on every other frame so that each shot is a new press.
+   - Lines that lost a life were dropped; the rest were ranked by damage,
+     then hearts left.
+   - The last shot (frame 684) takes the boss below 0 with no hearts left
+     but no life lost.
+4. **The ending.** `StageAdvance` moves Stage to 7, which sets
+   `EndingState` ($058c). The explosion, the logo and the staff credits play
+   with no input.
+
 **Timing:** power-on to the last input (frame 684), the shot that destroys the
 boss. The credits are on screen by frame 2,684.
 

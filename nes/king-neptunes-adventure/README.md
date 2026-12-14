@@ -17,6 +17,25 @@ Neptune found the Orb of Goodness. And all became right again." Each of the
 three inputs is on the earliest frame the game accepts it. No inputs were
 played or entered by a person.
 
+## How the run works
+
+The same Color Dreams tester code as Castle of Deceit and Robodemons, with
+the shortest possible skip:
+
+1. **Start on the title (frame 8)** opens the story text: Level_Request
+   ($0500) = $80.
+2. **The tester code (frame 14).** B pressed while pad 1 holds exactly
+   A+B+Up and pad 2 holds Up sets `Debug_Enabled` ($05cf).
+   - The game takes it in any scene but the title.
+   - The code needs exactly A+B+Up held on pad 1, so it can't share a frame
+     with Start or with B+Select.
+3. **B+Select once (frame 15).** `Pad_Select` ($fcf6) requests Level
+   ($0501) + 1. In this game the scene after the story ($80) is **$81, the
+   ending text**, so one press is enough.
+4. The ending text ("AND KING NEPTUNE FOUND THE ORB OF GOODNESS...") is on
+   screen in full at frame 19. Every press is at the earliest frame the game
+   takes it.
+
 **Timing:** power-on to the last input (frame 15). The ending text is on
 screen in full from frame 19.
 

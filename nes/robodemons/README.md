@@ -16,6 +16,27 @@ to the text that follows the final boss: "And thus the demon Kull was
 destroyed and his condemned souls were freed from Hell." No level is
 played. No inputs were played or entered by a person.
 
+## How the run works
+
+1. **Start on the title (frame 8)** asks for a new game: Level_Request
+   ($0500) = $80, the story text.
+2. **The tester code (frame 17).** B pressed while pad 1 holds exactly
+   A+B+Up ($c8) and pad 2 holds Up ($08) makes `Pad_B` set `Debug_Enabled`
+   ($05cf) to $ff.
+   - The game takes it in any scene but the title, so the run enters it
+     during the story text instead of waiting for a level to load.
+   - That is why the movie uses both controllers.
+3. **B+Select, eight times (frames 18-54).**
+   - With Debug_Enabled set, `Pad_Select` ($fd99) sets Level_Request to
+     Level ($0501) + 1. It wraps only at $0f and $8b.
+   - Text scenes are numbered $80 and up, so the same "next level" also
+     steps through them: $81 to $87 are the gate titles, and **$88 is the
+     ending text**, normally shown after King Kull falls in level 14.
+   - Each press goes in as soon as the previous scene has loaded (one every
+     5 or 6 frames). A press during a load is dropped.
+4. The ending text ("AND THUS THE DEMON KULL WAS DESTROYED...") is on screen
+   in full at frame 59. None of the 14 levels is played.
+
 **Timing:** power-on to the last input (frame 54). The ending text is on
 screen in full from frame 59.
 
