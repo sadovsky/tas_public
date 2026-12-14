@@ -15,6 +15,27 @@ number to the cutscene after the final fight, and A plays it; the staff
 credits follow. Each press is at the earliest frame the game accepts it.
 No inputs were played or entered by a person.
 
+## How the run works
+
+1. **A held as the game starts (frame 2).** `Reset` ($e39e) reads both pads
+   once, and if A is held it sets bit 0 of `DebugFlags` ($93). Frame 2 is
+   the first frame on which Reset reads the pads.
+2. **B on pad 2 (frame 5).** In debug mode `Debug_CheckPad2` ($e4c2) runs
+   on every main-loop pass. A new B on pad 2 sets `GameMode` to $0d, the
+   scene select. That is why the movie uses both controllers.
+3. **The scene select (frames 8-19).** `Mode_DebugSceneSelect` ($e4e6):
+   Down and Up on pad 1 step `Scene` ($92) through 0-$15 with wrap-around,
+   and A starts that cutscene.
+   - On its first frame the select stores whatever the X register holds as
+     Scene.
+   - The search tried a first press on each early frame. A Down on frame 8
+     leaves Scene at $15.
+   - Five more Downs, every other frame because each must be a new press,
+     step $15 → $10 (frames 10-18).
+4. **A (frame 19)** plays cutscene $10, the villain's last words after the
+   final fight. Its next scene is $11, the staff credits. Cutscenes from $10
+   up can't be skipped, so both play in full with no input.
+
 **Timing:** power-on to the last input (frame 19). The final cutscene's
 picture shows at frame 47.
 

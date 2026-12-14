@@ -16,6 +16,24 @@ skips from the story land on the last text screen, the ending
 ("CONGRATULATIONS SHADOW!"), without playing a level. No inputs were played
 or entered by a person.
 
+## How the run works
+
+1. **Start on the title (frame 10)** asks for a new game: `Level_Request`
+   ($0500) = $80, the story text.
+2. **The level-skip switch (frame 20).** A+B+Up held on pad 1 and Up on pad
+   2, with B new on pad 1, sets `Debug_Enabled` ($05cf) to $ff.
+   - It works during the story text, so no level has to load first.
+   - That is why the movie uses both controllers.
+3. **B+Select, seven times (frames 21-103, one every 13 frames).**
+   `Pad_Select` ($fd7d) sets Level_Request to `Level` ($0501) + 1.
+   - Its wrap rule (15 → $80, $8c → $80) is meant for the 14 levels. But
+     the text screens are scenes $80 + n, so the same +1 steps through
+     them: $81 to $86, then **$87, the ending text**.
+   - Each press goes in as soon as the previous text scene has loaded.
+4. Scene $87 is the text normally shown after Pitbull falls in level 14
+   ("CONGRATULATIONS SHADOW!"). `NextAfterText_Table` ($a86d) sends it to
+   the title after its 10-second wait. No level is played.
+
 **Timing:** power-on to the last input (frame 103). The ending text is on
 screen in full from frame 114.
 

@@ -15,6 +15,33 @@ during the descent it leaves the planet, which starts the next star system.
 Eight such cycles pass system 7, and the game shows its ending. No level is
 played. No inputs were played or entered by a person.
 
+## How the run works
+
+1. **Start on the title (frame 547)**, as soon as the attract flag (bit 7
+   of $7f) has cleared.
+2. **The pad-2 code (frames 548-563).** Hold Select+Down on pad 2, tap B
+   three times, then release.
+   - `DebugCode_Check` ($d4d5) counts B releases in `DebugCode_Count` ($38)
+     and then sets `DebugCode_On` ($39) to 3.
+   - Until then `ReadJoypads` only lets pad 2's B, Select and Down through.
+   - A new game clears the flag, so the code has to go in after Start.
+3. **Eight jump-and-leave cycles on pad 2.**
+   - In space, A+Start+Right makes `Scene_Cockpit_Update` ($826e) jump
+     straight to the planet scene.
+   - Pressed again during the descent, 343 frames later,
+     `Side_DebugSkip`/`LeavePlanet` ($eec4/$f670) sets LeavingPlanet
+     ($03a7). The climb-out plays.
+   - The next space scene is a new star system: `Sector_Init` adds $10 to
+     `Sector_Hi` ($84). The next jump is taken 414 frames later.
+   - Jumps at frames 564, 1322, 2080, 2838, 3596, 4354, 5112 and 5870.
+     Leaves at 907, 1665, 2423, 3181, 3939, 4697, 5455 and 6213.
+4. **The ending.** After system 7, `Sector_Init` would go to system 8 and
+   takes the final branch instead ($bfc5, sets $0692): HOME AGAIN and the
+   closing texts. The ship never flies, fights or lands under player
+   control.
+
+Each step is at the earliest frame the game takes it, checked in RAM.
+
 **Timing:** power-on to the last input (frame 6,213). The ending text ("THE
 PEOPLE OF EARTH WELCOME YOU... HOME AGAIN") shows at frame 7,035.
 

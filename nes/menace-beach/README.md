@@ -15,6 +15,31 @@ level. The run starts the game, turns the switch on during level 1's story
 screen, and skips 20 times, each as soon as the previous level has loaded,
 to the malt-shop ending. No inputs were played or entered by a person.
 
+## How the run works
+
+The engine runs one game tick per 3 frames and turns the pads into button
+events (new presses plus auto-repeat).
+
+1. **Start on the title (frame 14)** asks for level 1, the "One day..."
+   story text.
+2. **The level-skip switch (frame 35).** A B event while pad 1 holds exactly
+   A+B+Up (`Joypad_Held` $038d = $c8) and pad 2 holds exactly Up
+   (`Joypad2_Held` $038e = $08) makes `Pad_B` ($fbf9) set
+   `Debug_LevelSkip` ($3b) to $ff.
+   - All of these buttons go down on one frame.
+   - It works once level 1 has begun, not on the title. That is why the
+     movie uses both controllers.
+3. **B+Select, 20 times (frames 36-188).** With the switch on, a Select
+   event while pad 1 holds exactly B+Select makes `Pad_Select` ($fc3b)
+   write Level + 1 to `Level_Request` ($00).
+   - Pad events are ignored while a level loads (`Pad_IgnoreWhileBusy`), so
+     each skip waits 5-9 frames for the load.
+   - Levels 2-$14 are the stages and the "Meanwhile at Demon Dan's"
+     screens; **$15 is the malt-shop ending**.
+
+Each press is at the earliest frame the game takes it, checked in RAM
+(`Level_Request`, `Level`, `Debug_LevelSkip`).
+
 **Timing:** power-on to the last input (frame 188). The ending appears at
 frame 195.
 

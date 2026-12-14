@@ -95,6 +95,33 @@ intro, the title code Up, Up, Down, Down, Left, Right, Left, Right unlocks
 SPECIAL ROUND SELECT, and Up+Start on one frame wraps the cursor to ENDING
 and picks it. The White House ending picture shows at frame 643.
 
+### How the run works
+
+1. **25 resets (frames 5-101).** `Reset` ($fd2a) clears RAM except
+   $0100-$011f.
+   - On every boot, `Boot` adds 1 to `Reset_Count` ($010f), but only if
+     `Boot_Signature` ($0100) already holds 'Prg.K_Hiramatsu'.
+   - That boot marker is written by the power-on boot, so only warm resets
+     count.
+   - The first Reset is on frame 5, and the rest follow every 4 frames. A
+     reset sooner than 4 frames after the last one comes before Boot has
+     counted it.
+2. **Copyright and intro.** The copyright screen can't be skipped. Holding
+   A through the intro skips it (one press does not). The title shows on
+   frame 554.
+3. **The title code (frames 557-566).** Up, Up, Down, Down, Left, Right,
+   Left, Right, each a new press.
+   - Repeated directions need a free frame between them.
+   - `Code_History` ($05d0) keeps the last eight presses, and `Code_Check`
+     sets `Cheat_Flag` ($d3) to $ff.
+4. **Start (frame 568).** With Reset_Count at $19 (25), `Special_Unlock`
+   copies Cheat_Flag into `Special_Mode` ($0539). The map shows SPECIAL
+   ROUND SELECT (ROUND 1, BOSS 1, EDIT MODE, ENDING).
+5. **Up+Start on one frame (frame 572).** Up wraps `Map_Cursor` from ROUND
+   1 to ENDING, and Start in the same frame stores 5 in Special_Mode.
+   `Area_Start` then enters sub-mode 5, the ending: the same sub-mode the
+   game starts when Stages_Cleared reaches $1f. It begins at frame 639.
+
 **Timing:** power-on to the last input (frame 572).
 
 **Compared to:** nothing published or submitted.
