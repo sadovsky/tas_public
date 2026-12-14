@@ -18,6 +18,7 @@ the category, time, timing rule, comparison and how to verify it.
 | [Godzilla: Monster of Monsters!](nes/godzilla/) | new game, all eight planets (no passwords) | 1:42:58.77 | 371,337 | none published for the full game ([publication 5003M](https://tasvideos.org/5003M) uses a password to the last planet) |
 | [Zombie Nation](nes/zombie-nation/) | any% (no resets, no debug menu) | 17:32.63 | 63,262 | none published |
 | [Kid Niki: Radical Ninja](nes/kid-niki/) | any% | 9:35.25 | 34,572 | [publication 3391M](https://tasvideos.org/3391M), 35,121 frames: 549 faster |
+| [Fun House](nes/fun-house/) | any% | 19:38.16 | 70,806 | none published (no run of this game in any category); four hidden warp holes, 22 of 72 rooms played |
 
 ## Debug code category
 
