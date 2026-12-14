@@ -35,6 +35,7 @@ Runs that use a debug menu, level select or cheat code the game itself offers, e
 | [Robodemons](nes/robodemons/) | 0:00.90 | 54 | none published (no run of this game in any category) |
 | [Metal Fighter](nes/metal-fighter/) | 0:11.38 | 684 | none published (no run of this game in any category) |
 | [Shockwave](nes/shockwave/) | 0:02.66 | 160 | none published (no run of this game in any category) |
+| [Castle of Deceit](nes/castle-of-deceit/) | 0:00.93 | 56 | none published (no run of this game in any category); needs the header-fixed ROM |
 | [Zombie Nation](nes/zombie-nation/) | 0:09.52 | 572 | none published (uses 25 console resets) |
 | [Crystal Mines](nes/crystal-mines/) | 0:55.54 | 3,338 | none published (title code, then the last level at once) |
 
