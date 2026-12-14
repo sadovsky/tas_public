@@ -49,6 +49,7 @@ Runs that use a debug menu, level select or cheat code the game itself offers, e
 | [Wurm](nes/wurm/) | 0:22.91 | 1,377 | none published (no run of this game in any category); final boss beaten through its talk tree |
 | [Dudes With Attitude](nes/dudes-with-attitude/) | 0:21.08 | 1,267 | none published (no run of this game in any category); password opens only level 28, played |
 | [Dynowarz](nes/dynowarz/) | 0:00.52 | 31 | none published (no run of this game in any category); password 9425 |
+| [The Flintstones: The Surprise at Dinosaur Peak!](nes/flintstones-2/) | 0:06.29 | 378 | [publication 5872](https://tasvideos.org/5872M) (normal run, 14:06.74); title debug code, pad 2 area clear |
 
 Times count frames from power-on at the NES rate (60.0988 fps). ROMs are
 not included.
