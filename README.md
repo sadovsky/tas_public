@@ -33,6 +33,7 @@ Runs that use a debug menu, level select or cheat code the game itself offers, e
 | [Destination Earthstar](nes/destination-earthstar/) | 1:43.38 | 6,213 | none published (no run of this game in any category) |
 | [Space Shuttle Project](nes/space-shuttle-project/) | 0:39.14 | 2,352 | none published |
 | [Robodemons](nes/robodemons/) | 0:00.90 | 54 | none published (no run of this game in any category) |
+| [Metal Fighter](nes/metal-fighter/) | 0:11.38 | 684 | none published (no run of this game in any category) |
 | [Zombie Nation](nes/zombie-nation/) | 0:09.52 | 572 | none published (uses 25 console resets) |
 | [Crystal Mines](nes/crystal-mines/) | 0:55.54 | 3,338 | none published (title code, then the last level at once) |
 
