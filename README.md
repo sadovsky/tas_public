@@ -51,6 +51,7 @@ Runs that use a debug menu, level select or cheat code the game itself offers, e
 | [Dynowarz](nes/dynowarz/) | 0:00.52 | 31 | none published (no run of this game in any category); password 9425 |
 | [The Flintstones: The Surprise at Dinosaur Peak!](nes/flintstones-2/) | 0:06.29 | 378 | [publication 5872](https://tasvideos.org/5872M) (normal run, 14:06.74); title debug code, pad 2 area clear |
 | [The Jungle Book](nes/jungle-book/) | 0:18.95 | 1,139 | [publication 5292](https://tasvideos.org/5292M) (normal run, 16:31.85); sound-test cheat menu, level 12, one Reset |
+| [Pesterminator: The Western Exterminator](nes/pesterminator/) | 0:01.38 | 83 | none published (no run of this game in any category); two-pad debug code, ten scene skips |
 
 Times count frames from power-on at the NES rate (60.0988 fps). ROMs are
 not included.
