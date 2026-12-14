@@ -45,6 +45,7 @@ Runs that use a debug menu, level select or cheat code the game itself offers, e
 | [Robo Warrior](nes/robo-warrior/) | 1:12.40 | 4,351 | inputs to frame 4,262 from [submission 5411S](https://tasvideos.org/5411S) by ruadath (rejected, 4,903); ours: level 27 is the ending, and the select inputs |
 | [Ultimate League Soccer](nes/ultimate-league-soccer/) | 0:00.33 | 20 | none published (no run of this game in any category) |
 | [Whomp 'Em](nes/whomp-em/) | 0:42.88 | 2,577 | [#9997](https://tasvideos.org/9997M) by Exonym is 39,642 (baseline any%, all stages) |
+| [Wurm](nes/wurm/) | 0:22.91 | 1,377 | none published (no run of this game in any category); final boss beaten through its talk tree |
 | [Dudes With Attitude](nes/dudes-with-attitude/) | 0:21.08 | 1,267 | none published (no run of this game in any category); password opens only level 28, played |
 
 Times count frames from power-on at the NES rate (60.0988 fps). ROMs are
