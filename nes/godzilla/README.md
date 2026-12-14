@@ -1,4 +1,4 @@
-# Godzilla: Monster of Monsters! – new game, all eight planets in 1:42:58.78 (371,337 frames)
+# Godzilla: Monster of Monsters! – new game, all eight planets in 1:42:58.77 (371,337 frames)
 
 A tool-assisted speedrun made by AI agents (Claude) under human direction.
 

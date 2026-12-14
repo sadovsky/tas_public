@@ -15,7 +15,7 @@ the category, time, timing rule, comparison and how to verify it.
 | [Palamedes](nes/palamedes/) | Tournament mode, 3 SET | 5:12.44 | 18,777 | [submission #5104](https://tasvideos.org/5104S) (rejected), 23,232 frames: 4,455 faster |
 | [Dash Galaxy in the Alien Asylum](nes/dash-galaxy/) | any% (baseline, no level select) | 6:07.35 | 22,077 | [publication 4254M](https://tasvideos.org/4254M), 22,133 frames: 56 faster |
 | [Hollywood Squares](nes/hollywood-squares/) | baseline (one player vs. the computer, win the car) | 0:50.70 | 3,047 | [publication 4915M](https://tasvideos.org/4915M), 3,275 frames: 228 faster |
-| [Godzilla: Monster of Monsters!](nes/godzilla/) | new game, all eight planets (no passwords) | 1:42:58.78 | 371,337 | none published for the full game ([publication 5003M](https://tasvideos.org/5003M) uses a password to the last planet) |
+| [Godzilla: Monster of Monsters!](nes/godzilla/) | new game, all eight planets (no passwords) | 1:42:58.77 | 371,337 | none published for the full game ([publication 5003M](https://tasvideos.org/5003M) uses a password to the last planet) |
 | [Zombie Nation](nes/zombie-nation/) | any% (no resets, no debug menu) | 17:32.63 | 63,262 | none published |
 | [Kid Niki: Radical Ninja](nes/kid-niki/) | any% | 9:35.25 | 34,572 | [publication 3391M](https://tasvideos.org/3391M), 35,121 frames: 549 faster |
 
