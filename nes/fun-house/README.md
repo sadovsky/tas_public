@@ -1,4 +1,4 @@
-# Fun House – any% in 19:38.16 (70,806 frames)
+# Fun House – any% in 18:34.20 (66,962 frames)
 
 A tool-assisted speedrun made by AI agents (Claude) under human direction.
 
@@ -39,13 +39,13 @@ between its chambers.
 **The room timer.** Each room starts at 30 seconds (`Time_Tens $04ef`,
 `Time_Ones $04ee`, one per 60 frames). A target hit adds 5 s, a clock 15 s,
 capped at 99. At 0 the time-up flag `$07c0` is set, a turn is lost and the
-room starts over with every target back. That happened once while the run
-was being built, in room 71's 2,200-px ice hall. Since then the planner
-treats time-up as a death and detours for a clock when the seconds left
-won't cover the trip to the next target. The run never loses a turn.
+room starts over with every target back. That happened in an early attempt
+at room 71's 2,200-px ice hall. Since then the planner treats time-up as a
+death and detours for a clock when the seconds left look too few for the
+trip to the next target. The run never loses a turn.
 
 **Walls, conveyors and ice.** The game's `FloorProbe` routine ($d1e9)
-looks up the 8-px cell under the rider. The agents rebuilt every room's
+looks up the 8-px cell under the rider. The agents rebuilt each room's
 map from the same tables: floor, wall, four conveyor directions, and ice
 (no friction). A conveyor pushes as hard as the rider's own thrust. Riding
 with one reaches about 2.9 px/frame; against one, about 0.56. Several late
@@ -55,26 +55,29 @@ there by thrusting against both: right into the column, down through it,
 left along the lane. Then it shoots and pushes on into the pocket for the
 key.
 
-**The planner.** Every room was solved by a program, not by hand. It picks
+**The planner.** Most of the run was planned by a program. It picks
 the next target it is allowed to hit, nearest by path distance over the
 room map (riding against a conveyor counts 5 times). Then it rides to a
-firing spot with a beam search through emulator states, keeping the 200
-best every 2 frames. Each shot is found by trying 5 headings, coasting or
+firing spot with a beam search through emulator states, keeping only
+the best few (up to 200). Each shot is found by trying 5 headings, coasting or
 thrusting, and leads of 0-22 frames, keeping the earliest throw that hits.
-Where it stalled, short hand-set steps took over: room 52's pocket, and
+Where it stalled, short hand-set steps took over: waypoints in room 2, room 52's pocket, and
 room 72's target 5, which has an object beside it and is shot from the
 right. Rooms mostly play the same whatever came before, so faster rooms
-were spliced into the run one at a time.
+were spliced into the run one at a time; room 71 did not carry over and was
+planned again. Letting the planner try shots from 90 px of path distance
+instead of 70 was the biggest late gain: rooms 31 (1,668 frames), 52 (759),
+47 (616) and 48 (589).
 
 **What didn't help.** The speed item ($0530: top speed 5 instead of 3 for
-about 1,000 frames) made the rooms it was tried in slower, because of the
-detour to fetch it. Target order barely matters in the late rooms: most
+about 1,000 frames) made the two rooms it was tried in (48 and 52) slower when
+fetched first. Target order barely matters in the late rooms: most
 targets there are numbered. In room 71 the best possible order is only 3%
 cheaper than the one used.
 
 **Timing:** power-on to the last input (the key touch in room 72).
 
-**Compared to:** nothing published. There is no TASVideos publication or
+**Compared to:** nothing published. We found no TASVideos publication or
 submission for this game.
 
 **Verify it:** BizHawk 2.11.1 (checked), QuickNes core, default settings,
