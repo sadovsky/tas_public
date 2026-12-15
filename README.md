@@ -62,6 +62,7 @@ Runs that use a debug menu, level select or cheat code the game itself offers, e
 | [The Last Ninja](nes/last-ninja/) | 0:33.18 | 1,994 | [publication 4761](https://tasvideos.org/4761M) (normal run, 7:55.67); password to the last level, built from the checksum (the game can't print it) |
 | [Toobin'](nes/toobin/) | 6:27.94 | 23,315 | [publication 2453](https://tasvideos.org/2453M) (normal run with warps, 7:27.58); pause code to class 8, last 12 rivers played |
 | [Mad Max](nes/mad-max/) | 2:54.85 | 10,508 | [publication 2197](https://tasvideos.org/2197M) (normal run, 47,390 frames); password to the last stage, dynamite glitch. **Plays on BizHawk's NesHawk core, not the default quickerNES** |
+| [Robin Hood: Prince of Thieves](nes/robin-hood/) | 1:51.77 | 6,717 | none published (a cancelled 2007 submission plays the whole game); hidden code and password, last chapter played. Also the password straight to the ending: 0:14.99, 901 frames |
 | [Heavy Shreddin'](nes/heavy-shreddin/) | 3:50.15 | 13,832 | [publication 4897](https://tasvideos.org/4897M) (normal run, 17:18.61); level select to the last trail, no falls. **Plays on BizHawk's NesHawk core, not the default quickerNES** |
 
 Times count frames from power-on at the NES rate (60.0988 fps). ROMs are
