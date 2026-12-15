@@ -53,6 +53,7 @@ Runs that use a debug menu, level select or cheat code the game itself offers, e
 | [The Jungle Book](nes/jungle-book/) | 0:18.95 | 1,139 | [publication 5292](https://tasvideos.org/5292M) (normal run, 16:31.85); sound-test cheat menu, level 12, one Reset |
 | [Pesterminator: The Western Exterminator](nes/pesterminator/) | 0:01.38 | 83 | none published (no run of this game in any category); two-pad debug code, ten scene skips |
 | [Secret Scout in the Temple of Demise](nes/secret-scout/) | 0:03.13 | 188 | none published (no run of this game in any category); two-pad debug code, room skips and a door |
+| [The Immortal](nes/immortal/) | 1:35.26 | 5,725 | [publication 3923](https://tasvideos.org/3923M) (full game, 9:25.37); level-7 certificate the game issues; dragon scene by DrD2k9 |
 
 Times count frames from power-on at the NES rate (60.0988 fps). ROMs are
 not included.
