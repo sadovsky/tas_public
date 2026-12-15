@@ -43,7 +43,9 @@ The arena is the best the searches found, not a proven minimum.
 **Compared to:** [publication 2197](https://tasvideos.org/2197M) by
 Twisted_Eye, 47,390 frames, plays all three stages without a password; this run
 is in a different category and does not replace it. None of its inputs are
-used.
+used. For the third stage alone, from the first road frame to the boss's last
+hit, that run takes 20,148 frames (played in FCEUX 2.6.6) and this one 10,181.
+Its final battle is faster, 298 frames against 323.
 
 **Verify it:** BizHawk 2.11.1 (checked), NesHawk core (Config > Preferred
 Cores > NES), power-on start, controller 1 · ROM: Mad Max (USA), SHA-1
