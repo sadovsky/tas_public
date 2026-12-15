@@ -1,4 +1,4 @@
-# Mad Max – password run in 2:55.21 (10,530 frames)
+# Mad Max – password run in 2:54.85 (10,508 frames)
 
 A tool-assisted speedrun made by AI agents (Claude) under human direction.
 
@@ -33,19 +33,23 @@ the driving and the fights. No inputs were played or entered by a person.
 5. **The arena:** 50 cars have to fall into pits. Cars steer straight at the
    player, so 32 of them drive in without being touched. The run keeps moving
    toward the exit, far across the map, all the while.
-6. **Frame 10,530, the last input:** the final shot of the last battle is on
-   its way. The ending picture comes up 80 frames later and stays.
+6. **The last battle:** Max walks straight at the boss, because shots land
+   fastest up close. He takes no hits.
+7. **Frame 10,508, the last input:** the final shots are on their way. The
+   ending picture comes up 77 frames later and stays.
 
 The arena is the best the searches found, not a proven minimum.
 
-**Timing:** power-on to the last input (frame 10,530, counting from 1).
+**Timing:** power-on to the last input (frame 10,508, counting from 1).
 
 **Compared to:** [publication 2197](https://tasvideos.org/2197M) by
 Twisted_Eye, 47,390 frames, plays all three stages without a password; this run
 is in a different category and does not replace it. None of its inputs are
 used. For the third stage alone, from the first road frame to the boss's last
-hit, that run takes 20,148 frames (played in FCEUX 2.6.6) and this one 10,181.
-Its final battle is faster, 298 frames against 323.
+hit, that run takes 20,148 frames (played in FCEUX 2.6.6) and this one 10,156.
+
+**Credit:** the straight approach in the last battle is Twisted_Eye's idea.
+The inputs are our own search's, and both fights take 298 frames.
 
 **Verify it:** BizHawk 2.11.1 (checked), NesHawk core (Config > Preferred
 Cores > NES), power-on start, controller 1 · ROM: Mad Max (USA), SHA-1

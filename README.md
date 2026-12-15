@@ -61,7 +61,7 @@ Runs that use a debug menu, level select or cheat code the game itself offers, e
 | [The Punisher](nes/punisher/) | 1:36.19 | 5,781 | [publication 4269](https://tasvideos.org/4269M) (normal run, 59:00.50); pad-2 code, Select ends every stage and boss |
 | [The Last Ninja](nes/last-ninja/) | 0:33.18 | 1,994 | [publication 4761](https://tasvideos.org/4761M) (normal run, 7:55.67); password to the last level, built from the checksum (the game can't print it) |
 | [Toobin'](nes/toobin/) | 6:27.94 | 23,315 | [publication 2453](https://tasvideos.org/2453M) (normal run with warps, 7:27.58); pause code to class 8, last 12 rivers played |
-| [Mad Max](nes/mad-max/) | 2:55.21 | 10,530 | [publication 2197](https://tasvideos.org/2197M) (normal run, 47,390 frames); password to the last stage, dynamite glitch. **Plays on BizHawk's NesHawk core, not the default quickerNES** |
+| [Mad Max](nes/mad-max/) | 2:54.85 | 10,508 | [publication 2197](https://tasvideos.org/2197M) (normal run, 47,390 frames); password to the last stage, dynamite glitch. **Plays on BizHawk's NesHawk core, not the default quickerNES** |
 | [Heavy Shreddin'](nes/heavy-shreddin/) | 3:50.15 | 13,832 | [publication 4897](https://tasvideos.org/4897M) (normal run, 17:18.61); level select to the last trail, no falls. **Plays on BizHawk's NesHawk core, not the default quickerNES** |
 
 Times count frames from power-on at the NES rate (60.0988 fps). ROMs are
