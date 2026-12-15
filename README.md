@@ -58,6 +58,7 @@ Runs that use a debug menu, level select or cheat code the game itself offers, e
 | [Trolls on Treasure Island](nes/trolls-on-treasure-island/) | 0:10.90 | 655 | none published (no run of this game in any category); password to level 31, Up+Down level pass. **Presses Up+Down together, which a real pad can't** |
 | [Predator](nes/predator/) | 1:29.80 | 5,397 | [publication 6861](https://tasvideos.org/6861M) (normal run, 13:28.97); leftover stage-pass combos. **Presses Left+Right and Up+Down together, which a real pad can't** |
 | [The Terminator](nes/terminator/) | 0:55.16 | 3,315 | [publication 1725](https://tasvideos.org/1725M) (normal run, 6:18.39); pad-2 code, level skip to 16; start of level 16 by AKheon |
+| [The Punisher](nes/punisher/) | 1:36.19 | 5,781 | [publication 4269](https://tasvideos.org/4269M) (normal run, 59:00.50); pad-2 code, Select ends every stage and boss |
 | [Heavy Shreddin'](nes/heavy-shreddin/) | 3:50.15 | 13,832 | [publication 4897](https://tasvideos.org/4897M) (normal run, 17:18.61); level select to the last trail, no falls. **Plays on BizHawk's NesHawk core, not the default quickerNES** |
 
 Times count frames from power-on at the NES rate (60.0988 fps). ROMs are
