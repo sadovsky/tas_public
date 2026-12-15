@@ -55,8 +55,8 @@ Runs that use a debug menu, level select or cheat code the game itself offers, e
 | [Secret Scout in the Temple of Demise](nes/secret-scout/) | 0:03.13 | 188 | none published (no run of this game in any category); two-pad debug code, room skips and a door |
 | [The Immortal](nes/immortal/) | 1:34.36 | 5,671 | [publication 3923](https://tasvideos.org/3923M) (full game, 9:25.37); level-7 certificate worked out from the checksum; dragon scene by DrD2k9 |
 | [Dr. Jekyll and Mr. Hyde](nes/jekyll-hyde/) | 0:18.90 | 1,136 | [publication 3011](https://tasvideos.org/3011M) (normal run, 16:51.25); two-pad title code, six pad-2 stage skips |
-| [Trolls on Treasure Island](nes/trolls-on-treasure-island/) | 0:10.90 | 655 | none published (no run of this game in any category); password to level 31, Up+Down level pass. **Presses Up+Down together: BizHawk needs opposite directions set to Allow** |
-| [Predator](nes/predator/) | 1:18.54 | 4,720 | [publication 6861](https://tasvideos.org/6861M) (normal run, 13:28.97); leftover stage-pass combos. **Presses Left+Right and Up+Down together: BizHawk needs opposite directions set to Allow** |
+| [Trolls on Treasure Island](nes/trolls-on-treasure-island/) | 0:10.90 | 655 | none published (no run of this game in any category); password to level 31, Up+Down level pass. **Presses Up+Down together, which a real pad can't** |
+| [Predator](nes/predator/) | 1:29.80 | 5,397 | [publication 6861](https://tasvideos.org/6861M) (normal run, 13:28.97); leftover stage-pass combos. **Presses Left+Right and Up+Down together, which a real pad can't** |
 | [The Terminator](nes/terminator/) | 0:55.16 | 3,315 | [publication 1725](https://tasvideos.org/1725M) (normal run, 6:18.39); pad-2 code, level skip to 16; start of level 16 by AKheon |
 | [Heavy Shreddin'](nes/heavy-shreddin/) | 3:50.15 | 13,832 | [publication 4897](https://tasvideos.org/4897M) (normal run, 17:18.61); level select to the last trail, no falls. **Plays on BizHawk's NesHawk core, not the default quickerNES** |
 

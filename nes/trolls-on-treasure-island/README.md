@@ -8,10 +8,10 @@ the controller. No Game Genie, RAM edits or emulator tricks. TASVideos does
 not accept this category for publication.
 
 **Note on input:** this run presses Up and Down together (frame 649). A
-standard NES pad can't press both at once. To replay it, BizHawk must allow
-opposite directions: Config > Controllers, "U+D/L+R" set to **Allow**
-(config.ini `"OpposingDirPolicy": 2`). With BizHawk's default setting the
-level is not passed and the run fails.
+standard NES pad can't press both at once. To replay it, open the movie file in BizHawk's movie player: it plays with
+default settings (checked). Pressing the same buttons yourself, or feeding
+them from a script, also needs Config > Controllers, "U+D/L+R" set to
+**Allow** (config.ini `"OpposingDirPolicy": 2`).
 
 **How:** The agents disassembled the ROM with R.O.B., an annotated 6502
 disassembler ([github.com/sadovsky/rob](https://github.com/sadovsky/rob)), and
@@ -40,7 +40,6 @@ inputs were played or entered by a person.
 any category.
 
 **Verify it:** BizHawk 2.11.1 (checked), quickerNES core (its default NES
-core), opposite directions set to Allow (see above), otherwise default
-settings, power-on start, controller 1 · ROM: Trolls on Treasure Island
+core), default settings, power-on start, controller 1 · ROM: Trolls on Treasure Island
 (USA) (Unl), SHA-1 E47C83E796C538C70F66EBF58F1D8ED457186729 (as BizHawk shows
 it) · Movie file: [trolls-debug.bk2](trolls-debug.bk2)
