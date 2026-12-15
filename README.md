@@ -57,6 +57,7 @@ Runs that use a debug menu, level select or cheat code the game itself offers, e
 | [Dr. Jekyll and Mr. Hyde](nes/jekyll-hyde/) | 0:18.90 | 1,136 | [publication 3011](https://tasvideos.org/3011M) (normal run, 16:51.25); two-pad title code, six pad-2 stage skips |
 | [Trolls on Treasure Island](nes/trolls-on-treasure-island/) | 0:10.90 | 655 | none published (no run of this game in any category); password to level 31, Up+Down level pass. **Presses Up+Down together: BizHawk needs opposite directions set to Allow** |
 | [Predator](nes/predator/) | 1:18.54 | 4,720 | [publication 6861](https://tasvideos.org/6861M) (normal run, 13:28.97); leftover stage-pass combos. **Presses Left+Right and Up+Down together: BizHawk needs opposite directions set to Allow** |
+| [The Terminator](nes/terminator/) | 0:55.16 | 3,315 | [publication 1725](https://tasvideos.org/1725M) (normal run, 6:18.39); pad-2 code, level skip to 16; start of level 16 by AKheon |
 
 Times count frames from power-on at the NES rate (60.0988 fps). ROMs are
 not included.
