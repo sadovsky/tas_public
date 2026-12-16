@@ -66,6 +66,7 @@ Runs that use a debug menu, level select or cheat code the game itself offers, e
 | [Robin Hood: Prince of Thieves](nes/robin-hood/) | 1:51.77 | 6,717 | none published (a cancelled 2007 submission plays the whole game); hidden code and password, last chapter played. Also the password straight to the ending: 0:14.99, 901 frames |
 | [Wacky Races](nes/wacky-races/) | 1:30.30 | 5,427 | [DreamYao](https://tasvideos.org/7818S), 18:02.08 (no codes, Japanese version); hidden title code and room skip |
 | [Superman](nes/superman/) | 0:52.63 | 3,163 | none on TASVideos (whole game in real time: 22:15 by JSR_); built password to the last chapter |
+| [Gremlins 2: The New Batch](nes/gremlins-2/) | 1:05.14 | 3,915 | [publication 3002](https://tasvideos.org/3002M) by Aglar (full game, 6:55.58); password to stage 5-1, route after Aglar |
 | [Heavy Shreddin'](nes/heavy-shreddin/) | 3:50.15 | 13,832 | [publication 4897](https://tasvideos.org/4897M) (normal run, 17:18.61); level select to the last trail, no falls. **Plays on BizHawk's NesHawk core, not the default quickerNES** |
 
 Times count frames from power-on at the NES rate (60.0988 fps). ROMs are
