@@ -19,6 +19,7 @@ the category, time, timing rule, comparison and how to verify it.
 | [Zombie Nation](nes/zombie-nation/) | any% (no resets, no debug menu) | 17:32.63 | 63,262 | none published |
 | [Kid Niki: Radical Ninja](nes/kid-niki/) | any% | 9:35.25 | 34,572 | [publication 3391M](https://tasvideos.org/3391M), 35,121 frames: 549 faster |
 | [Fun House](nes/fun-house/) | any% | 18:34.20 | 66,962 | none found on TASVideos in any category; four hidden warp holes, 22 of 72 rooms played |
+| [Mad Max](nes/mad-max/) | any% (no password) | 6:02.95 | 21,813 | [publication 2197M](https://tasvideos.org/2197M), 47,390 frames: 25,577 faster. **Plays on BizHawk's NesHawk core, not the default quickerNES** |
 
 ## Debug code category
 
