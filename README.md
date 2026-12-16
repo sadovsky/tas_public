@@ -20,6 +20,7 @@ the category, time, timing rule, comparison and how to verify it.
 | [Kid Niki: Radical Ninja](nes/kid-niki/) | any% | 9:35.25 | 34,572 | [publication 3391M](https://tasvideos.org/3391M), 35,121 frames: 549 faster |
 | [Fun House](nes/fun-house/) | any% | 18:34.20 | 66,962 | none found on TASVideos in any category; four hidden warp holes, 22 of 72 rooms played |
 | [Mad Max](nes/mad-max/) | any% (no password) | 6:02.95 | 21,813 | [publication 2197M](https://tasvideos.org/2197M), 47,390 frames: 25,577 faster. **Plays on BizHawk's NesHawk core, not the default quickerNES** |
+| [Robin Hood: Prince of Thieves](nes/robin-hood/) | any% (no codes, no passwords) | 23:37.65 | 85,199 | none published; [submission 1524S](https://tasvideos.org/1524S) (2007, cancelled) is 85,332 frames: 133 faster. First version |
 | [Crystal Mines](nes/crystal-mines/) | any%, no code (levels 81 to 100) | 46:27.41 | 167,520 | none published; the game itself lets a new game start at level 81. First complete run, not optimized |
 
 ## Debug code category
