@@ -1,11 +1,11 @@
-# Toobin' – any% in 7:24.77, debug code in 6:27.94
+# Toobin' – any% in 7:24.77, debug code in 6:26.95
 
 Tool-assisted speedruns made by AI agents (Claude) under human direction.
 
 | Run | Category | Time | Frames |
 |---|---|---|---|
 | [Warps, no codes](toobin-normal.bk2) | any% | 7:24.77 | 26,730 |
-| [Pause-screen code](toobin-debug.bk2) | debug code | 6:27.94 | 23,315 |
+| [Pause-screen code](toobin-debug.bk2) | debug code | 6:26.95 | 23,255 |
 
 **How:** The agents disassembled the ROM with R.O.B., an annotated 6502
 disassembler ([github.com/sadovsky/rob](https://github.com/sadovsky/rob)).
@@ -89,12 +89,14 @@ core), default settings, power-on start, controller 1 · ROM: Toobin' (USA,
 Tengen), SHA-1 3B287CB938E58A77C6D5AEFDFB47FE9027C17055 (as BizHawk shows it) ·
 Movie file: [toobin-normal.bk2](toobin-normal.bk2)
 
-# Debug code in 6:27.94 (23,315 frames)
+# Debug code in 6:26.95 (23,255 frames)
 
 **Category: debug code.** Power-on to the ending, using the game's own hidden
 pause-screen code to reach class 8, then playing all 12 rivers that are left.
 No Game Genie, RAM edits or emulator tricks. TASVideos does not accept this
 category for publication.
+
+This is version 2. The first version took 23,315 frames (6:27.94).
 
 ## How the run works
 
@@ -108,13 +110,17 @@ category for publication.
    so each sideways drift starts early.
 5. **Two blocked channels:** four trees across the Styx and a mine in the
    Canals of Mars have to be shot with a thrown can.
-6. **Frame 23,315, the last input:** the tube drifts over the final line by
-   itself, 89 frames later. "TOTALLY AWESOME! YOU WON THE GAME, DUDE!!" follows,
+6. **The power-up** (see the run above) is taken in eight of the rivers. The
+   first version had none.
+7. **A low score is faster.** The screens between rivers take longer when the
+   score has more digits, so class 8 ends with only 3,050 points.
+8. **Frame 23,255, the last input:** the tube drifts over the final line by
+   itself, 97 frames later. "TOTALLY AWESOME! YOU WON THE GAME, DUDE!!" follows,
    and the game returns to its title with the score on it.
 
 The rivers are the best the searches found, not proven minimums.
 
-**Timing:** power-on to the last input (frame 23,315, counting from 1).
+**Timing:** power-on to the last input (frame 23,255, counting from 1).
 
 ## Compared to devanwolf's run
 
@@ -123,23 +129,24 @@ game with warps in 7:27.58 (26,899 frames). This run is in a different category
 and does not replace it. Both play the same last 12 rivers (frames from the
 first one the tube can be steered to the finish):
 
-| River | This run | devanwolf |
-|---|---|---|
-| 8 Yukon | 1,409 | 1,410 |
-| 8 Argentum | 1,408 | 1,409 |
-| 8 Mississippi | 1,885 | 1,891 |
-| 8 Styx | 1,946 | 1,956 |
-| 8 Nile | 1,276 | 1,278 |
-| 9 Rio Grande | 2,415 | 2,425 |
-| 9 Yukon | 1,409 | 1,410 |
-| 9 Brontosauri | 1,535 | 1,537 |
-| 9 Black Forest | 1,323 | 1,325 |
-| 9 Canals of Mars | 1,960 | 1,959 |
-| 9 American | 1,569 | 1,579 |
-| 9 Beach Party | 978 (943 at best) | 944 |
+| River | This run | Version 1 | devanwolf |
+|---|---|---|---|
+| 8 Yukon | 1,408 | 1,409 | 1,410 |
+| 8 Argentum | 1,410 | 1,408 | 1,409 |
+| 8 Mississippi | 1,885 | 1,885 | 1,891 |
+| 8 Styx | 1,945 | 1,946 | 1,956 |
+| 8 Nile | 1,273 | 1,276 | 1,278 |
+| 9 Rio Grande | 2,415 | 2,415 | 2,425 |
+| 9 Yukon | 1,407 | 1,409 | 1,410 |
+| 9 Brontosauri | 1,530 | 1,535 | 1,537 |
+| 9 Black Forest | 1,323 | 1,323 | 1,325 |
+| 9 Canals of Mars | 1,958 | 1,960 | 1,959 |
+| 9 American | 1,568 | 1,569 | 1,579 |
+| 9 Beach Party* | 944 | 943 | 944 |
+| **Total** | **19,066** | **19,078** | **19,123** |
 
-On Beach Party the movie uses a slower line that crosses at 978, because its
-last button press comes earlier; the fastest finish found was 943.
+\* Fastest finish found. The movie uses a line that crosses at 983, because its
+last button press comes earlier.
 
 **Credit:** none of devanwolf's inputs are used, but the run helped: its river
 times were our targets, it showed that the trees and the mine are meant to be
