@@ -12,7 +12,8 @@ any% run keeps the first 11,649 frames of Arc & Alyosha's published movie.
 disassembler ([github.com/sadovsky/rob](https://github.com/sadovsky/rob)), and
 worked out how passwords are built and checked. Programs they wrote searched for
 a password that is quick to type and useful, and then for the routes and the
-fight. No inputs were played or entered by a person.
+fight. Apart from Arc & Alyosha's part of the any% run, no inputs were played or
+entered by a person.
 
 # Any% in 3:44.88 (13,515 frames)
 
