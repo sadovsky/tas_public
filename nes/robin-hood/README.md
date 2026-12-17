@@ -1,10 +1,10 @@
-# Robin Hood: Prince of Thieves – the whole game in 23:37.65, debug code in 1:51.77
+# Robin Hood: Prince of Thieves – the whole game in 22:32.09, debug code in 1:51.77
 
 Tool-assisted speedruns made by AI agents (Claude) under human direction.
 
 | Run | Category | Time | Frames | What is played |
 |---|---|---|---|---|
-| [The whole game](robin-hood-full.bk2) | any%, no codes, no passwords | 23:37.65 | 85,199 | all eight chapters from power-on |
+| [The whole game](robin-hood-full.bk2) | any%, no codes, no passwords | 22:32.09 | 81,259 | all eight chapters from power-on |
 | [Last chapter](robin-hood-castlein.bk2) | debug code, password CASTLEIN | 1:51.77 | 6,717 | the castle battle, the guardian and the Sheriff |
 | [Straight to the ending](robin-hood-wedding.bk2) | debug code, password WEDDING | 0:14.99 | 901 | nothing: only the code and the password |
 
@@ -14,27 +14,28 @@ read how the battles, duels, map events and passwords work. Programs they wrote
 searched for the walks, the battles and the duels. No inputs were played or
 entered by a person.
 
-# The whole game in 23:37.65 (85,199 frames)
+# The whole game in 22:32.09 (81,259 frames)
 
 **Category: any%.** A new game from power-on to the ending. No codes, no
 passwords, no Reset, no Game Genie, RAM edits or emulator tricks.
 
-This is a first version. It has not been polished, and a faster one is being
-worked on.
+This is the second version, 3,940 frames (65.6 seconds) shorter than our first
+(23:37.65, 85,199 frames). Most of that came from better walks, the rest from
+the battles and duels.
 
 ## How the run works
 
-| Part | Starts at | What happens |
-|---|---|---|
-| Dungeon | 0 | sword, two keys, Azeem joins, duel with the axeman, out by the hatch |
-| 1 Catacombs | 4,309 | detour to a red potion, battle against 32 |
-| 2 Forest | 8,634 | past four battle triggers at potion speed |
-| 3 Locksley | 10,333 | Duncan and the medallion |
-| 4 Marian's house | 15,190 | the medallion opens it; horse ride |
-| 5 The bridge | 18,779 | duel with Little John |
-| 6 Ten errands | 24,541 | one camp, ten trips: 59% of the run |
-| 7 The town | 74,986 | the gatekeeper, battle against 32 |
-| 8 The castle | 77,520 | the guards, the guardian, the Sheriff |
+| Part | Starts at | First version | What happens |
+|---|---|---|---|
+| Dungeon | 0 | 0 | sword, two keys, Azeem joins, duel with the axeman, out by the hatch |
+| 1 Catacombs | 4,249 | 4,309 | detour to a red potion, battle against 32 |
+| 2 Forest | 7,787 | 8,634 | past four battle triggers at potion speed |
+| 3 Locksley | 9,416 | 10,333 | Duncan and the medallion |
+| 4 Marian's house | 14,243 | 15,190 | the medallion opens it; horse ride |
+| 5 The bridge | 17,722 | 18,779 | duel with Little John |
+| 6 Ten errands | 23,423 | 24,541 | one camp, ten trips: 59% of the run |
+| 7 The town | 71,754 | 74,986 | the gatekeeper, battle against 32 |
+| 8 The castle | 74,121 | 77,520 | the guards, the guardian, the Sheriff |
 
 1. **Walking is about 59% of the run.** At level 1 Robin walks 1.5 to 1.7
    pixels a frame, less the more he carries. A red potion or the pond's healing
@@ -47,7 +48,9 @@ worked on.
    two tests.
 4. **Big battles** send one enemy every 24 frames while fewer than eight are
    out (six in the camp). When the last ally falls early, everyone crowds
-   Robin and the battle takes hundreds of frames longer.
+   Robin and the battle takes hundreds of frames longer. Frames for the fight,
+   first version in brackets: catacombs 941 (1,200), Celts 1,105 (1,332),
+   gatekeeper 1,055 (1,228), castle 1,059 (1,413).
 5. **The gatekeeper** is struck with the sword from a distance, which starts
    his battle 233 frames sooner than walking into him.
 6. **Mortianna's two talks are taken.** The CASTLEIN run skips them, but Robin
@@ -55,7 +58,7 @@ worked on.
    480 frames) than both talks (423).
 7. **The guardian** has 250 HP and only the Druid's dagger hurts him: 32 stabs
    of 8 at level 1, one every 22 frames.
-8. **Frame 85,199, the last input:** the last press the closing talk needs. The
+8. **Frame 81,259, the last input:** the last press the closing talk needs. The
    wedding and THE END then play by themselves.
 
 Battles, duels and walks are the best the searches found, not proven minimums.
@@ -65,7 +68,8 @@ Battles, duels and walks are the best the searches found, not proven minimums.
 **Compared to:** TASVideos has no published run of this game. The only
 submission, [#1524 by Cardboard](https://tasvideos.org/1524S) (2007,
 cancelled), plays the whole game in 85,332 frames, also up to its last input:
-133 frames (2.2 seconds) longer. It is still faster on several single stretches.
+4,073 frames (67.8 seconds) longer. It is still faster in two duels, the axeman
+(492 frames against 546) and the weapons master (828 against 832).
 
 **Credit:** Cardboard's movie was studied as a guide. These ideas come from it:
 the order of places, drinking red potions for speed, the hit rhythm on the
