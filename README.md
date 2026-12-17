@@ -75,6 +75,7 @@ Runs that use a debug menu, level select or cheat code the game itself offers, e
 | [Linus Spacehead's Cosmic Crusade](nes/linus-spacehead/) | 0:10.28 | 618 | [publication 1719](https://tasvideos.org/1719M) (normal run, 28:43.59); built password to the last scene. With one Reset: 0:07.42, 446 frames |
 | [The Simpsons: Bartman Meets Radioactive Man](nes/bartman-radioactive-man/) | 1:50.93 | 6,667 | [publication 6867](https://tasvideos.org/6867M) by ktwo (normal run, 11:01); leftover scene skip, two planned deaths. Frames 1-4,110 by ktwo, lightly changed. **Plays on BizHawk's NesHawk core, not the default quickerNES** |
 | [Who Framed Roger Rabbit](nes/roger-rabbit/) | 2:02.55 | 7,365 | [submission 7354](https://tasvideos.org/7354S) by Arc & Alyosha (normal run, 3:46.86); built password with the whole will, 72-punch fight |
+| [Star Trek: The Next Generation](nes/star-trek-tng/) | 0:26.72 | 1,606 | none that we know of (the game has no ending; goal is the Borg mission's success text); words OVERRIDE and VASH, developers' key |
 | [Heavy Shreddin'](nes/heavy-shreddin/) | 3:50.15 | 13,832 | [publication 4897](https://tasvideos.org/4897M) (normal run, 17:18.61); level select to the last trail, no falls. **Plays on BizHawk's NesHawk core, not the default quickerNES** |
 
 Times count frames from power-on at the NES rate (60.0988 fps). ROMs are
