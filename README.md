@@ -25,6 +25,7 @@ the category, time, timing rule, comparison and how to verify it.
 | [Crystal Mines](nes/crystal-mines/) | any%, no code (levels 81 to 100) | 43:06.09 | 155,421 | none published; the game itself lets a new game start at level 81. No deaths |
 | [Who Framed Roger Rabbit](nes/roger-rabbit/) | any% (no password) | 3:44.88 | 13,515 | [submission 7354](https://tasvideos.org/7354S) by Arc & Alyosha, 13,634 frames: 119 faster. Their inputs up to frame 11,649, new fight with Judge Doom. **Plays on BizHawk's NesHawk core, not the default quickerNES** |
 | [Superman](nes/superman/) | any% (no password) | 21:53.17 | 78,920 | none published; the real-time record is [22:15 by JSR_](https://www.speedrun.com/superman_nes/runs/m3nedjdy) (Japanese version, played live); by that board's timing ours is 21:52.24 |
+| [The Addams Family](nes/addams-family/) | any% (no codes) | 9:01.89 | 32,567 | [publication 4904M](https://tasvideos.org/4904M) by ktwo, 38,882 frames: 6,315 faster, with a treasury trick instead of the million dollars. Much of the route follows ktwo's. **Plays on BizHawk's NesHawk core, not the default quickerNES** |
 
 ## Debug code category
 
