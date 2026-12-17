@@ -1,21 +1,93 @@
-# The Adventures of Rocky and Bullwinkle and Friends – debug code in 0:28.49
+# The Adventures of Rocky and Bullwinkle and Friends – any% in 3:06.39, debug code in 0:28.49
 
-Tool-assisted speedrun, made by AI agents (Claude) under human direction.
+Tool-assisted speedruns, made by AI agents (Claude) under human direction.
 
 | Run | Category | Time | Frames |
 |---|---|---|---|
+| [All eleven stages](rocky-bullwinkle-anypercent.bk2) | any%, controller 2 stall glitch | 3:06.39 | 11,202 |
 | [Stage skip](rocky-bullwinkle-debug.bk2) | debug code | 0:28.49 | 1,712 |
+
+**How:** The agents disassembled the ROM with R.O.B., an annotated 6502
+disassembler ([github.com/sadovsky/rob](https://github.com/sadovsky/rob)), and
+read how stages, speed, the hidden code and the ending work. Programs they wrote
+then searched for the inputs. No inputs were played or entered by a person.
+
+# Any% in 3:06.39 (11,202 frames)
+
+**Category: any%, controller 2 stall glitch.** Power-on to "You win!" through all
+eleven stages. Controllers 1 and 2 only. No Reset, Game Genie, RAM edits or
+opposite directions.
+
+**About controller 2.** The game listens there for a hidden debug code (B, A, A,
+Start, A, B, B, A, standing still). This run presses the *next button of that
+code* and holds it, because the routine that checks it stops the game's main loop
+until the button is let go. **The code is never completed and debug mode is never
+on:** `DebugMode` ($078f) is 0 from frame 300 to the ending, and the code index
+($0791) never passes 5 of 8. If you count any press of that code as using it, this
+run belongs in a category of its own.
+
+## How the run works
+
+1. **The stall.** Enemies, triggers and damage run in the main loop; the player's
+   movement runs in the video interrupt. With the main loop stopped, the player
+   runs on through an empty stage. It is used in every stage but 1 and 5.
+2. **Skipping the scroll limit (stages 8 and 10).** A line near the start shuts
+   these stages into their first part, and the way on is through keys and doors.
+   Crossed during a stall, the line never triggers and the whole map stays open.
+3. **Blast speed.** A bomb blast pushes the player for one frame. A jump right
+   after it makes that the new running speed: 2.50 to 2.55 pixels a frame.
+   Bullwinkle's charge does 2.25 and Rocky 1.5.
+4. **Hits on purpose.** Running into an enemy stops the player but keeps the speed
+   he was aiming for. Swapping characters and starting a stall both need a
+   standstill, so one hit allows both, and Rocky goes on at Bullwinkle's speed or
+   better.
+5. **Stage 9 without its key.** The end line there doesn't ask for one.
+6. **Frame 11,202, the last input.** Rocky glides over the last line alone, at
+   frame 11,351.
+
+| Stage | Frames | 2756M | Ahead at the end |
+|---|---|---|---|
+| 1 | 754 | 753 | 7 |
+| 2 | 1,232 | 1,233 | 8 |
+| 3 | 437 | 451 | 22 |
+| 4 | 536 | 629 | 115 |
+| 5 | 520 | 559 | 154 |
+| 6 | 765 | 794 | 185 |
+| 7 | 1,605 | 1,725 | 305 |
+| 8 | 1,058 | 2,285 | 1,534 |
+| 9 | 1,167 | 1,340 | 1,709 |
+| 10 | 1,321 | 2,401 | 2,791 |
+| 11 | 516 | 496 | 2,771 |
+| last input | 11,202 | 14,073 | **2,871** |
+
+The inputs were found by a beam search. Nothing here is proven shortest.
+
+**Timing:** power-on to the last input (counting from 1). "You win!" is on screen
+from frame 11,383 to 12,022.
+
+**Compared to:** [publication 2756](https://tasvideos.org/2756M) by TASeditor,
+14,073 frames (3:54.16): this run is 2,871 frames (47.8 s) faster. **That movie
+uses controller 1 only and not the stall**, so the two are not like for like.
+Stages 8 and 10 alone account for 2,307 of the frames. The table's figures for it
+were measured in QuickNES, with memory set at power-on to FCEUX's pattern.
+
+**Credit:** the route of stages 1 to 7 and 11 is TASeditor's, and their movie was
+the yardstick throughout. Keeping blast speed with a jump, and the faster blast
+with Right held, are on TASVideos' resource page for the game, by MESHUGGAH. No
+inputs of either are in this run. The stall and the scroll-limit skip came from
+reading the code; we found no earlier mention of them.
+
+**Verify it:** BizHawk 2.11.1 (checked), quickerNES core, default settings,
+power-on start, a gamepad in both ports · ROM: Adventures of Rocky and Bullwinkle
+and Friends, The (USA), SHA-1 282D14D15F4B407EA1ACE44E150D2766127F3689 · Movie
+file: [rocky-bullwinkle-anypercent.bk2](rocky-bullwinkle-anypercent.bk2)
+
+# Debug code in 0:28.49 (1,712 frames)
 
 **Category: debug code.** Power-on to "You win!" with a hidden code on
 controller 2 and the stage skip it turns on. Controllers 1 and 2 only. No Reset,
 Game Genie, RAM edits or opposite directions. TASVideos does not accept runs
 built on a debug code, so this is listed in our debug-code category.
-
-**How:** The agents disassembled the ROM with R.O.B., an annotated 6502
-disassembler ([github.com/sadovsky/rob](https://github.com/sadovsky/rob)), found
-the code in it, and read how stages, speed and the ending work. Programs they
-wrote then searched for the inputs. No inputs were played or entered by a
-person.
 
 ## How the run works
 
