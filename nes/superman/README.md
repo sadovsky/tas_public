@@ -1,10 +1,10 @@
-# Superman – the whole game in 21:53.17, password run in 0:52.63
+# Superman – the whole game in 20:40.26, password run in 0:52.63
 
 Tool-assisted speedruns made by AI agents (Claude) under human direction.
 
 | Run | Category | Time | Frames |
 |---|---|---|---|
-| [The whole game](superman-anypercent.bk2) | any%, no password | 21:53.17 | 78,920 |
+| [The whole game](superman-anypercent.bk2) | any%, no password | 20:40.26 | 74,538 |
 | [Last chapter](superman-password.bk2) | password | 0:52.63 | 3,163 |
 
 **How:** The agents disassembled the ROM with R.O.B., an annotated 6502
@@ -13,7 +13,7 @@ read how the story flags, flights, item drops and passwords work. Programs they
 wrote searched for the walks and the fights. No inputs were played or entered by
 a person.
 
-# The whole game in 21:53.17 (78,920 frames)
+# The whole game in 20:40.26 (74,538 frames)
 
 **Category: any%.** Power-on to the last hit on General Zod, from Start on the
 title screen, controller 1 only. No password, Reset, Game Genie, RAM edits,
@@ -22,10 +22,12 @@ emulator tricks or opposite directions.
 | Chapter | Starts at | What happens |
 |---|---|---|
 | 1 | 167 | one flight to the theatre, a capsule for more flight power, the boss |
-| 2 | 6,519 | three rooms to clear, two messages, the boss |
-| 3 | 22,517 | the professor in the sewers, the computer, the boss |
-| 4 | 41,909 | three fire beasts, a deliberate death, Lex Luthor |
-| 5 | 67,405 | the hiding place, a deliberate death, the statue and Zod |
+| 2 | 6,210 | three rooms to clear, two messages, the boss |
+| 3 | 21,678 | the professor in the sewers, the computer, the boss |
+| 4 | 39,944 | three fire beasts, a deliberate death, Lex Luthor |
+| 5 | 63,854 | the hiding place, a deliberate death, the statue and Zod |
+
+This is the second version, 4,382 frames (73 seconds) faster than our first (21:53.17).
 
 ## How the run works
 
@@ -36,24 +38,33 @@ emulator tricks or opposite directions.
 3. **Refills pay for flights.** What a beaten enemy drops depends on the frame
    counter at the last blow, so the blow is timed. Walking back into a cleared
    room brings ordinary enemies that can drop more.
-4. **Hidden spots.** 32 places in each chapter drop an item when walked over. The
-   game checks only area and column, so spots meant for the street also work
-   inside rooms.
-5. **Energy.** Under 32 points Superman turns back into Clark. The boss of chapter
-   2 falls with exactly 32 left.
-6. **Two deliberate deaths.** Continue keeps the story, fills every bar and starts
-   at the Daily Planet, so dying is a free trip home. The one in chapter 4 is the
-   slowest part of the run: weak enemies take 4 points at a time, 1,744 frames in
-   all.
-7. **The statue.** Three bosses in a row, the last of them General Zod: 255 hit
-   points, nine punches, 228 frames after Superman walks in.
-8. **Frame 78,920, the last input:** the ninth punch. The ending plays by itself.
+4. **The ladder glide (glitch).** Run over a ladder, tap Up or Down for one step
+   and let go. The game now treats Superman as standing on a ladder while he
+   slides on: no gravity, no knockback, and in the sewers almost twice the speed.
+5. **Over the water (glitch).** Lex Luthor stands behind water, and the normal
+   way around leads through three more tunnels. Superman glides from a ladder
+   over the water of the first of them and holds Down. Falling can't kill him on a
+   ladder, so he sinks. His height is one byte: it passes 255 and starts again at
+   0, and he is above the ceiling. He runs back across the status bar and drops
+   onto the ladder that leads to Lex.
+6. **Energy.** Under 32 points Superman turns back into the slower Clark, so
+   fights are planned to end above that.
+7. **Two deliberate deaths.** Continue keeps the story, fills every bar and starts
+   at the Daily Planet, so dying is a free trip home. Waiting to die costs about
+   25 frames for each point of energy, so in chapter 4 he runs into enemies on the
+   way instead of avoiding them. In chapter 5 he glides over a pit and drops in.
+8. **The statue.** Three bosses in a row, the last of them General Zod: 255 hit
+   points, nine punches, 202 frames after Superman walks in.
+9. **Frame 74,538, the last input:** the ninth punch. The ending plays by itself.
 
-The walks and fights are the best the searches found, not proven minimums. The
-boss of chapter 1 can fall 134 frames sooner, but using that would mean searching
-chapters 2 to 5 again.
+The walks and fights are the best the searches found, not proven minimums.
 
 **Timing:** power-on to the last input (counting from 1).
+
+**Credit:** runners on speedrun.com had mentioned a water glitch or a ladder jump
+on the way to Lex: JoshKeys, JSR_, StTommyBoy and Drumboardist. That was the lead.
+None of the texts we could read say how it is done, so ours was worked out from the
+game's code and may differ from theirs. No inputs were taken from anyone's run.
 
 ## Compared to the real-time record
 
@@ -65,11 +76,10 @@ TASVideos lists no movie for this game. The best any% run on speedrun.com is
 |---|---|---|
 | Version | Japanese cartridge version | US version |
 | Played on | console | emulator |
-| Time by the board's rule (Start to the last hit on Zod) | 22:15.967 | 21:52.24 |
+| Time by the board's rule (Start to the last hit on Zod) | 22:15.967 | 20:39.33 |
 
 The two versions may differ in speed, which we haven't tested, so this is not a
-claim to a record on that board. No inputs or route ideas were taken from JSR_
-or other runners.
+claim to a record on that board.
 
 **Verify it:** BizHawk 2.11.1 (checked), quickerNES core (its default NES
 core), default settings, power-on start, controller 1 · ROM: Superman (USA),
