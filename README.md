@@ -71,7 +71,7 @@ Runs that use a debug menu, level select or cheat code the game itself offers, e
 | [The Punisher](nes/punisher/) | 1:36.19 | 5,781 | [publication 4269](https://tasvideos.org/4269M) (normal run, 59:00.50); pad-2 code, Select ends every stage and boss |
 | [The Last Ninja](nes/last-ninja/) | 0:33.18 | 1,994 | [publication 4761](https://tasvideos.org/4761M) (normal run, 7:55.67); password to the last level, built from the checksum (the game can't print it) |
 | [Toobin'](nes/toobin/) | 6:26.95 | 23,255 | [publication 2453](https://tasvideos.org/2453M) (normal run with warps, 7:27.58); pause code to class 8, last 12 rivers played |
-| [Mad Max](nes/mad-max/) | 2:54.85 | 10,508 | [publication 2197](https://tasvideos.org/2197M) (normal run, 47,390 frames); password to the last stage, dynamite glitch. **Plays on BizHawk's NesHawk core, not the default quickerNES** |
+| [Mad Max](nes/mad-max/) | 2:52.65 | 10,376 | [publication 2197](https://tasvideos.org/2197M) (normal run, 47,390 frames); password to the last stage, dynamite glitch. **Plays on BizHawk's NesHawk core, not the default quickerNES** |
 | [Robin Hood: Prince of Thieves](nes/robin-hood/) | 1:51.77 | 6,717 | none published (a cancelled 2007 submission plays the whole game); hidden code and password, last chapter played. Also the password straight to the ending: 0:14.99, 901 frames |
 | [Wacky Races](nes/wacky-races/) | 1:30.30 | 5,427 | [DreamYao](https://tasvideos.org/7818S), 18:02.08 (no codes, Japanese version); hidden title code and room skip |
 | [Superman](nes/superman/) | 0:52.63 | 3,163 | none on TASVideos (whole game in real time: 22:15 by JSR_); built password to the last chapter |

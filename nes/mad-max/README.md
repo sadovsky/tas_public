@@ -1,11 +1,11 @@
-# Mad Max – any% in 5:53.05 (21,218 frames), and a password run in 2:54.85
+# Mad Max – any% in 5:53.05 (21,218 frames), and a password run in 2:52.65
 
 Tool-assisted speedruns made by AI agents (Claude) under human direction.
 
 | Run | Time | Frames | Movie file |
 |---|---|---|---|
 | [Any%, no password](#any-no-password) | 5:53.05 | 21,218 | [mad-max-anypercent.bk2](mad-max-anypercent.bk2) |
-| [Password to the last stage](#password-run) | 2:54.85 | 10,508 | [mad-max-password.bk2](mad-max-password.bk2) |
+| [Password to the last stage](#password-run) | 2:52.65 | 10,376 | [mad-max-password.bk2](mad-max-password.bk2) |
 
 **Note on the core:** both movies need BizHawk's **NesHawk** core, which their
 headers select. quickerNES, the default core, can't play this game: the game
@@ -82,25 +82,27 @@ emulator tricks.
    arena entrance with no gate. The normal route has to collect food and
    water to buy a pass for it.
 5. **The arena:** 50 cars have to fall into pits. Cars steer straight at the
-   player, so 32 of them drive in without being touched. The run keeps moving
+   player, so many of them drive in without being touched. The run keeps moving
    toward the exit, far across the map, all the while.
 6. **The last battle:** Max walks straight at the boss, because shots land
-   fastest up close. He takes no hits.
-7. **Frame 10,508, the last input:** the final shots are on their way. The
-   ending picture comes up 77 frames later and stays.
+   fastest up close. The boss hits back three times.
+7. **Frame 10,376, the last input:** the final shots are on their way. The
+   ending picture comes up about 77 frames later and stays.
 
-The arena is the best the searches found, not a proven minimum.
+The arena is the best the searches found, not a proven minimum. This is the third
+version, 132 frames faster than the second (2:54.85): the end of the arena was
+searched again and again, each time together with the boss fight that follows.
 
-**Timing:** power-on to the last input (frame 10,508, counting from 1).
+**Timing:** power-on to the last input (frame 10,376, counting from 1).
 
 **Compared to:** [publication 2197](https://tasvideos.org/2197M) by
 Twisted_Eye, 47,390 frames, plays all three stages without a password; this run
 is in a different category and does not replace it. None of its inputs are
 used. For the third stage alone, from the first road frame to the boss's last
-hit, that run takes 20,148 frames (played in FCEUX 2.6.6) and this one 10,156.
+hit, that run takes 20,148 frames (played in FCEUX 2.6.6) and this one 10,023.
 
 **Credit:** the straight approach in the last battle is Twisted_Eye's idea.
-The inputs are our own search's, and both fights take 298 frames.
+The inputs are our own search's: the fight takes 295 frames here and 298 in 2197M.
 
 ## Timing and checks
 
