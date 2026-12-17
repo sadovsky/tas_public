@@ -125,7 +125,8 @@ accept this category for publication.
 **How:** The agents disassembled the ROM with R.O.B., an annotated 6502
 disassembler ([github.com/sadovsky/rob](https://github.com/sadovsky/rob)), and
 read how the password, the map and the fights work. Programs they wrote then
-searched for the inputs. No inputs were played or entered by a person.
+searched for the inputs. In the password run no inputs were played or entered by
+a person; the any% run keeps Alyosha's inputs wherever ours are not faster.
 
 ## The password
 
