@@ -55,7 +55,7 @@ Runs that use a debug menu, level select or cheat code the game itself offers, e
 | [Moon Ranger](nes/moon-ranger/) | 0:20.17 | 1,212 | none published (no run of this game in any category); skips, then loses 3 lives for the game-over-to-ending skip |
 | [Robo Warrior](nes/robo-warrior/) | 1:12.40 | 4,351 | inputs to frame 4,262 from [submission 5411S](https://tasvideos.org/5411S) by ruadath (rejected, 4,903); ours: level 27 is the ending, and the select inputs |
 | [Ultimate League Soccer](nes/ultimate-league-soccer/) | 0:00.33 | 20 | none published (no run of this game in any category) |
-| [Whomp 'Em](nes/whomp-em/) | 0:42.88 | 2,577 | [#9997](https://tasvideos.org/9997M) by Exonym is 39,642 (baseline any%, all stages) |
+| [Whomp 'Em](nes/whomp-em/) | 0:42.88 | 2,577 | [publication 6807](https://tasvideos.org/6807M) by Exonym is 39,642 (baseline any%, all stages) |
 | [Wurm](nes/wurm/) | 0:22.91 | 1,377 | none published (no run of this game in any category); final boss beaten through its talk tree |
 | [Dudes With Attitude](nes/dudes-with-attitude/) | 0:21.08 | 1,267 | none published (no run of this game in any category); password opens only level 28, played |
 | [Dynowarz](nes/dynowarz/) | 0:00.52 | 31 | none published (no run of this game in any category); password 9425 |
@@ -82,6 +82,7 @@ Runs that use a debug menu, level select or cheat code the game itself offers, e
 | [Star Trek: The Next Generation](nes/star-trek-tng/) | 0:26.72 | 1,606 | none that we know of (the game has no ending; goal is the Borg mission's success text); words OVERRIDE and VASH, developers' key. Also VASH alone, with the Borg beaten the normal way: 1:21.65, 4,907 frames |
 | [The Adventures of Rocky and Bullwinkle and Friends](nes/rocky-bullwinkle/) | 0:28.49 | 1,712 | [publication 2756](https://tasvideos.org/2756M) by TASeditor (normal run, 3:54.16); controller 2 code, ten stage skips, stage 11 played |
 | [James Bond Jr](nes/james-bond-jr/) | 4:33.30 | 16,425 | [publication 2212](https://tasvideos.org/2212M) by feos & X2poet (normal run, 18:29.84); cheat 200888 and the code for the last mission, route after feos & X2poet |
+| [G.I. Joe: The Atlantis Factor](nes/gi-joe-2/) | 2:29.02 | 8,956 | [publication 3017](https://tasvideos.org/3017M) by Alyosha (normal run, 7:15.28); built password to the last four stages |
 | [Heavy Shreddin'](nes/heavy-shreddin/) | 3:50.15 | 13,832 | [publication 4897](https://tasvideos.org/4897M) (normal run, 17:18.61); level select to the last trail, no falls. **Plays on BizHawk's NesHawk core, not the default quickerNES** |
 
 Times count frames from power-on at the NES rate (60.0988 fps). ROMs are

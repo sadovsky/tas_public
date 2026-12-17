@@ -43,7 +43,7 @@ THANKS FOR PLAYING OUR GAME / JALECO") plays with no input.
 
 **Timing:** power-on to the last input (frame 2,577).
 
-**Compared to:** [TASVideos #9997](https://tasvideos.org/9997M) by Exonym,
+**Compared to:** [publication 6807](https://tasvideos.org/6807M) by Exonym,
 baseline any%, 10:59.61 (39,642 frames), which plays all eight stages.
 
 **Verify it:** BizHawk 2.11.1 (checked), quickerNES core (its default NES
