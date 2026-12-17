@@ -27,6 +27,7 @@ the category, time, timing rule, comparison and how to verify it.
 | [Superman](nes/superman/) | any% (no password) | 21:53.17 | 78,920 | none published; the real-time record is [22:15 by JSR_](https://www.speedrun.com/superman_nes/runs/m3nedjdy) (Japanese version, played live); by that board's timing ours is 21:52.24 |
 | [The Addams Family](nes/addams-family/) | any% (no codes) | 9:01.89 | 32,567 | [publication 4904M](https://tasvideos.org/4904M) by ktwo, 38,882 frames: 6,315 faster, with a treasury trick instead of the million dollars. Much of the route follows ktwo's. **Plays on BizHawk's NesHawk core, not the default quickerNES** |
 | [Barbie](nes/barbie/) | any% | 11:58.93 | 43,207 | [publication 2984M](https://tasvideos.org/2984M) by link_7777, 43,591 frames: 384 faster. About 90% of the inputs are theirs. **Plays on BizHawk's NesHawk core, not the default quickerNES** |
+| [Star Trek: The Next Generation](nes/star-trek-tng/) | any% (no password) | 9:09.28 | 33,011 | none that we know of. The game has no ending; the goal is the Borg mission's success text, 14 wins from Ensign to Captain first |
 
 ## Debug code category
 

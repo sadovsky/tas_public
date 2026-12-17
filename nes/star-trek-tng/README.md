@@ -1,9 +1,10 @@
-# Star Trek: The Next Generation – debug code in 0:26.72, password in 1:21.65
+# Star Trek: The Next Generation – no password in 9:09.28, password in 1:21.65, debug code in 0:26.72
 
 Tool-assisted speedruns, made by AI agents (Claude) under human direction.
 
 | Run | Category | Time | Frames |
 |---|---|---|---|
+| [No password](star-trek-tng-anypercent.bk2) | any%, no codes | 9:09.28 | 33,011 |
 | [OVERRIDE + VASH](star-trek-tng-borg.bk2) | debug code | 0:26.72 | 1,606 |
 | [VASH only](star-trek-tng-vash.bk2) | password | 1:21.65 | 4,907 |
 
@@ -17,6 +18,64 @@ disassembler ([github.com/sadovsky/rob](https://github.com/sadovsky/rob)), and
 read how the passwords, the mission draw, the warp and the Borg mission work.
 Programs they wrote then found the inputs. No inputs were played or entered by
 a person.
+
+# No password in 9:09.28 (33,011 frames)
+
+**Category: any%, no codes.** Power-on, START GAME, 14 missions won from Ensign
+to Captain, then the Borg mission won as Captain. Controller 1 only. No
+password, Reset, Game Genie, RAM edits or opposite directions.
+
+## How the run works
+
+| Mission drawn | Rank | Mission | Where | Fight over or officer aboard |
+|---|---|---|---|---|
+| 369 | Ensign | 6, freighter under attack | Lysia | 1,735 |
+| 2,166 | Ensign | 0, colony under siege | Bajor | 3,743 |
+| 4,151 | Lieutenant | 3, silent starbase | Vulcan | 5,715 |
+| 6,135 | Lieutenant | 0 | Krios | 7,711 |
+| 8,119 | Lieutenant | 3 | Vulcan | 9,695 |
+| 10,103 | Lt. Commander | 14, hostage on a Ferengi ship | Vulcan | 11,628 |
+| 12,152 | Lt. Commander | 17, covert officer on a Romulan ship | Amanugi | 13,730 |
+| 14,195 | Lt. Commander | 14 | Rigel III | 15,729 |
+| 16,243 | Lt. Commander | 17 | Altair VI | 17,852 |
+| 18,290 | Commander | 14 | Vulcan | 19,822 |
+| 20,339 | Commander | 17 | Lysia | 21,941 |
+| 22,383 | Commander | 14 | Bajor | 23,919 |
+| 24,429 | Commander | 17 | Crystalia | 26,033 |
+| 26,474 | Commander | 14 | Risa | 28,071 |
+| 28,521 | Captain | 1, the Borg | Vulcan, Earth | 33,011 |
+
+1. **Steps of 256 frames.** The game looks for a win only every 256 frames and
+   wants the same answer twice. Being one frame late costs 256, and being early
+   gains nothing, so each mission is aimed at the lowest step found.
+2. **Choosing missions for free.** The random number moves once a frame, and
+   once more for every star that leaves the screen. Steering during the wait
+   after a win therefore picks the next mission, its planet and where the enemy
+   stands.
+3. **Which missions.** Those with one enemy ship and no flight into orbit. From
+   Lt. Commander on, that means boarding an enemy ship. The same mission is
+   never given twice in a row, so two of them take turns.
+4. **Full speed before every warp.** The warp picture ends 256 frames sooner that
+   way. The 16 warps still take 39% of the run. Distance and warp factor don't
+   change their length.
+5. **Battles.** A torpedo does 30 damage, and two can be in flight. The first
+   pair is fired ahead of the enemy; the second meets it as it turns back.
+6. **Boarding.** The ship must have fewer than 10 points left but still exist.
+   The battle goes on while O'Brien's station opens, so the helm is left before
+   the last torpedoes hit.
+7. **The Borg mission** is played as in the password run below. Frame 33,011, the
+   last input, beams the virus over.
+
+The fights come from random searches, so faster ones may exist.
+
+**Timing:** power-on to the last input (counting from 1). The success text comes
+up by itself and is complete at frame 33,729.
+
+**Compared to:** none that we know of, in any category, on TASVideos or
+speedrun.com.
+
+**Verify it:** as for the run below, with about 15 seconds past the end · Movie
+file: [star-trek-tng-anypercent.bk2](star-trek-tng-anypercent.bk2)
 
 # Debug code in 0:26.72 (1,606 frames)
 
