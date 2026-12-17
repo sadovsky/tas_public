@@ -1,10 +1,10 @@
-# Mad Max – any% in 6:02.95 (21,813 frames), and a password run in 2:54.85
+# Mad Max – any% in 5:53.05 (21,218 frames), and a password run in 2:54.85
 
 Tool-assisted speedruns made by AI agents (Claude) under human direction.
 
 | Run | Time | Frames | Movie file |
 |---|---|---|---|
-| [Any%, no password](#any-no-password) | 6:02.95 | 21,813 | [mad-max-anypercent.bk2](mad-max-anypercent.bk2) |
+| [Any%, no password](#any-no-password) | 5:53.05 | 21,218 | [mad-max-anypercent.bk2](mad-max-anypercent.bk2) |
 | [Password to the last stage](#password-run) | 2:54.85 | 10,508 | [mad-max-password.bk2](mad-max-password.bk2) |
 
 **Note on the core:** both movies need BizHawk's **NesHawk** core, which their
@@ -23,18 +23,18 @@ the driving and the fights. No inputs were played or entered by a person.
 password, Game Genie, RAM edits or emulator tricks, controller 1 only.
 
 **Compared to:** [publication 2197](https://tasvideos.org/2197M) by
-Twisted_Eye, 47,390 frames: this run is 25,577 frames (7:05.6) faster. None of
+Twisted_Eye, 47,390 frames: this run is 26,172 frames (7:15.5) faster. None of
 its inputs are used.
 
-| Part | Ours | 2197M |
-|---|---|---|
-| Stage 1 road | 386 | 5,326 |
-| Arena 1, 30 cars | 4,290 | 5,648 |
-| Stage 2 road | 1,154 | 7,721 |
-| Arena 2, 40 cars | 5,560 | 8,411 |
-| Stage 3 road and mines | 3,039 | 9,467 |
-| Arena 3, 50 cars | 6,988 | 10,383 |
-| Final battle | 281 | 298 |
+| Part | Ours | Our first version | 2197M |
+|---|---|---|---|
+| Stage 1 road | 386 | 386 | 5,326 |
+| Arena 1, 30 cars | 3,910 | 4,290 | 5,648 |
+| Stage 2 road | 1,164 | 1,154 | 7,721 |
+| Arena 2, 40 cars | 5,643 | 5,560 | 8,411 |
+| Stage 3 road and mines | 3,069 | 3,039 | 9,467 |
+| Arena 3, 50 cars | 6,614 | 6,988 | 10,383 |
+| Final battle | 312 | 281 | 298 |
 
 2197M was measured in FCEUX 2.6.6 and ours in NesHawk, so a few lag frames may
 differ.
@@ -47,16 +47,19 @@ differ.
 3. **Stage 2's pit jump:** the way to its barricade crosses a pit. At full speed
    the car flies over it, because only the landing is checked.
 4. **The arenas:** 30, 40 and 50 cars have to fall into pits. Cars steer straight
-   at the player, so many drive in without being touched.
+   at the player, so many drive in without being touched. How the last arena ends
+   also decides how the boss moves, so over 200 endings were tried and judged
+   together with the fight.
 5. **Two crossbows** from stage 3's mines, since the boss takes 64 hits and each
    holds 48 rounds.
-6. **Frame 21,813, the last input:** the final shots are on their way to the boss.
+6. **Frame 21,218, the last input:** the final shots are on their way to the boss.
 
 **Credit:** 2197M jumps the same pit in stage 2, which is where we saw that it
 works, and the straight approach to the boss is Twisted_Eye's idea too.
 
-This is a first complete version. The arenas, about 80% of the run, are not
-polished yet.
+This is the second version, 595 frames (9.9 seconds) shorter than our first
+(6:02.95, 21,813 frames). The arenas are the best that searches of up to seven
+hours found, not a proven minimum.
 
 ## Password run
 

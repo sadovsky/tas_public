@@ -19,7 +19,7 @@ the category, time, timing rule, comparison and how to verify it.
 | [Zombie Nation](nes/zombie-nation/) | any% (no resets, no debug menu) | 17:32.63 | 63,262 | none published |
 | [Kid Niki: Radical Ninja](nes/kid-niki/) | any% | 9:35.25 | 34,572 | [publication 3391M](https://tasvideos.org/3391M), 35,121 frames: 549 faster |
 | [Fun House](nes/fun-house/) | any% | 18:34.20 | 66,962 | none found on TASVideos in any category; four hidden warp holes, 22 of 72 rooms played |
-| [Mad Max](nes/mad-max/) | any% (no password) | 6:02.95 | 21,813 | [publication 2197M](https://tasvideos.org/2197M), 47,390 frames: 25,577 faster. **Plays on BizHawk's NesHawk core, not the default quickerNES** |
+| [Mad Max](nes/mad-max/) | any% (no password) | 5:53.05 | 21,218 | [publication 2197M](https://tasvideos.org/2197M), 47,390 frames: 26,172 faster. **Plays on BizHawk's NesHawk core, not the default quickerNES** |
 | [Toobin'](nes/toobin/) | any% (warps, no codes) | 7:24.77 | 26,730 | [publication 2453M](https://tasvideos.org/2453M), 26,899 frames: 169 faster (the two run on different emulator cores) |
 | [Robin Hood: Prince of Thieves](nes/robin-hood/) | any% (no codes, no passwords) | 22:32.09 | 81,259 | none published; [submission 1524S](https://tasvideos.org/1524S) (2007, cancelled) is 85,332 frames: 4,073 faster |
 | [Crystal Mines](nes/crystal-mines/) | any%, no code (levels 81 to 100) | 43:06.09 | 155,421 | none published; the game itself lets a new game start at level 81. No deaths |
