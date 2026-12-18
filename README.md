@@ -32,6 +32,7 @@ the category, time, timing rule, comparison and how to verify it.
 | [The Adventures of Rocky and Bullwinkle and Friends](nes/rocky-bullwinkle/) | any%, controller 2 stall glitch | 3:06.39 | 11,202 | [publication 2756M](https://tasvideos.org/2756M) by TASeditor, 14,073 frames: 2,871 faster, but that movie doesn't use the stall. Holds a button of the debug code on controller 2 without ever completing the code |
 | [G.I. Joe: The Atlantis Factor](nes/gi-joe-2/) | any% | 7:03.64 | 25,460 | [publication 3017M](https://tasvideos.org/3017M) by Alyosha, 26,160 frames: 688 faster on the same core. About 79% of the inputs are Alyosha's; ours kill base D's boss in its first window |
 | [Championship Pool](nes/championship-pool/) | Tournament, Speed Pool warp | 5:00.21 | 18,042 | none known (speedrun.com has only Speed Pool). The game's secret warp starts the Tournament at round 5; all 20 racks won on the break |
+| [The Ren & Stimpy Show: Buckaroo$!](nes/ren-stimpy/) | any%, no codes | 11:19.36 | 40,829 | speedrun.com Any%: IluvMario 11:35 real time; 17.7 s faster on its clock (11:17.80). First TAS (none on TASVideos) |
 
 ## Debug code category
 
