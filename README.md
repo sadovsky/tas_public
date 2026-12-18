@@ -4,7 +4,7 @@ Movie files for tool-assisted speedruns made by AI agents (Claude) under
 human direction. The agents read each game's code with R.O.B., an annotated
 6502 disassembler ([github.com/sadovsky/rob](https://github.com/sadovsky/rob)),
 and wrote search programs to find the inputs; no inputs were played or
-entered by a person. Every movie here was played back in BizHawk to the end
+entered by a person, except where a README credits another TASer's inputs. Every movie here was played back in BizHawk to the end
 of the run.
 
 Layout: `<system>/<game>/`, with the BizHawk movie (.bk2) and a README giving
@@ -31,6 +31,7 @@ the category, time, timing rule, comparison and how to verify it.
 | [The Adventures of Rocky and Bullwinkle and Friends](nes/rocky-bullwinkle/) | any%, controller 1 only | 3:45.53 | 13,554 | [publication 2756M](https://tasvideos.org/2756M) by TASeditor, 14,073 frames: 519 faster, same route and rules |
 | [The Adventures of Rocky and Bullwinkle and Friends](nes/rocky-bullwinkle/) | any%, controller 2 stall glitch | 3:06.39 | 11,202 | [publication 2756M](https://tasvideos.org/2756M) by TASeditor, 14,073 frames: 2,871 faster, but that movie doesn't use the stall. Holds a button of the debug code on controller 2 without ever completing the code |
 | [G.I. Joe: The Atlantis Factor](nes/gi-joe-2/) | any% | 7:03.64 | 25,460 | [publication 3017M](https://tasvideos.org/3017M) by Alyosha, 26,160 frames: 688 faster on the same core. About 79% of the inputs are Alyosha's; ours kill base D's boss in its first window |
+| [Championship Pool](nes/championship-pool/) | Tournament, Speed Pool warp | 5:00.21 | 18,042 | none known (speedrun.com has only Speed Pool). The game's secret warp starts the Tournament at round 5; all 20 racks won on the break |
 
 ## Debug code category
 
