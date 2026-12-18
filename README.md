@@ -36,6 +36,7 @@ the category, time, timing rule, comparison and how to verify it.
 | [Muppet Adventure: Chaos at the Carnival](nes/muppet-adventure/) | any% | 23:08.85 | 83,468 | speedrun.com Any%: NESCardinality 24:33 real time; 1:52.59 faster on its clock (22:40.41). First TAS (none on TASVideos) |
 | [Motor City Patrol](nes/motor-city-patrol/) | tour of duty, secret warps | 3:08.51 | 11,329 | none in this category (speedrun.com's 3:03:53 plays all 35 days). One arrest on day 1 buys the bullets for the game's five secret warps on day 2 |
 | [Peter Pan & The Pirates](nes/peter-pan/) | any% | 5:24.12 | 19,479 | first TAS; speedrun.com record 6:57 (shatty). Every warp-mushroom roll is won by timing the third landing, so no pirate is ever fought |
+| [Batman Returns](nes/batman-returns/) | any% | 21:52.72 | 78,893 | first TAS; speedrun.com record 23:14 (KEENO_SCOPE). Two planned game overs: one reopens a mansion window that leads straight to 3-2, one refills energy for the 3-3 bosses |
 
 ## Debug code category
 
