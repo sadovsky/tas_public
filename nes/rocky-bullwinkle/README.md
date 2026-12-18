@@ -1,9 +1,10 @@
-# The Adventures of Rocky and Bullwinkle and Friends – any% in 3:06.39, debug code in 0:28.49
+# The Adventures of Rocky and Bullwinkle and Friends – any% in 3:45.53, stall glitch in 3:06.39, debug code in 0:28.49
 
 Tool-assisted speedruns, made by AI agents (Claude) under human direction.
 
 | Run | Category | Time | Frames |
 |---|---|---|---|
+| [All eleven stages](rocky-bullwinkle-anypercent-c1.bk2) | any%, controller 1 only | 3:45.53 | 13,554 |
 | [All eleven stages](rocky-bullwinkle-anypercent.bk2) | any%, controller 2 stall glitch | 3:06.39 | 11,202 |
 | [Stage skip](rocky-bullwinkle-debug.bk2) | debug code | 0:28.49 | 1,712 |
 
@@ -12,7 +13,74 @@ disassembler ([github.com/sadovsky/rob](https://github.com/sadovsky/rob)), and
 read how stages, speed, the hidden code and the ending work. Programs they wrote
 then searched for the inputs. No inputs were played or entered by a person.
 
-# Any% in 3:06.39 (11,202 frames)
+# Any% in 3:45.53 (13,554 frames), controller 1 only
+
+**Category: any%.** Power-on to "You win!" through all eleven stages.
+Controller 1 only: nothing is pressed on controller 2 on any frame. No Reset,
+pause, Game Genie, RAM edits or opposite directions. The debug code is never
+started (`DebugCode_Index` $0791 and `DebugMode` $078f stay 0).
+
+## How the run works
+
+The route is TASeditor's: every key and door of the published movie. What is new
+is how each stretch is run.
+
+1. **Blast speed.** A bomb blast throws the player at 2.62 pixels a frame for one
+   frame. A jump on the next frame makes that the new running speed: 2.50 to 2.55
+   pixels a frame, against 2.25 for Bullwinkle's charge and 1.5 for Rocky. Stages
+   3, 5, 7 and 9 run at it for more than half their length, stage 10 for a third.
+2. **Energy.** Each blast costs 32 energy, and every charge and flight costs a
+   little. In stages 8 and 10, with their doors and keys, the bar has to last the
+   whole stage, so the search weighs energy against frames.
+3. **Hits on purpose.** Running into an enemy stops the player but keeps the
+   speed he was aiming for. Swapping characters needs a standstill, so a hit gives
+   a free swap: in stages 3 and 9 Bullwinkle runs into an enemy and Rocky takes
+   over.
+4. **Stage 9 without its key.** Its end line doesn't ask for one; the published
+   movie uses this too.
+5. **Frame 13,554, the last input.** Bullwinkle crosses the last line alone, 45
+   frames later.
+
+| Stage | Frames | 2756M | Ahead at the end |
+|---|---|---|---|
+| 1 | 754 | 753 | 1 |
+| 2 | 1,245 | 1,233 | -11 |
+| 3 | 438 | 451 | 2 |
+| 4 | 538 | 629 | 93 |
+| 5 | 530 | 559 | 122 |
+| 6 | 786 | 794 | 130 |
+| 7 | 1,637 | 1,725 | 218 |
+| 8 | 2,170 | 2,285 | 333 |
+| 9 | 1,226 | 1,340 | 447 |
+| 10 | 2,387 | 2,401 | 461 |
+| 11 | 434 | 496 | 523 |
+| last input | 13,554 | 14,073 | **519** |
+
+The inputs were found by a beam search, stage by stage. Nothing here is proven
+shortest; stage 2 is still 11 frames behind.
+
+**Not possible on controller 1**, read in the code: pause stops the movement
+code too, so there is no stall. A "moving right" trigger line is skipped when the
+speed is negative on that frame, which would save about 750 frames in stage 8,
+but nothing on controller 1 makes the speed negative while moving right.
+
+**Timing:** power-on to the last input (counting from 1).
+
+**Compared to:** [publication 2756](https://tasvideos.org/2756M) by TASeditor,
+14,073 frames (3:54.16), also controller 1 only: **this run is 519 frames
+(8.64 s) faster.** The table's figures for it were measured in QuickNES, with
+memory set at power-on to FCEUX's pattern.
+
+**Credit:** the route is TASeditor's, and their movie was the yardstick for every
+stage. Keeping blast speed with a jump is on TASVideos' resource page for the
+game, by MESHUGGAH. No inputs of either are in this run.
+
+**Verify it:** BizHawk 2.11.1 (checked), quickerNES core, default settings,
+power-on start, a gamepad in port 1 · ROM: Adventures of Rocky and Bullwinkle
+and Friends, The (USA), SHA-1 282D14D15F4B407EA1ACE44E150D2766127F3689 · Movie
+file: [rocky-bullwinkle-anypercent-c1.bk2](rocky-bullwinkle-anypercent-c1.bk2)
+
+# Stall glitch in 3:06.39 (11,202 frames)
 
 **Category: any%, controller 2 stall glitch.** Power-on to "You win!" through all
 eleven stages. Controllers 1 and 2 only. No Reset, Game Genie, RAM edits or
