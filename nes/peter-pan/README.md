@@ -1,10 +1,10 @@
-# Peter Pan & The Pirates – any% in 5:24.91 (19,527 frames)
+# Peter Pan & The Pirates – any% in 5:24.12 (19,479 frames)
 
 Tool-assisted speedrun made by AI agents (Claude) under human direction.
 
 | Run | Time | Frames | Movie file |
 |---|---|---|---|
-| any% | 5:24.91 | 19,527 | [peter-pan-anypercent.bk2](peter-pan-anypercent.bk2) |
+| any% | 5:24.12 | 19,479 | [peter-pan-anypercent.bk2](peter-pan-anypercent.bk2) |
 
 **Category: any%.** Power-on to the last input needed for Hook's fall off the
 plank, which starts the ending ("I win. It's so much fun being Peter Pan.").
@@ -31,10 +31,13 @@ entered by a person.
    in all 8 rooms, and never fights a pirate.
 3. **Pixie dust.** Dust ($0640) is not refilled between rooms, so room 0 is
    walked to keep enough dust to fly over room 1's water.
-4. **Hook.** A sword hit can't kill Hook; it only pushes him 6 pixels. The
-   game ends when he falls off the plank. Peter jumps over him, Hook turns and
-   walks out along the plank, one sword push sends him on, and he walks off
-   by himself 22 frames after the last input.
+4. **Hook.** A sword hit can't kill Hook; it only pushes him. The
+   game ends when he falls off the plank. Hook stands still until Peter
+   is within 120 pixels, walks toward him, and turns to walk right only
+   once Peter is past him, so every frame spent getting past him costs
+   two at the end. The run gets him to turn as early as possible, then
+   follows about 50 pixels behind so he walks the 188 pixels to the end
+   of the plank without stopping. No sword hit is needed.
 
 | Room | Starts (frame) | Room time (frames) |
 |---|---|---|
@@ -47,17 +50,17 @@ entered by a person.
 | 5 | 8,454 | 2,232 |
 | 6 | 10,686 | 3,065 |
 | 7 | 13,751 | 2,571 |
-| 8 (Hook) | 16,322 | last input 19,527 |
+| 8 (Hook) | 16,322 | last input 19,479 |
 
 Peter never moves faster than 1 pixel a frame outside the warp, so the walks
 are close to their limit, but they are search results, not proven minimums.
 
 **Timing:** power-on to the last input (counting from 1). On speedrun.com's
 clock (first frame Peter is visible to the first crocodile frame) it is
-5:23.37.
+5:22.22.
 
 **Compared to:** speedrun.com any% record 6:57 by shatty (2020), then rooslugs
-6:58. This run is 1:33.6 faster on the same clock. TASVideos has no
+6:58. This run is 1:34.8 faster on the same clock. TASVideos has no
 publication or submission for this game.
 
 **Credit:** the route is the runners' route: the mushroom warp in every room

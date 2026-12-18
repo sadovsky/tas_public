@@ -35,7 +35,7 @@ the category, time, timing rule, comparison and how to verify it.
 | [The Ren & Stimpy Show: Buckaroo$!](nes/ren-stimpy/) | any%, no codes | 11:19.36 | 40,829 | speedrun.com Any%: IluvMario 11:35 real time; 17.7 s faster on its clock (11:17.80). First TAS (none on TASVideos) |
 | [Muppet Adventure: Chaos at the Carnival](nes/muppet-adventure/) | any% | 23:08.85 | 83,468 | speedrun.com Any%: NESCardinality 24:33 real time; 1:52.59 faster on its clock (22:40.41). First TAS (none on TASVideos) |
 | [Motor City Patrol](nes/motor-city-patrol/) | tour of duty, secret warps | 3:08.51 | 11,329 | none in this category (speedrun.com's 3:03:53 plays all 35 days). One arrest on day 1 buys the bullets for the game's five secret warps on day 2 |
-| [Peter Pan & The Pirates](nes/peter-pan/) | any% | 5:24.91 | 19,527 | first TAS; speedrun.com record 6:57 (shatty). Every warp-mushroom roll is won by timing the third landing, so no pirate is ever fought |
+| [Peter Pan & The Pirates](nes/peter-pan/) | any% | 5:24.12 | 19,479 | first TAS; speedrun.com record 6:57 (shatty). Every warp-mushroom roll is won by timing the third landing, so no pirate is ever fought |
 
 ## Debug code category
 
