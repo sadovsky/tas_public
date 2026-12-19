@@ -16,6 +16,7 @@ the category, time, timing rule, comparison and how to verify it.
 | [Dash Galaxy in the Alien Asylum](nes/dash-galaxy/) | any% (baseline, no level select) | 6:07.35 | 22,077 | [publication 4254M](https://tasvideos.org/4254M), 22,133 frames: 56 faster |
 | [Hollywood Squares](nes/hollywood-squares/) | baseline (one player vs. the computer, win the car) | 0:50.70 | 3,047 | [publication 4915M](https://tasvideos.org/4915M), 3,275 frames: 228 faster |
 | [Godzilla: Monster of Monsters!](nes/godzilla/) | new game, all eight planets (no passwords) | 49:42.41 | 179,239 | none published for the full game ([publication 5003M](https://tasvideos.org/5003M) uses a password to the last planet); an unpublished user file (Godzilla only, NesHawk) is 281,942 frames: 102,703 faster |
+| [Godzilla: Monster of Monsters!](nes/godzilla/#password-mode-destr0y-all-m0nsters-in-63864-23958-frames) | password mode "Destr0y All M0nsters" | 6:38.64 | 23,958 | [publication 5003M](https://tasvideos.org/5003M) by SpaceColonizer, 24,515 frames: 557 faster. Its inputs up to frame 431 (the password) |
 | [Zombie Nation](nes/zombie-nation/) | any% (no resets, no debug menu) | 17:32.63 | 63,262 | none published |
 | [Kid Niki: Radical Ninja](nes/kid-niki/) | any% | 9:35.25 | 34,572 | [publication 3391M](https://tasvideos.org/3391M), 35,121 frames: 549 faster |
 | [Fun House](nes/fun-house/) | any% | 18:34.20 | 66,962 | none found on TASVideos in any category; four hidden warp holes, 22 of 72 rooms played |

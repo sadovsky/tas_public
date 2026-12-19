@@ -84,3 +84,31 @@ core; it is unpublished and does not sync on QuickNes, but this run is
 frames after the last input), QuickNes core, default settings, power-on
 start · ROM: Godzilla - Monster of Monsters! (USA), SHA-1 9471686D4C29CE460A20FA64406DCB532A1C7E32 (as BizHawk shows it) ·
 Movie file: [godzilla.bk2](godzilla.bk2)
+
+# Password mode ("Destr0y All M0nsters") in 6:38.64 (23,958 frames)
+
+**Category: the password mode of [publication 5003M](https://tasvideos.org/5003M)
+by SpaceColonizer.** A password starts Earth with all eight enemy monsters on
+the board and both player monsters at level 8; the run ends when Godzilla
+leaves Earth with every enemy dead. 557 frames faster than 5003M (24,515).
+
+**Credit:** the first 431 frames, power-on through typing the password to
+the first board, are SpaceColonizer's inputs from 5003M, unchanged. Its
+author's notes (submission 7836S) were the main source of stage and fight
+technique: the heat ray opening, the jump-kick rhythm and the death warps.
+Everything after frame 431 was found by the agents' searches.
+
+**How it is faster:** the same plan as 5003M (Mothra dies in her first stage,
+Godzilla waits near the middle while the enemies come to him one per turn,
+death warps in stages 09 and 16), but every stage and fight was searched on
+the GPU, 11 to 22 searches raced per scene. Against an earlier build of
+ours, the gains came from stage 16's warp (219 frames), Gezora (215),
+Mecha-Godzilla (101), Baragon (82), Hedorah (50) and Ghidora (45). No single
+search setting won: the biggest search won four of the eight fights.
+
+**Timing:** power-on to the last input.
+
+**Verify it:** BizHawk 2.11.1 (checked: the same RAM as our core on planet
+1, 200 frames after the last input), QuickNes core, default settings,
+power-on start · same ROM as above · Movie file:
+[godzilla-password.bk2](godzilla-password.bk2)
