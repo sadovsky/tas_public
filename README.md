@@ -93,6 +93,18 @@ Runs that use a debug menu, level select or cheat code the game itself offers, e
 | [James Bond Jr](nes/james-bond-jr/) | 4:33.30 | 16,425 | [publication 2212](https://tasvideos.org/2212M) by feos & X2poet (normal run, 18:29.84); cheat 200888 and the code for the last mission, route after feos & X2poet |
 | [G.I. Joe: The Atlantis Factor](nes/gi-joe-2/) | 2:29.02 | 8,956 | [publication 3017](https://tasvideos.org/3017M) by Alyosha (normal run, 7:15.28); built password to the last four stages |
 | [Heavy Shreddin'](nes/heavy-shreddin/) | 3:50.15 | 13,832 | [publication 4897](https://tasvideos.org/4897M) (normal run, 17:18.61); level select to the last trail, no falls. **Plays on BizHawk's NesHawk core, not the default quickerNES** |
+| [The Smurfs](nes/smurfs/) | 0:17.06 | 853 | [publication 4233](https://tasvideos.org/4233M) by ViGadeomes and Tomygood (full game, 8:10.65); password YJPQ to the last level, Gargamel fight played. **PAL cartridge: plays on BizHawk's NesHawk core with Region: PAL** |
+| [Little Ninja Brothers](nes/little-ninja-brothers/) | 0:40.10 | 2,410 | [publication 6275](https://tasvideos.org/6275M) by Acmlm (full game, no passwords, 33:24.55); developer password ENDING |
+| [Shingen the Ruler](nes/shingen-the-ruler/) | 0:03.66 | 220 | none published (no TAS of this game); power-on debug combo, pad 2 picks the win ending. **Presses Left+Right together, which a real pad can't** |
+| [Asterix](nes/asterix/) | 0:16.98 | 849 | [publication 1701](https://tasvideos.org/1701M) by Aglar and Randil (full game, 5:43.05); pause code and world select to the final arena, boss fight played. **PAL cartridge: plays on BizHawk's NesHawk core with Region: PAL** |
+| [The Lion King](nes/lion-king/) | 0:15.28 | 764 | [publication 4113](https://tasvideos.org/4113M) by Lobsterzelda and Bluely (full game, 5:09.10); pause code B, A, Right, Down ends all six levels. **PAL cartridge: plays on BizHawk's NesHawk core with Region: PAL** |
+| [Noah's Ark](nes/noahs-ark/) | 0:49.23 | 2,462 | none published (no run of this game in any category); title cheat, start in land 6, three stage skips. **PAL cartridge: plays on BizHawk's NesHawk core with Region: PAL** |
+| [Trolls in Crazyland](nes/trolls-in-crazyland/) | 1:12.67 | 3,634 | [publication 3121](https://tasvideos.org/3121M) is of the Japanese original (full game); password "DW \*" to the end screen. **PAL cartridge: plays on BizHawk's NesHawk core with Region: PAL** |
+| [Aladdin](nes/aladdin/) | 1:32.13 | 4,607 | none published for this cartridge (speedrun.com Any% Normal: 12:55); pause code, nine stage skips. **PAL cartridge: plays on BizHawk's NesHawk core with Region: PAL** |
+| [The Legend of Prince Valiant](nes/legend-of-prince-valiant/) | 2:08.12 | 6,407 | none published (no run of this game in any category; speedrun.com Any% PAL: 23:16); attract-screen cheat ends all five levels. **PAL cartridge: plays on BizHawk's NesHawk core with Region: PAL** |
+| [Casino Kid](nes/casino-kid/) | 0:54.38 | 3,268 | none on TASVideos (speedrun.com Any%: 35:03 by TascoDLX); password phrase I WANNA SEE THE KING, debug menu's WIN PLAYER |
+| [Over Horizon](nes/over-horizon/) | 0:54.65 | 2,733 | none on TASVideos (speedrun.com Any%, Japanese cartridge: 26:47 by Darthclops); pad-2 stage select, one Reset, final boss fought. **PAL cartridge: plays on BizHawk's NesHawk core with Region: PAL** |
 
-Times count frames from power-on at the NES rate (60.0988 fps). ROMs are
+Times count frames from power-on at the NES rate (60.0988 fps), or at
+the PAL rate (50.007 fps) for PAL cartridges. ROMs are
 not included.
