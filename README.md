@@ -104,7 +104,8 @@ Runs that use a debug menu, level select or cheat code the game itself offers, e
 | [The Legend of Prince Valiant](nes/legend-of-prince-valiant/) | 2:08.12 | 6,407 | none published (no run of this game in any category; speedrun.com Any% PAL: 23:16); attract-screen cheat ends all five levels. **PAL cartridge: plays on BizHawk's NesHawk core with Region: PAL** |
 | [Casino Kid](nes/casino-kid/) | 0:54.38 | 3,268 | none on TASVideos (speedrun.com Any%: 35:03 by TascoDLX); password phrase I WANNA SEE THE KING, debug menu's WIN PLAYER |
 | [Over Horizon](nes/over-horizon/) | 0:54.65 | 2,733 | none on TASVideos (speedrun.com Any%, Japanese cartridge: 26:47 by Darthclops); pad-2 stage select, one Reset, final boss fought. **PAL cartridge: plays on BizHawk's NesHawk core with Region: PAL** |
-| [Mission: Impossible](nes/mission-impossible/) | 0:49.04 | 2,947 | [publication 3178](https://tasvideos.org/3178M) by Zakem66 (normal run, 23:27.52); pad-2 password YGKX to the final terminal, board game drawn twelve times
+| [Mission: Impossible](nes/mission-impossible/) | 0:49.04 | 2,947 | [publication 3178](https://tasvideos.org/3178M) by Zakem66 (normal run, 23:27.52); pad-2 password YGKX to the final terminal, board game drawn twelve times |
+| [Baby Boomer](nes/baby-boomer/) | 1:45.34 | 6,331 | none on TASVideos (speedrun.com Any% Controller: 12:21 by mooware); A+B+Up switch, ten level skips, level 10 played with the controller sight |
 
 Times count frames from power-on at the NES rate (60.0988 fps), or at
 the PAL rate (50.007 fps) for PAL cartridges. ROMs are
