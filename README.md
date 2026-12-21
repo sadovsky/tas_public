@@ -39,6 +39,7 @@ the category, time, timing rule, comparison and how to verify it.
 | [Peter Pan & The Pirates](nes/peter-pan/) | any% | 5:24.12 | 19,479 | first TAS; speedrun.com record 6:57 (shatty). Every warp-mushroom roll is won by timing the third landing, so no pirate is ever fought |
 | [Batman Returns](nes/batman-returns/) | any% | 21:52.72 | 78,893 | first TAS; speedrun.com record 23:14 (KEENO_SCOPE). Two planned game overs: one reopens a mansion window that leads straight to 3-2, one refills energy for the 3-3 bosses |
 | [Championship Rally](nes/championship-rally/) | Win the Monte Carlo (in-game time) | 5:42.60 in-game | 19,088 | first TAS; speedrun.com record 6:21.46 in-game (Edo_87). TURBO intake, on days drawn below zero so the engine never overheats. **PAL cartridge: plays on BizHawk's NesHawk core with Region: PAL** |
+| [Kick Off](nes/kick-off/) | Win% (pitch-side press to FULL TIME) | 6:30.99 | 19,552 | first TAS; speedrun.com record 6:46 (Oreb7), whole seconds. **PAL cartridge: plays on BizHawk's NesHawk core with Region: PAL** |
 
 ## Debug code category
 
@@ -111,4 +112,5 @@ Runs that use a debug menu, level select or cheat code the game itself offers, e
 Times count frames from power-on at the NES rate (60.0988 fps), or at
 the PAL rate (50.007 fps) for PAL cartridges, except where a row says
 "in-game": that time is the game's own clock, as the category it is
-compared with uses. ROMs are not included.
+compared with uses; and except where a row names its own start and end
+points, which are counted between those. ROMs are not included.
