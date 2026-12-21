@@ -38,6 +38,7 @@ the category, time, timing rule, comparison and how to verify it.
 | [Motor City Patrol](nes/motor-city-patrol/) | tour of duty, secret warps | 3:08.51 | 11,329 | none in this category (speedrun.com's 3:03:53 plays all 35 days). One arrest on day 1 buys the bullets for the game's five secret warps on day 2 |
 | [Peter Pan & The Pirates](nes/peter-pan/) | any% | 5:24.12 | 19,479 | first TAS; speedrun.com record 6:57 (shatty). Every warp-mushroom roll is won by timing the third landing, so no pirate is ever fought |
 | [Batman Returns](nes/batman-returns/) | any% | 21:52.72 | 78,893 | first TAS; speedrun.com record 23:14 (KEENO_SCOPE). Two planned game overs: one reopens a mansion window that leads straight to 3-2, one refills energy for the 3-3 bosses |
+| [Championship Rally](nes/championship-rally/) | Win the Monte Carlo (in-game time) | 5:42.60 in-game | 19,088 | first TAS; speedrun.com record 6:21.46 in-game (Edo_87). TURBO intake, on days drawn below zero so the engine never overheats. **PAL cartridge: plays on BizHawk's NesHawk core with Region: PAL** |
 
 ## Debug code category
 
@@ -108,5 +109,6 @@ Runs that use a debug menu, level select or cheat code the game itself offers, e
 | [Baby Boomer](nes/baby-boomer/) | 1:45.34 | 6,331 | none on TASVideos (speedrun.com Any% Controller: 12:21 by mooware); A+B+Up switch, ten level skips, level 10 played with the controller sight |
 
 Times count frames from power-on at the NES rate (60.0988 fps), or at
-the PAL rate (50.007 fps) for PAL cartridges. ROMs are
-not included.
+the PAL rate (50.007 fps) for PAL cartridges, except where a row says
+"in-game": that time is the game's own clock, as the category it is
+compared with uses. ROMs are not included.
