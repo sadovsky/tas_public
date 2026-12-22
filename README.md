@@ -40,6 +40,7 @@ the category, time, timing rule, comparison and how to verify it.
 | [Batman Returns](nes/batman-returns/) | any% | 21:52.72 | 78,893 | first TAS; speedrun.com record 23:14 (KEENO_SCOPE). Two planned game overs: one reopens a mansion window that leads straight to 3-2, one refills energy for the 3-3 bosses |
 | [Championship Rally](nes/championship-rally/) | Win the Monte Carlo (in-game time) | 5:42.60 in-game | 19,088 | first TAS; speedrun.com record 6:21.46 in-game (Edo_87). TURBO intake, on days drawn below zero so the engine never overheats. **PAL cartridge: plays on BizHawk's NesHawk core with Region: PAL** |
 | [Kick Off](nes/kick-off/) | Win% (pitch-side press to FULL TIME) | 6:30.99 | 19,552 | first TAS; speedrun.com record 6:46 (Oreb7), whole seconds. **PAL cartridge: plays on BizHawk's NesHawk core with Region: PAL** |
+| [Solaris](a2600/solaris/) (Atari 2600) | any% | 7:05.8 | 25,516 | no earlier completion found on TASVideos or speedrun.com (looked up 2026-12-22). Leaves quadrant 10 with 85 on the clock and empties the tank on purpose. **Plays on BizHawk's Atari2600Hawk core** |
 
 ## Debug code category
 
