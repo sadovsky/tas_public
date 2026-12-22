@@ -13,6 +13,11 @@ disassembler ([github.com/sadovsky/rob](https://github.com/sadovsky/rob)), and
 read how stages, speed, the hidden code and the ending work. Programs they wrote
 then searched for the inputs. No inputs were played or entered by a person.
 
+**Both any% runs are also pacifist.** No enemy is destroyed: enemies are run into
+but never beaten, no bomb hits one, and the score ($072f) is 0 to the end. In the
+stall run one enemy takes a single hit (192 to 160 hit points) and survives. We
+didn't plan this; it was counted afterwards, frame by frame.
+
 # Any% in 3:45.53 (13,554 frames), controller 1 only
 
 **Category: any%.** Power-on to "You win!" through all eleven stages.
