@@ -46,6 +46,7 @@ the category, time, timing rule, comparison and how to verify it.
 | [BreakThru](nes/breakthru/) | pacifist (nothing destroyed, no shot fired) | 6:35.98 | 23,798 | [publication 2789M](https://tasvideos.org/2789M) by MESHUGGAH, 23,778 frames: 20 **slower**, but that run destroys 378 targets and this one none |
 | [Final Command: Akai Yousai](nes/final-command/) (Famicom Disk System) | any%, one player | 6:28.94 | 23,375 | no TAS found. speedrun.com record 6:43 with loads, 6:05 without; by its clock (jeep control to the last hit) ours is 5:52.92 and 5:08.89. **Disk game: plays on BizHawk's NesHawk core and needs the disk BIOS** |
 | [The Quest of Ki](nes/quest-of-ki/) (Famicom) | Good Ending, all special floors (61 to 100) | 16:49.85 | 60,691 | speedrun.com record 18:12 (nico, 2010), played by a person in real time; by its clock (Normal Start to the congratulations screen) ours is 16:47.9. The published tool-assisted run, [3363M](https://tasvideos.org/3363M), stops at floor 60. One Reset after floor 60, which the category allows. **Plays on BizHawk's NesHawk core, not the default quickerNES** |
+| [Gradius](nes/gradius/) | no kills (one loop, 7 shots, all at scenery) | 17:22.90 | 62,677 | [publication 711M](https://tasvideos.org/711M) by adelikat, 39,141 frames: 23,536 **slower**, but that run uses two warps that need kills and a deliberate death. The bosses here blow themselves up when their time runs out |
 
 ## Debug code category
 
