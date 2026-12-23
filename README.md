@@ -43,6 +43,7 @@ the category, time, timing rule, comparison and how to verify it.
 | [Solaris](a2600/solaris/) (Atari 2600) | any% | 7:05.8 | 25,516 | no earlier completion found on TASVideos or speedrun.com (looked up 2026-12-22). Leaves quadrant 10 with 85 on the clock and empties the tank on purpose. **Plays on BizHawk's Atari2600Hawk core** |
 | [Vanguard](a2600/vanguard/) (Atari 2600) | 1 Loop, maps skipped with SELECT (RESET to the 1 on the map) | 2:14.6 | 8,066 | speedrun.com record 5:24 (Joe Pulito), which keeps the maps: with them ours is 2:28.3. Two ships lost on purpose. **Plays on BizHawk's Atari2600Hawk core** |
 | [Motocross Maniacs](gb/motocross-maniacs/) (Game Boy) | all eight courses, level A, solo | 10:03.02 | 36,017 | none published. In-game total 6:27.22; speedrun.com's best glitched times add up to 7:13.84, each course beats them, and courses 1 to 5 also beat MUGG's unpublished tool-assisted times (none known for 6 to 8). **Plays on BizHawk's Gambatte core** |
+| [BreakThru](nes/breakthru/) | pacifist (nothing destroyed, no shot fired) | 6:35.98 | 23,798 | [publication 2789M](https://tasvideos.org/2789M) by MESHUGGAH, 23,778 frames: 20 **slower**, but that run destroys 378 targets and this one none |
 
 ## Debug code category
 
