@@ -39,6 +39,11 @@ entered by a person.
    follows about 50 pixels behind so he walks the 188 pixels to the end
    of the plank without stopping. No sword hit is needed.
 
+**Nobody is hit in this run.** The sword is swung three times and touches no one.
+Two pirates (frames 12,234 and 17,583) and Hook (19,474) walk off an edge by
+themselves; Hook does so because Peter leads him onto the plank, and the game
+can't end without that fall.
+
 | Room | Starts (frame) | Room time (frames) |
 |---|---|---|
 | intro | 1 | 170 |

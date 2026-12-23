@@ -19,6 +19,10 @@ Reset, Game Genie, RAM edits or emulator tricks. It is 169 frames shorter than
 [publication 2453](https://tasvideos.org/2453M) by devanwolf (7:27.58, 26,899
 frames), on the same route.
 
+**Both runs are also pacifist: no one is killed.** The cans hit obstacles, and in
+the normal run one stuns a harpooner in Argentum (frame 18,387) for 63 frames;
+he then gets up. We counted this afterwards, frame by frame.
+
 ## How the run works
 
 1. **The route** is devanwolf's. Hidden warps in Colorado, Nevada and Snake
