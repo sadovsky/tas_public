@@ -89,10 +89,10 @@ frame is 1.
     the ship gets no more input and is lost there (frame 65,404).
 
 **How the inputs were found.** Every stage was searched from the real end of the one
-before. The search ran the game itself, 8 frames a step, kept hundreds of positions
-at a time and dropped every line in which the score changed. The wall in stage 2 and
-the mesh in stage 6 were searched frame by frame, with an exact map of what could
-still be reached.
+before. The search ran the game itself, 8 frames a step, kept between a dozen
+and a few hundred positions at a time, depending on the stage, and dropped every line
+in which the score changed. The wall in stage 2 and the mesh in stage 6 were searched
+frame by frame, with an exact map of what could still be reached.
 
 **How kills were counted:** inside BizHawk, on every frame, in two ways: each enemy
 slot that turns into an explosion, and each change of the score. Up to the last input
