@@ -41,6 +41,7 @@ the category, time, timing rule, comparison and how to verify it.
 | [Championship Rally](nes/championship-rally/) | Win the Monte Carlo (in-game time) | 5:42.60 in-game | 19,088 | first TAS; speedrun.com record 6:21.46 in-game (Edo_87). TURBO intake, on days drawn below zero so the engine never overheats. **PAL cartridge: plays on BizHawk's NesHawk core with Region: PAL** |
 | [Kick Off](nes/kick-off/) | Win% (pitch-side press to FULL TIME) | 6:30.99 | 19,552 | first TAS; speedrun.com record 6:46 (Oreb7), whole seconds. **PAL cartridge: plays on BizHawk's NesHawk core with Region: PAL** |
 | [Solaris](a2600/solaris/) (Atari 2600) | any% | 7:05.8 | 25,516 | no earlier completion found on TASVideos or speedrun.com (looked up 2026-12-22). Leaves quadrant 10 with 85 on the clock and empties the tank on purpose. **Plays on BizHawk's Atari2600Hawk core** |
+| [Vanguard](a2600/vanguard/) (Atari 2600) | 1 Loop, maps skipped with SELECT (RESET to the 1 on the map) | 2:14.6 | 8,066 | speedrun.com record 5:24 (Joe Pulito), which keeps the maps: with them ours is 2:28.3. Two ships lost on purpose. **Plays on BizHawk's Atari2600Hawk core** |
 
 ## Debug code category
 
