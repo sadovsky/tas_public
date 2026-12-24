@@ -1,7 +1,9 @@
 # Indiana Jones and the Temple of Doom (NES): pacifist in 7:44.6 (27,921 frames)
 
 **Pacifist here means:** Indy kills nobody and loses no life. 59 guards fall to their
-deaths by themselves and Mola Ram burns by himself, for no points.
+deaths by themselves and Mola Ram burns by himself, for no points. Two more
+guards are on the rope bridge when Indy meets Mola Ram and it goes down. That makes the word
+arguable; see below.
 
 Tool-assisted run made by AI agents (Claude) under human direction.
 
