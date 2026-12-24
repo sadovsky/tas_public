@@ -1,12 +1,13 @@
-# Bokosuka Wars (Famicom): one kill in 3:41.62 (13,319 frames)
+# Bokosuka Wars (Famicom): one kill (the fewest possible) in 3:41.62 (13,319 frames)
 
 Tool-assisted run made by AI agents (Claude) under human direction.
 
 | Run | Time | Frames | Movie file |
 |---|---|---|---|
-| one kill | 3:41.62 | 13,319 | [bokosuka-wars-one-kill.bk2](bokosuka-wars-one-kill.bk2) |
+| one kill (the fewest possible) | 3:41.62 | 13,319 | [bokosuka-wars-one-kill.bk2](bokosuka-wars-one-kill.bk2) |
 
-**Category: one kill.** One round from power-on to the victory over King Ogreth, no
+**Category: one kill (the fewest possible).** This is not a pacifist run, because King
+Ogreth has to die, but it is the closest to one that the game allows. One round from power-on to the victory over King Ogreth, no
 codes. What that means here:
 
 - **One enemy dies: King Ogreth.** The round only ends when he is dead, so he

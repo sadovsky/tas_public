@@ -1,16 +1,16 @@
-# Binary Land (Famicom): all 99 rounds, nobody harmed, in 22:40.53 (81,766 frames)
+# Binary Land (Famicom): pacifist, all 99 rounds, in 22:40.53 (81,766 frames)
 
 Tool-assisted run made by AI agents (Claude) under human direction.
 
 | Run | Time | Frames | Movie file |
 |---|---|---|---|
-| all 99 rounds, pacifist | 22:40.53 | 81,766 | [binary-land-pacifist.bk2](binary-land-pacifist.bk2) |
+| pacifist, all 99 rounds | 22:40.53 | 81,766 | [binary-land-pacifist.bk2](binary-land-pacifist.bk2) |
 
-**Category: all 99 rounds in one game, nobody harmed.** From power-on to the goal of
+**Category: pacifist, all 99 rounds in one game.** Pacifist means that no enemy, bird or
+penguin is harmed and no life is lost. From power-on to the goal of
 round 99, no codes. What that means here:
 
-- **No enemy, no bird and no penguin is harmed, and no life is lost.** No spider is
-  sprayed or run over. The baby, which kills enemies, never appears.
+- **Nobody is harmed.** No spider is sprayed or run over. The baby, which kills enemies, never appears.
 - **There is no ending.** After round 99 the game goes on with round 1. The run stops
   at the goal of round 99.
 - **The 20 bonus rounds are played.** Losing them on purpose takes no life and would
