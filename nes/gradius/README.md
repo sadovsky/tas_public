@@ -1,17 +1,17 @@
-# Gradius: one loop without kills in 17:22.90 (62,677 frames)
+# Gradius: pacifist, one loop in 17:22.90 (62,677 frames)
 
 Tool-assisted run made by AI agents (Claude) under human direction.
 
 | Run | Time | Frames | Movie file |
 |---|---|---|---|
-| no kills | 17:22.90 | 62,677 | [gradius-no-kill.bk2](gradius-no-kill.bk2) |
+| pacifist, one loop | 17:22.90 | 62,677 | [gradius-no-kill.bk2](gradius-no-kill.bk2) |
 
 **This is not the fastest run of the game.** It is 23,536 frames **longer** than
 the published [711M](https://tasvideos.org/711M) by adelikat (39,141 frames). By
 its author's account that run uses two warps that need kills, and one deliberate
 death.
 
-**Category: no kills.** All seven stages from power-on to "CONGRATULATIONS!", one
+**Category: pacifist** (no kills). All seven stages from power-on to "CONGRATULATIONS!", one
 player, no codes. What that means here:
 
 - **The player kills nothing and loses no life.** The score is 0 until the ending.
