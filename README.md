@@ -48,6 +48,7 @@ the category, time, timing rule, comparison and how to verify it.
 | [Ghostbusters II](gb/ghostbusters-ii/) (Game Boy) | any% | 18:20.36 | 65,722 | none known (no TAS and no speedrun.com board found). **Plays on BizHawk's Gambatte core** |
 | [Adventure Island](gb/adventure-island/) (Game Boy) | warpless, all 40 stages and 8 bosses | 28:06.0 | 100,702 | none published. speedrun.com record 33:58, played by a person in real time. **Plays on BizHawk's Gambatte core** |
 | [Adventure Island](gb/adventure-island/) (Game Boy) | any%, three key warps | 23:21.6 | 83,713 | none published. speedrun.com record 25:58, played by a person in real time. **Plays on BizHawk's Gambatte core** |
+| [Dragon Warrior I](gb/dragon-warrior-1/) (Game Boy Color) | any% | 17:33.40 | 62,917 | none published. speedrun.com record (English) 1:25:48, played by a person in real time. One death on purpose. **Plays on BizHawk's Gambatte core** |
 | [BreakThru](nes/breakthru/) | pacifist (nothing destroyed, no shot fired) | 6:35.98 | 23,798 | [publication 2789M](https://tasvideos.org/2789M) by MESHUGGAH, 23,778 frames: 20 **slower**, but that run destroys 378 targets and this one none |
 | [Final Command: Akai Yousai](nes/final-command/) (Famicom Disk System) | any%, one player | 6:28.94 | 23,375 | no TAS found. speedrun.com record 6:43 with loads, 6:05 without; by its clock (jeep control to the last hit) ours is 5:52.92 and 5:08.89. **Disk game: plays on BizHawk's NesHawk core and needs the disk BIOS** |
 | [The Quest of Ki](nes/quest-of-ki/) (Famicom) | Good Ending, all special floors (61 to 100) | 16:49.85 | 60,691 | speedrun.com record 18:12 (nico, 2010), played by a person in real time; by its clock (Normal Start to the congratulations screen) ours is 16:47.9. The published tool-assisted run, [3363M](https://tasvideos.org/3363M), stops at floor 60. One Reset after floor 60, which the category allows. **Plays on BizHawk's NesHawk core, not the default quickerNES** |
@@ -124,6 +125,14 @@ Runs that use a debug menu, level select or cheat code the game itself offers, e
 | [Mission: Impossible](nes/mission-impossible/) | 0:49.04 | 2,947 | [publication 3178](https://tasvideos.org/3178M) by Zakem66 (normal run, 23:27.52); pad-2 password YGKX to the final terminal, board game drawn twelve times |
 | [Baby Boomer](nes/baby-boomer/) | 1:45.34 | 6,331 | none on TASVideos (speedrun.com Any% Controller: 12:21 by mooware); A+B+Up switch, ten level skips, level 10 played with the controller sight |
 | [Turok: Battle of the Bionosaurs](gb/turok/) (Game Boy) | 1:28.35 | 5,277 | none published (speedrun.com, whole game on hard without codes: 23:48); fly cheat and built password to the last world. **Plays on BizHawk's Gambatte core** |
+| [Gex: Enter the Gecko](gb/gex-enter-the-gecko/) (Game Boy Color) | 1:30.98 | 5,434 | none published; password with every remote and 99 lives, last level played. **Plays on BizHawk's Gambatte core** |
+| [Galaga: Destination Earth](gb/galaga-destination-earth/) (Game Boy Color) | 0:39.01 | 2,330 | none published; password _JDHWM (first place blank), wave 80 of 80 played. **Plays on BizHawk's Gambatte core** |
+| [Earthworm Jim: Menace 2 the Galaxy](gb/earthworm-jim-menace-2/) (Game Boy Color) | 0:38.61 | 2,306 | none published; built password, last boss fought. Also a password straight to the ending: 0:08.59, 513 frames. **Plays on BizHawk's Gambatte core** |
+| [Q\*bert](gb/q-bert-gbc/) (Game Boy Color) | 0:11.94 | 713 | none published; built password (round 21 of 20) straight to the ending. **Plays on BizHawk's Gambatte core** |
+| [X-Men: Wolverine's Rage](gb/x-men-wolverines-rage/) (Game Boy Color) | 0:17.91 | 1,070 | [publication 2496](https://tasvideos.org/2496M) (normal run, 11:31.19); password 3-7-0-5 straight to the ending. **Plays on BizHawk's Gambatte core** |
+| [Spawn](gb/spawn/) (Game Boy Color) | 0:17.46 | 1,043 | none published; four-skulls code on Hard, full ending. Also on Easy, with the short ending: 0:13.31, 795 frames. **Plays on BizHawk's Gambatte core** |
+| [The Smurfs' Nightmare](gb/smurfs-nightmare/) (Game Boy Color) | 0:39.45 | 2,356 | none published; title skip code and the last password. **Plays on BizHawk's Gambatte core** |
+| [Spider-Man](gb/spider-man/) (Game Boy Color) | 0:58.75 | 3,509 | none published; built password MXYZY straight to the ending. **Plays on BizHawk's Gambatte core** |
 
 Times count frames from power-on at the NES rate (60.0988 fps), or at
 the PAL rate (50.007 fps) for PAL cartridges, except where a row says
