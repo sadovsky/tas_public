@@ -47,8 +47,8 @@ is 1.
    a wall object with it for two bombs, and blows open a hidden door at the top right.
    This is a warp: it leads to a hidden level, and that one leads to wave 9, the Temple
    of Doom.
-2. **The hidden level, one shot.** At the bottom, Indy shoots a skull on the wall (frame 4,388), hooks the
-   whip on it and swings across a gap to the island with the exit.
+2. **The hidden level, one shot.** At the bottom, Indy shoots a skull on the wall (frame
+   4,388), hooks the whip on it and swings across a gap to the island with the exit.
 3. **Choosing the rocks.** The lava field in the temple is crossed on rocks that rise and
    sink. Which kinds of rock can rise is drawn once, when the temple loads (`$0394` and
    `$0395`). The game's random number (`$0113`) runs on while the wave screen is shown, so
@@ -59,7 +59,7 @@ is 1.
    shots, and the score gives an extra life.
 5. **The lava field.** There are at most four rocks at a time (`$037B`-`$037E`). A rock
    rises, is safe for 90 frames, deadly for 54, safe again for 24 and then sinks. A pistol
-   shot fixes a rock for good, but it is deadly for the first moments after the hit. The
+   shot fixes a rock for good, but it is deadly for the first moments after the hit.
    While the game is paused the rocks stand still but the random number runs on, so the
    13 pauses between frames 7,722 and 9,113 change where the next rocks come up. The climb
    uses four shots (frames 9,518, 9,552, 9,607 and 9,750), all from the top of the
