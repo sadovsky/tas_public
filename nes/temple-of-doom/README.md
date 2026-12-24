@@ -1,17 +1,20 @@
-# Indiana Jones and the Temple of Doom: no kills in 7:44.6 (27,921 frames)
+# Indiana Jones and the Temple of Doom (NES): pacifist in 7:44.6 (27,921 frames)
+
+**Pacifist here means:** Indy kills nobody and loses no life. 59 guards fall to their
+deaths by themselves and Mola Ram burns by himself, for no points.
 
 Tool-assisted run made by AI agents (Claude) under human direction.
 
 | Run | Time | Frames | Movie file |
 |---|---|---|---|
-| no kills | 7:44.6 | 27,921 | [temple-of-doom-no-kill.bk2](temple-of-doom-no-kill.bk2) |
+| pacifist | 7:44.6 | 27,921 | [temple-of-doom-pacifist.bk2](temple-of-doom-pacifist.bk2) |
 
-**This is a no-kill run, not a fastest one.** The human any% record on speedrun.com is
+**This is a pacifist run, not a fastest one.** The human any% record on speedrun.com is
 3:13, with kills. This run is also **not optimised for time**. The cave alone takes
 11,632 frames and has the most room to improve.
 
-**Category: no kills.** The Mindscape version from power-on to "YOU WIN", one player, no
-codes. What that means here:
+**Category: pacifist.** The Mindscape version from power-on to "YOU WIN", one player, no
+codes. In detail:
 
 - **The player kills nobody,** by weapon or by touch, and loses no life.
 - **59 guards fall to their deaths by themselves.** They run after Indy and go over the
@@ -107,4 +110,4 @@ game, because the random number depends on leftover CPU time. For the same reaso
 would very likely not work on a real console · ROM: Indiana Jones and the Temple of Doom
 (USA), the Mindscape release, not Tengen's, 196,624 bytes with the 16-byte header, SHA-1
 FF85291101E5CDB71E4C29875E20B557EB97B269 (as BizHawk shows it) · Movie file:
-[temple-of-doom-no-kill.bk2](temple-of-doom-no-kill.bk2)
+[temple-of-doom-pacifist.bk2](temple-of-doom-pacifist.bk2)
