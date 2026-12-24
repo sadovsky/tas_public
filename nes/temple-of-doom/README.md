@@ -2,8 +2,8 @@
 
 **Pacifist here means:** Indy kills nobody and loses no life. 59 guards fall to their
 deaths by themselves and Mola Ram burns by himself, for no points. Two more
-guards are on the rope bridge when Indy meets Mola Ram and it goes down. That makes the word
-arguable; see below.
+guards are on the rope bridge when the ending starts. The game never marks them as
+falling or dying. It removes them when the next level loads, as at the exits before.
 
 Tool-assisted run made by AI agents (Claude) under human direction.
 
@@ -22,10 +22,15 @@ codes. In detail:
 - **59 guards fall to their deaths by themselves.** They run after Indy and go over the
   edges. The game pays no points for them, and none of them was whipped first. The route
   does not try to prevent these falls.
-- **Two more guards are on the rope bridge when it goes down.** Walking into Mola Ram
-  starts the game's ending, and the bridge drops out of the picture with everyone on it.
-  Indy and Mola Ram are next seen on the last ladder, the guards are not seen again. The
-  game pays nothing for them, and they are not among the 59.
+- **Two more guards are on the rope bridge when the ending starts,** and on screen it can
+  look as if they fall to their deaths. Indy touches Mola Ram (frame 26,672), the picture
+  scrolls, and the bridge drops out of view with everyone on it. Indy and Mola Ram are
+  next seen on the last ladder, the guards are not seen again. In memory nobody dies:
+  the two guards move down by the same 4 pixels a frame as Indy, and their state flag
+  (`$C0` + slot) stays `$00`. A guard who really falls gets `$20`, as all 59 did. When the
+  next level loads (frame 26,720) their slots (`$0165`-`$0167`) are emptied with `$FF`, for
+  no points. The same happened to guards still active at three earlier exits (frames
+  4,971, 11,358 and 12,237). They are not among the 59.
 - **Mola Ram burns by himself** on the last ladder, also for 0 points. We found no way to
   finish the game with him alive.
 - **Weapons are used on things, not on people:** 12 pistol shots (4 at lava rocks, 7 at
