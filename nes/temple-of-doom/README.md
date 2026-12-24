@@ -20,11 +20,15 @@ codes. In detail:
 - **59 guards fall to their deaths by themselves.** They run after Indy and go over the
   edges. The game pays no points for them, and none of them was whipped first. The route
   does not try to prevent these falls.
+- **Two more guards are on the rope bridge when it goes down.** Walking into Mola Ram
+  starts the game's ending, and the bridge drops out of the picture with everyone on it.
+  Indy and Mola Ram are next seen on the last ladder, the guards are not seen again. The
+  game pays nothing for them, and they are not among the 59.
 - **Mola Ram burns by himself** on the last ladder, also for 0 points. We found no way to
   finish the game with him alive.
 - **Weapons are used on things, not on people:** 12 pistol shots (4 at lava rocks, 7 at
-  pegs, 1 that hits nothing), 2 bombs at hidden doors and 1 swing of the sword at a
-  wall object that holds bombs. The whip is for swinging.
+  skulls on the wall, 1 that hits nothing), 2 bombs at hidden doors and 1 swing of the
+  sword at a wall object that holds bombs. The whip is for swinging.
 
 No Reset, Game Genie, RAM edits or opposite directions.
 
@@ -43,7 +47,7 @@ is 1.
    a wall object with it for two bombs, and blows open a hidden door at the top right.
    This is a warp: it leads to a hidden level, and that one leads to wave 9, the Temple
    of Doom.
-2. **The hidden level, one shot.** At the bottom, Indy shoots a peg (frame 4,388), hooks the
+2. **The hidden level, one shot.** At the bottom, Indy shoots a skull on the wall (frame 4,388), hooks the
    whip on it and swings across a gap to the island with the exit.
 3. **Choosing the rocks.** The lava field in the temple is crossed on rocks that rise and
    sink. Which kinds of rock can rise is drawn once, when the temple loads (`$0394` and
@@ -56,19 +60,22 @@ is 1.
 5. **The lava field.** There are at most four rocks at a time (`$037B`-`$037E`). A rock
    rises, is safe for 90 frames, deadly for 54, safe again for 24 and then sinks. A pistol
    shot fixes a rock for good, but it is deadly for the first moments after the hit. The
-   climb uses four shots (frames 9,518, 9,552, 9,607 and 9,750), all from the top of the
-   island in the middle, and reaches the far side at frame 10,260.
+   While the game is paused the rocks stand still but the random number runs on, so the
+   13 pauses between frames 7,722 and 9,113 change where the next rocks come up. The climb
+   uses four shots (frames 9,518, 9,552, 9,607 and 9,750), all from the top of the
+   island in the middle, and Indy reaches the far side at frame 10,260.
 6. **The statue.** Touching it (frame 10,983) pays 10,000 points and opens a hidden exit
    in the hall. The last bomb opens the next hidden exit, in the bridge room (12,230).
    The game picks at random where that one is. A wait before leaving the hall makes it
    fall into the very room Indy arrives in.
-7. **The cave.** It is a climb of 108 rows. Six pegs need a shot each before the whip can
+7. **The cave.** It is a climb of 108 rows. Six skulls need a shot each before the whip can
    hook on. The run arrives with seven shots and leaves with none. An earlier version of
    this part, made on another emulator core, whipped a flying enemy to death. It was
    thrown away.
-8. **The rope bridge.** Eight more guards run after Indy and fall. Walking into Mola Ram
-   starts the ending (frame 26,672). No weapon is needed, and the 1,000 points are
-   the game's bonus for that, not for a kill.
+8. **The rope bridge.** Eight more guards run after Indy and fall, two others stay right
+   behind him. Walking into Mola Ram starts the ending (frame 26,672) and the bridge goes
+   down with all four on it. No weapon is needed, and the 1,000 points are the game's
+   bonus for starting the ending.
 9. **The last ladder.** Mola Ram climbs ahead of Indy. Touching him would throw him down
    for 10,000 points, and that would be the player's kill. So Indy stays about 40
    pixels below him. At the top Mola Ram goes up in flames by himself (frame 27,646).
