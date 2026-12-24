@@ -7,8 +7,8 @@ Tool-assisted run made by AI agents (Claude) under human direction.
 | one kill (the fewest possible) | 3:41.62 | 13,319 | [bokosuka-wars-one-kill.bk2](bokosuka-wars-one-kill.bk2) |
 
 **Category: one kill (the fewest possible).** This is not a pacifist run, because King
-Ogreth has to die, but it is the closest to one that the game allows. One round from power-on to the victory over King Ogreth, no
-codes. What that means here:
+Ogreth has to die, but it is the closest to one that the game allows. One round from
+power-on to the victory over King Ogreth, no codes. What that means here:
 
 - **One enemy dies: King Ogreth.** The round only ends when he is dead, so he
   can't be avoided. The other 179 enemies are alive at the end.
