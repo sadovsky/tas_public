@@ -134,6 +134,8 @@ Runs that use a debug menu, level select or cheat code the game itself offers, e
 | [The Smurfs' Nightmare](gb/smurfs-nightmare/) (Game Boy Color) | 0:39.45 | 2,356 | none published; title skip code and the last password. **Plays on BizHawk's Gambatte core** |
 | [Spider-Man](gb/spider-man/) (Game Boy Color) | 0:58.75 | 3,509 | none published; built password MXYZY straight to the ending. **Plays on BizHawk's Gambatte core** |
 | [Godzilla: Monster of Monsters! (password + ACE)](nes/godzilla/ace/) | 0:27.69 | 1,664 | a showcase, not a record: two computed passwords and the controllers type in a program, and Angilas plays a stage; the known password START T0 END shows the ending much sooner |
+| [Overlord](nes/overlord/) | any%, hardest enemy (no codes) | 3:39.70 | 13,204 | [publication 4239M](https://tasvideos.org/4239M) by FatRatKnight & link_7777, 14,268 frames: 1,064 faster. The route idea is theirs, all inputs are new; timed on different versions of the same core. **Plays on BizHawk's NesHawk core, not the default quickerNES** |
+| [Break Time: The National Pool Tour](nes/break-time/) | whole tour, shoot-offs skipped by holding Start (no codes) | 11:44.84 | 42,360 | [publication 4854M](https://tasvideos.org/4854M) by ShesChardcore, 55,476 frames: 13,116 faster, but **not like for like**: that run plays the five shoot-offs, which are about 8,780 of those frames. **Plays on BizHawk's NesHawk core, not the default quickerNES** |
 
 Times count frames from power-on at the NES rate (60.0988 fps), or at
 the PAL rate (50.007 fps) for PAL cartridges, except where a row says
