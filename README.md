@@ -133,6 +133,7 @@ Runs that use a debug menu, level select or cheat code the game itself offers, e
 | [Spawn](gb/spawn/) (Game Boy Color) | 0:17.46 | 1,043 | none published; four-skulls code on Hard, full ending. Also on Easy, with the short ending: 0:13.31, 795 frames. **Plays on BizHawk's Gambatte core** |
 | [The Smurfs' Nightmare](gb/smurfs-nightmare/) (Game Boy Color) | 0:39.45 | 2,356 | none published; title skip code and the last password. **Plays on BizHawk's Gambatte core** |
 | [Spider-Man](gb/spider-man/) (Game Boy Color) | 0:58.75 | 3,509 | none published; built password MXYZY straight to the ending. **Plays on BizHawk's Gambatte core** |
+| [Godzilla: Monster of Monsters! (password + ACE)](nes/godzilla/ace/) | 0:27.69 | 1,664 | a showcase, not a record: two computed passwords and the controllers type in a program, and Angilas plays a stage; the known password START T0 END shows the ending much sooner |
 
 Times count frames from power-on at the NES rate (60.0988 fps), or at
 the PAL rate (50.007 fps) for PAL cartridges, except where a row says
