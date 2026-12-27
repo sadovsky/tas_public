@@ -45,10 +45,13 @@ with one reached by winning the game.
 header selects it; quickerNES is the default), power-on start · ROM: Star Trek
 - 25th Anniversary (USA), SHA-1 9919837259C797EEA8862E0AE352FC3F587F4E91
 without the 16-byte header, 26866222C9131A761FC4B8338877332388B09AA0 with it.
-The ACE movie does not work in FCEUmm or Mesen; the Mesen version of that check
-is not in our notes. The buttons were found for NesHawk only. The ordinary code
-also works in Mesen, and in FCEUmm one frame later. Without the buttons after
-the landing, or with the last 25 frames one frame late, there is no ending. Not
-tested on a console.
+The buttons of the ACE movie were found for NesHawk. **In Mesen 2.1.1 the ACE
+movie does not work as recorded.** It reaches the ending there when it starts
+one frame later with the memory all 00 at power-on, 1 of 6 tries (memory all 00
+or all FF, 0 to 2 frames later). In FCEUmm and Mesen 0.9.9 the same tries all
+failed (12 in total). The ordinary code works in Mesen 2.1.1 (6 of 6 tries), in
+Mesen 0.9.9 with the memory all 00, and in FCEUmm one frame later. Without the
+buttons after the landing, or with the last 25 frames one frame late, there is
+no ending. Not tested on a console.
 
 **Credits:** We haven't found the ACE or the ending code elsewhere.
