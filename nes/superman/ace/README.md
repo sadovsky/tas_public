@@ -57,3 +57,6 @@ search emulator). Not tested on a console.
 **Credits:** an earlier session of ours found the jump and the way over the
 spark, with a run of 5,611 frames. We haven't found this elsewhere (two web
 searches).
+
+**Video:** [Superman (NES) ACE TAS: His Power Gauges Run as Code and Start the
+Ending in 44 Seconds](https://youtu.be/2K5k80-naBc)
