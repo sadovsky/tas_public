@@ -182,6 +182,7 @@ Runs that type a password the game accepts, built from its own checksum rule, wi
 | [Vegas Dream](nes/vegas-dream/) | password (message) with $99,999,999 | 0:51.30 | 3,083 | [publication 7331M](https://tasvideos.org/7331M) by ninespaces wins without a password and is faster: 2,945 frames. **Plays on BizHawk's NesHawk core, not the default quickerNES** |
 | [Swords and Serpents](nes/swords-and-serpents/) | password, dungeon data typed in, last fight played | 2:09.79 | 7,800 | none known. **Plays on BizHawk's NesHawk core, not the default quickerNES** |
 | [Times of Lore](nes/times-of-lore/) | password, story state typed in | 2:21.10 | 8,480 | none known. Not optimized. **Plays on BizHawk's NesHawk core, not the default quickerNES** |
+| [King's Quest V](nes/kings-quest-v/) | password, last round of the duel played, final scene | 4:04.60 | 14,700 | [publication 4441M](https://tasvideos.org/4441M) by FractalFusion plays the whole game, 30:59.69. Not optimized. Same folder: a curiosity, a death titled THE END with 261 out of 260 points. **Plays on BizHawk's NesHawk core, not the default quickerNES** |
 | [The Adventures of Rad Gravity](nes/adventures-of-rad-gravity/) | password, last two fights played | 5:00.36 | 18,051 | [publication 2850M](https://tasvideos.org/2850M) by Blublu and Alyosha plays the whole game, 16:45.69. Not optimized. **Plays on BizHawk's NesHawk core, not the default quickerNES** |
 
 Times count frames from power-on at the NES rate (60.0988 fps), or at
