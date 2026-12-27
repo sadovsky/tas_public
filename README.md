@@ -166,6 +166,7 @@ Runs that make an unmodified game execute its own memory, a typed password or th
 | [Rackets & Rivals](nes/rackets-rivals/ace/) (PAL) | password + ACE, four controllers | 0:19.00 | 950 | none known. **Presses Up+Down together** on two controllers. **Plays on BizHawk's NesHawk core, not the default quickerNES** |
 | [Mad Max](nes/mad-max/ace/) | ACE, no password | 0:20.33 | 1,222 | our [any% run](nes/mad-max/), 21,218 frames. **Presses Up+Down together** on two frames. **Plays on BizHawk's NesHawk core, not the default quickerNES** |
 | [Hokkaidou Rensa Satsujin: Okhotsk ni Kiyu](nes/okhotsk-ni-kiyu/ace/) (Famicom) | password + ACE, to the staff roll | 0:23.69 | 1,424 | an ordinary password took 2,572 frames (same folder, no ACE); neither is optimized. **Plays on BizHawk's NesHawk core, not the default quickerNES** |
+| [Tecmo NBA Basketball](nes/tecmo-nba-basketball/ace/) | ACE, no password, no season played | 0:24.46 | 1,470 | champion Atlanta Hawks. Same folder: 1,416 frames with a garbled champion name. A season that the game works out by itself, without a glitch, took 9,543 frames in our run. **Needs two controllers, with opposite directions, and a cartridge without a saved season. Plays on BizHawk's NesHawk core, not the default quickerNES;** not in Mesen 2.1.1 |
 | [The Lone Ranger](nes/lone-ranger/ace/) | password + ACE | 0:30.70 | 1,845 | [submission 3345](https://tasvideos.org/3345S) (cancelled) plays the whole game, 49:31.16. **Works in BizHawk's NesHawk core only:** it runs the answers of the picture chip's registers, fails in FCEUmm and Mesen, and is not expected to work on a console |
 | [Star Trek: 25th Anniversary](nes/star-trek-25th-anniversary/ace/) | access code + ACE | 0:40.18 | 2,415 | an ordinary access code is faster (same folder, 1,000 frames, no ACE). **Plays on BizHawk's NesHawk core, not the default quickerNES** |
 | [Little Ninja Brothers](nes/little-ninja-brothers/ace/) | password + ACE, two controllers | 0:42.20 | 2,536 | the developer password ENDING is faster: our [run](nes/little-ninja-brothers/), 2,410 frames. **Presses Up+Down together.** **Plays on BizHawk's NesHawk core, not the default quickerNES** |
@@ -176,6 +177,8 @@ Runs that make an unmodified game execute its own memory, a typed password or th
 | [Kid Icarus](nes/kid-icarus/ace/) (European version, Rev 1, PAL) | password + ACE | 1:39.99 | 5,000 | **not the fast way:** passwords that ask for the ending directly have been public since 2021 (Appeniclaic); one of that kind needs 308 frames in our test. **Plays on BizHawk's NesHawk core, not the default quickerNES;** works in Mesen 2.1.1 set to PAL, too |
 | [Child's Quest](nes/childs-quest/ace/) (Famicom) | password + ACE | 3:06.01 | 11,179 | the ending starts at 0:39.8. The known debug code is much faster: the ending starts on frame 249. **Plays on BizHawk's NesHawk core, not the default quickerNES** |
 | [Mr. Gimmick](nes/mr-gimmick/game-end-glitch/) (PAL) | game end glitch with sub-frame input, not ACE | 0:00.64 | 32 | none known. Changes the buttons many times within a frame, which no normal controller can. **Plays on BizHawk's SubNESHawk core** |
+
+ACE with a debug code: [Willow](nes/willow/ace/), see the debug code table above.
 
 ## Password runs
 

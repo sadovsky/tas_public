@@ -60,3 +60,6 @@ whole movie one frame late. Not tested on a console.
 
 **Credits:** the debug mode and passwords for it were found and published by
 others. We haven't found this jump elsewhere.
+
+**Video:** [168 Hit Points Run the Ending: Willow by ACE
+(NES)](https://youtu.be/6lk_TLnxTR0)
