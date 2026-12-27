@@ -15,9 +15,11 @@ that.** The game is unmodified: no Game Genie, no memory edits. Controller 1
 only. No Reset and no sub-frame input. It is made for the first version of the
 USA cartridge.
 
-**How:** The agents disassembled the ROM with R.O.B., an annotated 6502
-disassembler ([github.com/sadovsky/rob](https://github.com/sadovsky/rob)), and
-found the missing check in the listing. Programs they wrote then worked out the
+**How:** A search program of ours found the lead: it takes the values that a
+password carries, changes them while the game runs, and watches for jumps to
+wrong places. The listing of the ROM, made with R.O.B., an annotated 6502
+disassembler ([github.com/sadovsky/rob](https://github.com/sadovsky/rob)), then
+explained it. Programs that the agents wrote worked out the password and the
 inputs. No inputs were played or entered by a person.
 
 ## How the run works
