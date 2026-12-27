@@ -47,11 +47,15 @@ header selects it; quickerNES is the default), power-on start · ROM: Star Trek
 without the 16-byte header, 26866222C9131A761FC4B8338877332388B09AA0 with it.
 The buttons of the ACE movie were found for NesHawk. **In Mesen 2.1.1 the ACE
 movie does not work as recorded.** It reaches the ending there when it starts
-one frame later with the memory all 00 at power-on, 1 of 6 tries (memory all 00
-or all FF, 0 to 2 frames later). In FCEUmm and Mesen 0.9.9 the same tries all
-failed (12 in total). The ordinary code works in Mesen 2.1.1 (6 of 6 tries), in
+one frame later and the memory at power-on is all 00 or has BizHawk's pattern:
+2 of 12 tries (memory all 00, all FF, random or BizHawk's pattern, 0 to 2
+frames later). In FCEUmm and Mesen 0.9.9 it failed in all 12 tries (memory all
+00 or all FF). The ordinary code works in Mesen 2.1.1 (12 of 12 tries), in
 Mesen 0.9.9 with the memory all 00, and in FCEUmm one frame later. Without the
 buttons after the landing, or with the last 25 frames one frame late, there is
 no ending. Not tested on a console.
 
 **Credits:** We haven't found the ACE or the ending code elsewhere.
+
+**Video:** [The Buttons Are the Program: Star Trek 25th Anniversary's Ending by
+ACE (NES)](https://youtu.be/YpEHPAnbIkQ)
