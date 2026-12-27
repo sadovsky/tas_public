@@ -64,3 +64,6 @@ a console.
 
 **Credits:** we haven't found this elsewhere, after one web search, also under
 the game's other title, The Legend of Prince Valiant.
+
+**Video:** [Kingdom Crusade (Game Boy): Up + Down for Two Frames, and the War
+Is Won (ACE)](https://youtu.be/6b_FXOMw988)
