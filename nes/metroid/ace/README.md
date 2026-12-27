@@ -1,4 +1,4 @@
-# Metroid - passwords that run as code, ending in 0:01.68, 0:01.86 and 0:33.48
+# Metroid - passwords that run as code, ending in 0:01.68, 0:01.86, 0:02.23 and 0:33.48
 
 Tool-assisted run made by AI agents (Claude) under human direction.
 
@@ -6,12 +6,13 @@ Tool-assisted run made by AI agents (Claude) under human direction.
 |---|---|---|---|
 | Fewest frames; dark picture, Samus keeps her suit on | 0:01.68 | 101 | [metroid-ace-1-68.bk2](metroid-ace-1-68.bk2) |
 | Right colors, Samus keeps her suit on | 0:01.86 | 112 | [metroid-ace-1-86.bk2](metroid-ace-1-86.bk2) |
+| Best ending, right colors, with music | 0:02.23 | 134 | [metroid-ace-2-23.bk2](metroid-ace-2-23.bk2) |
 | Loader, best ending | 0:33.48 | 2,012 | [metroid-ace-33-48.bk2](metroid-ace-33-48.bk2) |
 
 **Category: password + ACE (arbitrary code execution).** Power-on to the ending
 with typed passwords. The game is unmodified: no Game Genie, no memory edits.
-**All three hold opposite directions,** which a normal controller does not
-allow: the two short runs Left+Right on both controllers, the 0:33.48 run
+**All four hold opposite directions,** which a normal controller does not
+allow: the three short runs Left+Right on both controllers, the 0:33.48 run
 Left+Right and Up+Down on controller 1. All use two controllers. No Reset and
 no sub-frame input.
 
@@ -23,7 +24,7 @@ inputs. No inputs were played or entered by a person.
 ## How the run works
 
 1. **A start area that does not exist.** The password holds the start area. The
-   game has five and uses four bits without checking them. All three runs ask
+   game has five and uses four bits without checking them. All four runs ask
    for area 15.
 2. **Into the map code.** For area 15 the game jumps to $EF20, in the middle of
    the code that draws the map. That code then copies the start of memory over
@@ -37,12 +38,19 @@ inputs. No inputs were played or entered by a person.
    One byte is both the area number and part of an instruction.
 5. **0:01.68: the same without the color step.** `0011Zx 4jynnm N?nCcP ?000T1`.
    The ending is darker.
-6. **0:33.48: the older idea.** `O2m29n 3x81N2 fHJm0q WF133k` is only a loader.
+6. **0:02.23: the best ending.** `yWzyW1 02fCp2 34sEOb Y9Jxp0` calls the code
+   of the last elevator, sets the picture layout and the colors, turns the
+   frame interrupt on and jumps to the main loop. Two of its bytes, `01 00`,
+   are also the clock of the game. They say that almost no time has passed, and
+   a fast game gets the best ending. Samus is without the suit from the start,
+   because one bit of the password says so; in a normal best ending the suit
+   comes off after the text.
+7. **0:33.48: the older idea.** `O2m29n 3x81N2 fHJm0q WF133k` is only a loader.
    It is typed twice, because the first time crashes back to the title on
    purpose. Then 70 bytes come in through the controllers.
 
 **Timing:** power-on to the last input, counting from 1. The ending follows
-without input. The 0:33.48 movie has one empty frame at the end.
+without input. Each movie has one empty frame at the end.
 
 **Compared to:** we have not found runs like these elsewhere.
 
@@ -52,9 +60,11 @@ header selects it; quickerNES is the default), power-on start · ROM: Metroid
 header, 166A5B1344B17F98B6B18794094F745F8A7435B8 with it. In BizHawk, set
 Opposing directions (in Config, Controllers) to **Allow**; the default setting
 drops one of the two and the run fails. They depend on the memory BizHawk gives
-at power-on. The 0:33.48 movie does not reach the ending in FCEUmm or Mesen 2;
-the other two were not tried there. With nothing pressed after Start, or with a
-wrong last letter, there is no ending. Not tested on a console.
+at power-on. In Mesen 2.1.1 the 0:01.68 and 0:01.86 movies work only with
+BizHawk's memory pattern written into memory, and the 0:33.48 movie does not
+work. That one fails in FCEUmm, too. The 0:02.23 movie was not tried in other
+emulators. With nothing pressed after Start, or with a wrong last letter, there
+is no ending. Not tested on a console.
 
 **Credits:** that Metroid passwords can hold invalid start areas, and that
 these crash the game, was already known ([password format
@@ -64,4 +74,5 @@ restart the game.
 
 **Video:** [Metroid (NES) ACE TAS any% in 33.48 Seconds (Password to
 Ending)](https://youtu.be/OLnCMFAutKo) and [FASTER: Metroid (NES) ACE TAS any%
-in 1.86 Seconds, Then 1.68](https://youtu.be/G7gbHmAaSJg)
+in 1.86 Seconds, Then 1.68](https://youtu.be/G7gbHmAaSJg), [Metroid (NES) ACE
+TAS: the BEST Ending in 2.23 Seconds](https://youtu.be/bJKLeR43ddQ)

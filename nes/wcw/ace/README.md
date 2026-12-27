@@ -45,10 +45,11 @@ header selects it; quickerNES is the default), power-on start · ROM: WCW World
 Championship Wrestling (USA), SHA-1 89C49A4F8D0FA4C970EC096147932839771B0427
 without the 16-byte header, 1B6C051BE8F53FF61DDAB686D4AED3CD32901C3E with it.
 **It needs the memory pattern BizHawk uses at power-on** (four bytes of 00,
-four of FF, repeated). With that pattern the same buttons, one or two frames
-later, also work in FCEUmm and Mesen 2; with memory full of zeros the program
-fails. With one wrong letter the password is refused; without the button
-program the game stays on the result board. Not tested on a console.
+four of FF, repeated). With that pattern the same buttons also work in FCEUmm
+one or two frames later, and in Mesen 2.1.1 one frame later only; with memory
+full of zeros the program fails. With one wrong letter the password is refused;
+without the button program the game stays on the result board. Not tested on a
+console.
 
 **Video:** [WCW Wrestling (NES): 246 Wins in 36 Matches Break the Game and
 Start the Credits (ACE)](https://youtu.be/I5b8Y2hKINc)

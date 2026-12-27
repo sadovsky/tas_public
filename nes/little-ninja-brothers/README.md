@@ -57,3 +57,5 @@ which allows the developer code, is 38:54.
 power-on start, controller 1 · ROM: Little Ninja Brothers, SHA-1
 406AFF51E1856C398423283B11CC48BF817BA0F9 (as BizHawk shows it) ·
 Movie file: [little-ninja-brothers-debug.bk2](little-ninja-brothers-debug.bk2)
+
+**See also:** [ACE run with two controllers, 0:42.20](ace/).
