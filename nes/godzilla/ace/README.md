@@ -59,13 +59,13 @@ game's own ending follows.
 **Compared to:** we haven't found this done elsewhere. Playing as Angilas was
 shown before with the RAM cheat 0127-01-03.
 
-**Verify it:** BizHawk 2.11.1, its own movie player, NesHawk and QuickNes cores,
-power-on start, a controller in both ports · ROM: Godzilla - Monster of
+**Verify it:** BizHawk 2.11.1, its own movie player, NesHawk and QuickNes
+cores, power-on start, a controller in both ports · ROM: Godzilla - Monster of
 Monsters! (USA), SHA-1 A6C4B53C76F4EE62DF4F2B6A6D81A06CD3E005E0 · movie:
 `godzilla-ace-angilas.bk2`. The same inputs also reach the ending in FCEUmm and
-Mesen 2 with different contents of RAM at power-on. Without controller 2, with
-one byte of password 1 changed, or without the object of step 7, the ending is
-not reached. Not tested on a console.
+Mesen 2.1.1 with different contents of RAM at power-on. Without controller 2,
+with one byte of password 1 changed, or without the object of step 7, the
+ending is not reached. Not tested on a console.
 
 **Credits:** RailFan08 for the idea
 ([video](https://www.youtube.com/watch?v=DyVeQkVABqI),
@@ -98,7 +98,7 @@ the game, is faster: 335 frames (5.57 seconds) in our
 run, without ACE.
 
 The ending goes on to THE END without input. Also checked in FCEUmm and Mesen
-2. There is no ending without controller 2 or with object type $60 in place of
+2.1.1. There is no ending without controller 2 or with object type $60 in place of
 $61.
 
 Video: [Two Ways to End Godzilla in Seconds: Known Password vs. ACE
@@ -134,7 +134,7 @@ BizHawk 2.11.1, its own movie player, NesHawk core, power-on start, a
 controller in both ports, the ROM named above. Playback works with BizHawk's
 default settings; only to press the buttons of `godzilla-ace-ending.bk2` live,
 Opposing directions (in Config, Controllers) has to be set to **Allow**. The
-two demos were also checked in FCEUmm and Mesen 2. Nothing here was tested on a
+two demos were also checked in FCEUmm and Mesen 2.1.1. Nothing here was tested on a
 console.
 
 **Credits:** RailFan08 for the idea

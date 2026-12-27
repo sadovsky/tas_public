@@ -42,7 +42,7 @@ without input.
 header selects it; quickerNES is the default), power-on start · ROM: Dr. Chaos
 (USA), SHA-1 C49A237305362970FFB6FCB858CEECFDD4FA9ECB without the 16-byte
 header, CE489CF4D432FDA3C345C0735EC4D550959296BD with it. The same buttons also
-reach the ending in FCEUmm, Mesen 2, Nestopia and QuickNES. With one wrong
+reach the ending in FCEUmm, Mesen 2.1.1, Nestopia and QuickNES. With one wrong
 letter the password is refused; with one byte of the code changed it is
 accepted and there is no ending. Not tested on a console. A flash cart may
 answer at the empty addresses and behave differently.
