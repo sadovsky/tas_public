@@ -41,7 +41,7 @@ without ACE.
 header selects it; quickerNES is the default), power-on start · ROM: Rambo
 (USA), SHA-1 C84D7288FF5578850456AE0F50AAFD2167A79798 without the 16-byte
 header, 7E98BB35E267FF8C7BACE94CE650EF8CA6AA1615 with it. The same buttons also
-work in FCEUmm and Mesen 2. With one wrong character the game says Code Error.
+work in FCEUmm and Mesen 2.1.1. With one wrong character the game says Code Error.
 Not tested on a console.
 
 **Credits:** we have not found the code 049 or this program elsewhere.

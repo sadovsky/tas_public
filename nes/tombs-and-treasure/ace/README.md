@@ -43,7 +43,7 @@ speedrun.com when we looked was 17:04 by NESCardinality, a different category.
 header selects it; quickerNES is the default), power-on start · ROM: Tombs &
 Treasure (USA), SHA-1 EA2187D4F7A15734F6B5A855421C635F298AAE9E without the
 16-byte header, 9C1DE5CD49641D025D75C4024EE303ED0135673E with it. The same
-buttons also reach the ending in FCEUmm and Mesen 2. They fail in QuickNES,
+buttons also reach the ending in FCEUmm and Mesen 2.1.1. They fail in QuickNES,
 where the menu appears later. With one wrong letter the password is refused;
 with one byte of the jump changed there is no ending. Not tested on a console.
 

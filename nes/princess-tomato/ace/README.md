@@ -45,7 +45,7 @@ header selects it; quickerNES is the default), power-on start · ROM: Princess
 Tomato in the Salad Kingdom (USA), SHA-1
 6DD9020FD8D525A87BE93F3A0E1A87D12100475E without the 16-byte header,
 EA664585720E588B643A38D87E47EE1C279864EE with it. The same buttons also reach
-the ending in FCEUmm and Mesen 2. The timing of the typing matters: the same
+the ending in FCEUmm and Mesen 2.1.1. The timing of the typing matters: the same
 letters typed slowly crashed the game, so this is not practical by hand. With
 one wrong symbol the password is refused. Not tested on a console.
 
