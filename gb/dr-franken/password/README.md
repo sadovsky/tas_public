@@ -53,9 +53,12 @@ a comparison.
 mode, power-on start with the original Game Boy boot ROM (set it up under
 Firmware; it is not in this repository) · ROM: Dr. Franken (USA), SHA-1
 2B136EF8E3DD082CCB4716035545FB2E03438C66 (Game Boy files have no extra header).
-We checked the movie in this emulator and in our own Gambatte, in no other.
-Typed slowly, with random pauses (52 to 56 seconds from power-on), the code
-reached THE END in 6 of 6 tries in our Gambatte. Not tested on a console.
+The movie file itself plays in Gambatte only: in Mesen 2.1.1 its presses, which
+are exact to the frame, give wrong letters, and moving them by 1 or 2 frames
+did not lead to the ending either. **The code works in Mesen 2.1.1, too,** when
+it is typed slowly, with the memory all 00, all FF and random at power-on. In
+our own Gambatte the code typed slowly, with random pauses (52 to 56 seconds
+from power-on), reached THE END in 6 of 6 tries. Not tested on a console.
 
 **Credits:** a code called "The End" was known before: `JHT87 ♥V7VN VG20Z`,
 listed on GameFAQs and by World of Nintendo. We have not found a name for who
