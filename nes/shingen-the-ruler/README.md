@@ -8,8 +8,9 @@ Left+Right+A on controller 2 when the logo ends. No Game Genie, RAM edits or
 emulator tricks. TASVideos does not accept this category for publication.
 
 **Note on input:** controller 2 presses Left and Right together. A standard NES pad can't press
-both; BizHawk must have opposite directions allowed to replay it (Config > Controllers,
-"Opposing directions": Allow; `OpposingDirPolicy` 2 in config.ini).
+both. To replay the run, open the movie file in BizHawk's movie player: it plays with
+default settings (checked). Pressing the same buttons yourself also needs Config >
+Controllers, "Opposing directions" set to **Allow** (config.ini `"OpposingDirPolicy": 2`).
 
 **How:** The agents disassembled the ROM with R.O.B., an annotated 6502
 disassembler ([github.com/sadovsky/rob](https://github.com/sadovsky/rob)), and
@@ -51,8 +52,7 @@ frame numbers above count from 0).
 **Compared to:** no TAS of this game has been published. speedrun.com's two
 categories are timed to the final battle.
 
-**Verify it:** BizHawk 2.11.1 (checked), QuickNes core, default settings
-except opposite directions allowed (see the note above), power-on start,
-controllers 1 and 2 · ROM: Shingen The Ruler, SHA-1
+**Verify it:** BizHawk 2.11.1 (checked), quickerNES core (its default NES
+core), default settings, power-on start, controllers 1 and 2 · ROM: Shingen The Ruler, SHA-1
 16D13F703A281F19C56FB86C09D642D3D090B8AE (as BizHawk shows it) ·
 Movie file: [shingen-the-ruler-debug.bk2](shingen-the-ruler-debug.bk2)
