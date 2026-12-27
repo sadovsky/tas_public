@@ -111,3 +111,5 @@ Both runs are timed from power-on to the last input, counting from 1.
 **Verify them:** BizHawk 2.11.1 (checked), NesHawk core (Config > Preferred
 Cores > NES), power-on start, controller 1 · ROM: Mad Max (USA), SHA-1
 D7BC3DC0F95C9294C9D98BED070E942FE4246F2F (as BizHawk shows it)
+
+**See also:** [ACE run to the final battle and the ending, 0:20.33](ace/).

@@ -72,3 +72,72 @@ not reached. Not tested on a console.
 [channel](https://www.youtube.com/@RailtrainFan08)). The inputs up to the
 password screen are SpaceColonizer's, from
 [publication 5003M](https://tasvideos.org/5003M).
+
+# More movies in this folder
+
+| Movie | Time | Frames | File |
+|---|---|---|---|
+| Password + ACE, straight to the ending | 0:09.85 | 592 | [godzilla-ace-ending.bk2](godzilla-ace-ending.bk2) |
+| Demo: ManVsMIDI takes over Godzilla | 0:24.59 | 1,478 | [godzilla-manvsmidi.bk2](godzilla-manvsmidi.bk2) |
+| Demo: Pong with a small neural network | 0:39.53 | 2,376 | [godzilla-pong.bk2](godzilla-pong.bk2) |
+
+All three start from power-on on the unmodified game, with controllers only: no
+Game Genie, no memory edits, no Reset, no sub-frame input. Times count to the
+last input.
+
+## Straight to the ending
+
+**Password + ACE.** The password `_1_YXCBB_A_T` (_ is a place left blank) puts
+a monster on an impossible hex, and Godzilla moves one hex into the stage that
+does not exist, as in steps 1 and 2 above. The object leads the processor to
+$00B3 in RAM. There the buttons of both controllers read `4C 4C E6`, JMP $E64C,
+and that is the game's own call of the ending. **On its last frame the movie
+holds opposite directions (Left+Right) on controller 2,** which a normal
+controller does not allow. The known password START T0 END, which is built into
+the game, is faster: 335 frames (5.57 seconds) in our
+run, without ACE.
+
+The ending goes on to THE END without input. Also checked in FCEUmm and Mesen
+2. There is no ending without controller 2 or with object type $60 in place of
+$61.
+
+Video: [Two Ways to End Godzilla in Seconds: Known Password vs. ACE
+(NES)](https://youtu.be/1V-rJVxaZK4)
+
+## ManVsMIDI takes over Godzilla
+
+A demo, not a speedrun. The way in is the one of the Angilas showcase. A
+93-byte loader then takes 7 bits from each controller, 60 times a second. The
+title comes in first, and the show runs while the rest is still being typed:
+drums, bass, arpeggio, Godzilla, then Mothra with the melody. After the last
+input the show repeats until the power goes off, so there is no ending. The
+letters and monsters are the game's own graphics; the tune is original. No
+opposite directions.
+
+Video: [ManVsMIDI takes over Godzilla (NES ACE): a music demo typed in with two
+controllers](https://youtu.be/ib8cPzg2c0k)
+
+## Pong with a neural network
+
+A demo, not a speedrun. The controllers type in 1,382 bytes: a loader, the
+screen, a game of Pong and a small neural network that plays both sides. It has
+5 inputs, 6 neurons and 3 outputs, and the NES computes every move live.
+Controller 1 plays the left side for the first points and then lets go; the
+game goes on by itself, so there is no ending. No opposite directions.
+
+Video: [Neural network Pong inside Godzilla (NES ACE): typed in with two
+controllers](https://youtu.be/Xeli8xRRwiE)
+
+## Checks for these three
+
+BizHawk 2.11.1, its own movie player, NesHawk core, power-on start, a
+controller in both ports, the ROM named above. For `godzilla-ace-ending.bk2`
+set Opposing directions (in Config, Controllers) to **Allow**; the default
+setting drops one of the two and the run fails. The two demos were also checked
+in FCEUmm and Mesen 2. Nothing here was tested on a console.
+
+**Credits:** RailFan08 for the idea
+([channel](https://www.youtube.com/@RailtrainFan08)). The password START T0 END
+has been known for a long time and is on many cheat sites; we did not find the
+name of the person who found it. The button presses up to the password screen
+are based on SpaceColonizer's [publication 5003M](https://tasvideos.org/5003M).

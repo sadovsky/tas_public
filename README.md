@@ -133,9 +133,31 @@ Runs that use a debug menu, level select or cheat code the game itself offers, e
 | [Spawn](gb/spawn/) (Game Boy Color) | 0:17.46 | 1,043 | none published; four-skulls code on Hard, full ending. Also on Easy, with the short ending: 0:13.31, 795 frames. **Plays on BizHawk's Gambatte core** |
 | [The Smurfs' Nightmare](gb/smurfs-nightmare/) (Game Boy Color) | 0:39.45 | 2,356 | none published; title skip code and the last password. **Plays on BizHawk's Gambatte core** |
 | [Spider-Man](gb/spider-man/) (Game Boy Color) | 0:58.75 | 3,509 | none published; built password MXYZY straight to the ending. **Plays on BizHawk's Gambatte core** |
-| [Godzilla: Monster of Monsters! (password + ACE)](nes/godzilla/ace/) | 0:27.69 | 1,664 | a showcase, not a record: two computed passwords and the controllers type in a program, and Angilas plays a stage; the known password START T0 END shows the ending much sooner |
 | [Overlord](nes/overlord/) | any%, hardest enemy (no codes) | 3:39.70 | 13,204 | [publication 4239M](https://tasvideos.org/4239M) by FatRatKnight & link_7777, 14,268 frames: 1,064 faster. The route idea is theirs, all inputs are new; timed on different versions of the same core. **Plays on BizHawk's NesHawk core, not the default quickerNES** |
 | [Break Time: The National Pool Tour](nes/break-time/) | whole tour, shoot-offs skipped by holding Start (no codes) | 11:44.84 | 42,360 | [publication 4854M](https://tasvideos.org/4854M) by ShesChardcore, 55,476 frames: 13,116 faster, but **not like for like**: that run plays the five shoot-offs, which are about 8,780 of those frames. **Plays on BizHawk's NesHawk core, not the default quickerNES** |
+
+## Arbitrary code execution and game end glitches
+
+Runs that make an unmodified game execute its own memory, a typed password or the controllers as code, or that send it to its ending by a glitch. Controllers only: no Game Genie or RAM edits. These are categories of their own and are not compared with runs that play the game. Each README says which emulators a run was checked in; none was tested on a console.
+
+| Game | Category | Time | Frames | Notes |
+|---|---|---|---|---|
+| [Godzilla: Monster of Monsters!](nes/godzilla/ace/) | password + ACE showcase, playing as Angilas | 0:27.69 | 1,664 | a showcase, not a record: two computed passwords and the controllers type in a program, and Angilas plays a stage; the known password START T0 END shows the ending much sooner |
+| [Godzilla: Monster of Monsters!](nes/godzilla/ace/) | password + ACE, straight to the ending | 0:09.85 | 592 | the known password START T0 END is faster, 335 frames in our run, without ACE. **Presses Left+Right together** on one frame. **Plays on BizHawk's NesHawk core, not the default quickerNES** |
+| [Godzilla: Monster of Monsters!](nes/godzilla/ace/) | demo typed in with ACE: ManVsMIDI | 0:24.59 | 1,478 | not a speedrun; the show repeats and has no ending. **Plays on BizHawk's NesHawk core, not the default quickerNES** |
+| [Godzilla: Monster of Monsters!](nes/godzilla/ace/) | demo typed in with ACE: Pong with a small neural network | 0:39.53 | 2,376 | not a speedrun; the game goes on by itself. **Plays on BizHawk's NesHawk core, not the default quickerNES** |
+| [Metroid](nes/metroid/ace/) | password + ACE, fewest frames | 0:01.68 | 101 | Samus keeps her suit on, dark picture. Two more in the same folder: right colors in 0:01.86 (112), and an older run with the best ending in 0:33.48 (2,012). All three are ACE. **Presses opposite directions together.** **Plays on BizHawk's NesHawk core, not the default quickerNES** |
+| [Solar Jetman](nes/solar-jetman/ace/) | password + ACE, one Reset | 0:02.70 | 162 | [publication 7461M](https://tasvideos.org/7461M) by ChucJo is a game end glitch without a password. **Presses opposite directions together.** **Plays on BizHawk's NesHawk core, not the default quickerNES** |
+| [Rambo](nes/rambo/ace/) | password + ACE | 0:07.85 | 472 | [publication 4216M](https://tasvideos.org/4216M) plays the whole game; the plain code 049 is faster, 392 frames in our run, without ACE. **Plays on BizHawk's NesHawk core, not the default quickerNES** |
+| [Tombs & Treasure](nes/tombs-and-treasure/ace/) | password + ACE | 0:08.30 | 499 | none known. **Plays on BizHawk's NesHawk core, not the default quickerNES** |
+| [Snake's Revenge](nes/snakes-revenge/ace/) | password + ACE | 0:08.52 | 512 | [publication 1171M](https://tasvideos.org/1171M) plays the whole game. **Plays on BizHawk's NesHawk core, not the default quickerNES** |
+| [Dr. Chaos](nes/dr-chaos/ace/) | password + ACE | 0:08.55 | 514 | none known. **Plays on BizHawk's NesHawk core, not the default quickerNES** |
+| [Championship Pool](nes/championship-pool/ace/) | ACE, no password | 0:12.46 | 749 | our [normal run](nes/championship-pool/), 18,042 frames. **Presses Left+Right together.** **Plays on BizHawk's NesHawk core, not the default quickerNES** |
+| [Princess Tomato in the Salad Kingdom](nes/princess-tomato/ace/) | password + ACE | 0:12.68 | 762 | a plain chapter 8 password took 57.7 s in our run. **Plays on BizHawk's NesHawk core, not the default quickerNES** |
+| [Bomberman](nes/bomberman/ace/) | password + ACE | 0:16.84 | 1,012 | none known. **Plays on BizHawk's NesHawk core, not the default quickerNES** |
+| [Mad Max](nes/mad-max/ace/) | ACE, no password | 0:20.33 | 1,222 | our [any% run](nes/mad-max/), 21,218 frames. **Presses Up+Down together** on two frames. **Plays on BizHawk's NesHawk core, not the default quickerNES** |
+| [WCW World Championship Wrestling](nes/wcw/ace/) | password + ACE, to the credits | 0:46.12 | 2,772 | a plain password with 22 wins took 80.7 s in our run. **Plays on BizHawk's NesHawk core, not the default quickerNES** |
+| [Mr. Gimmick](nes/mr-gimmick/game-end-glitch/) (PAL) | game end glitch with sub-frame input, not ACE | 0:00.64 | 32 | none known. Changes the buttons many times within a frame, which no normal controller can. **Plays on BizHawk's SubNESHawk core** |
 
 Times count frames from power-on at the NES rate (60.0988 fps), or at
 the PAL rate (50.007 fps) for PAL cartridges, except where a row says

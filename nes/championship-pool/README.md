@@ -65,3 +65,5 @@ other run's route or inputs were used.
 power-on start, controller 1 · ROM: Championship Pool (USA), SHA-1
 78E34000B29E51C1371FF596F4DE85B55E873D4F · Movie file:
 [championship-pool-anypercent.bk2](championship-pool-anypercent.bk2)
+
+**See also:** [ACE run to the tournament ending, 0:12.46](ace/).
