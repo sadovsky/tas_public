@@ -44,11 +44,11 @@ found one.
 **Verify it:** BizHawk 2.11.1, its own movie player, NesHawk core (the movie
 header selects it; quickerNES is the default), power-on start · ROM:
 Championship Pool (USA), SHA-1 3F461C8A3056DFB168E3CD6067A36605F3B1FAE8 without
-the 16-byte header, 78E34000B29E51C1371FF596F4DE85B55E873D4F with it. In
-BizHawk, set Opposing directions (in Config, Controllers) to **Allow**; the
-default setting drops one of the two and the run fails. In FCEUmm the same
-buttons work 3 frames later. Each single button of the three typed frames was
-changed as a test: 24 tries, no ending. Not tested on a console. Two things
+the 16-byte header, 78E34000B29E51C1371FF596F4DE85B55E873D4F with it. Playback
+works with BizHawk's default settings; only to press the buttons live, Opposing
+directions (in Config, Controllers) has to be set to **Allow**. In FCEUmm the
+same buttons work 3 frames later. Each single button of the three typed frames
+was changed as a test: 24 tries, no ending. Not tested on a console. Two things
 differ from a real win: the interview comes with the picture and name of John
 Doyle in place of Joe Nozerak, and pressing A at the farewell stops the game
 with a black screen.

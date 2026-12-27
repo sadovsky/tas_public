@@ -45,12 +45,12 @@ not seen the ending after a won tournament.
 header selects it; quickerNES is the default), power-on start · ROM: Legends of
 the Diamond - The Baseball Championship Game (USA), SHA-1
 21A046EDEE62736BE1C1A29E8688A935C605C6CD without the 16-byte header,
-8A2BE81EE080791A3D63A76D879D2CC4D4A4C8FC with it. In BizHawk, set Opposing
-directions (in Config, Controllers) to **Allow**; the default setting drops one
-of the two and the run fails. No other emulator was tried; the hits depend on
-exact timing. Without Up on the last frames, or with the last two frames cut,
-play goes on; with other buttons from the batter the game hangs. Not tested on
-a console.
+8A2BE81EE080791A3D63A76D879D2CC4D4A4C8FC with it. Playback works with BizHawk's
+default settings; only to press the buttons live, Opposing directions (in
+Config, Controllers) has to be set to **Allow**. No other emulator was tried;
+the hits depend on exact timing. Without Up on the last frames, or with the
+last two frames cut, play goes on; with other buttons from the batter the game
+hangs. Not tested on a console.
 
 **Credits:** We haven't found this elsewhere.
 

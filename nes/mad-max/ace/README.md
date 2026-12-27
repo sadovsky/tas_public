@@ -43,13 +43,13 @@ play the three stages; this is a different category.
 **Verify it:** BizHawk 2.11.1, its own movie player, NesHawk core (the movie
 header selects it; quickerNES is the default), power-on start · ROM: Mad Max
 (USA), SHA-1 998A7CD3140978FAD0E827C8543092CA705C1FC7 without the 16-byte
-header, D7BC3DC0F95C9294C9D98BED070E942FE4246F2F with it. In BizHawk, set
-Opposing directions (in Config, Controllers) to **Allow**; the default setting
-drops one of the two and the run fails. **It needs BizHawk's default memory at
-power-on.** This run fails in Mesen 2.1.1, also with that memory pattern. An
-earlier version of it failed in FCEUmm and with other memory contents; this one
-was not tried there. Without shot 1, or with one gunman moved by a pixel, there
-is no ending. Not tested on a console.
+header, D7BC3DC0F95C9294C9D98BED070E942FE4246F2F with it. Playback works with
+BizHawk's default settings; only to press the buttons live, Opposing directions
+(in Config, Controllers) has to be set to **Allow**. **It needs BizHawk's
+default memory at power-on.** This run fails in Mesen 2.1.1, also with that
+memory pattern. An earlier version of it failed in FCEUmm and with other memory
+contents; this one was not tried there. Without shot 1, or with one gunman
+moved by a pixel, there is no ending. Not tested on a console.
 
 **Credits:** Twisted_Eye, author of 2197M, noted that shooting with Up+Down
 crashes the game.

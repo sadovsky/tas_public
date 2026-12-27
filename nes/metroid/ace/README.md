@@ -57,14 +57,14 @@ without input. Each movie has one empty frame at the end.
 **Verify it:** BizHawk 2.11.1, its own movie player, NesHawk core (the movie
 header selects it; quickerNES is the default), power-on start · ROM: Metroid
 (USA), SHA-1 FDBFC7871962F72A1EF57E5A7E456164FB93430B without the 16-byte
-header, 166A5B1344B17F98B6B18794094F745F8A7435B8 with it. In BizHawk, set
-Opposing directions (in Config, Controllers) to **Allow**; the default setting
-drops one of the two and the run fails. They depend on the memory BizHawk gives
-at power-on. In Mesen 2.1.1 the 0:01.68 and 0:01.86 movies work only with
-BizHawk's memory pattern written into memory, and the 0:33.48 movie does not
-work. That one fails in FCEUmm, too. The 0:02.23 movie was not tried in other
-emulators. With nothing pressed after Start, or with a wrong last letter, there
-is no ending. Not tested on a console.
+header, 166A5B1344B17F98B6B18794094F745F8A7435B8 with it. Playback works with
+BizHawk's default settings; only to press the buttons live, Opposing directions
+(in Config, Controllers) has to be set to **Allow**. They depend on the memory
+BizHawk gives at power-on. In Mesen 2.1.1 the 0:01.68 and 0:01.86 movies work
+only with BizHawk's memory pattern written into memory, and the 0:33.48 movie
+does not work. That one fails in FCEUmm, too. The 0:02.23 movie was not tried
+in other emulators. With nothing pressed after Start, or with a wrong last
+letter, there is no ending. Not tested on a console.
 
 **Credits:** that Metroid passwords can hold invalid start areas, and that
 these crash the game, was already known ([password format

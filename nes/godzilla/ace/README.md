@@ -131,10 +131,11 @@ controllers](https://youtu.be/Xeli8xRRwiE)
 ## Checks for these three
 
 BizHawk 2.11.1, its own movie player, NesHawk core, power-on start, a
-controller in both ports, the ROM named above. For `godzilla-ace-ending.bk2`
-set Opposing directions (in Config, Controllers) to **Allow**; the default
-setting drops one of the two and the run fails. The two demos were also checked
-in FCEUmm and Mesen 2. Nothing here was tested on a console.
+controller in both ports, the ROM named above. Playback works with BizHawk's
+default settings; only to press the buttons of `godzilla-ace-ending.bk2` live,
+Opposing directions (in Config, Controllers) has to be set to **Allow**. The
+two demos were also checked in FCEUmm and Mesen 2. Nothing here was tested on a
+console.
 
 **Credits:** RailFan08 for the idea
 ([channel](https://www.youtube.com/@RailtrainFan08)). The password START T0 END

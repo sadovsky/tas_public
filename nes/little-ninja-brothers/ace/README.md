@@ -44,14 +44,14 @@ glitch and is faster: [our run](../) takes 2,410 frames. [Publication
 **Verify it:** BizHawk 2.11.1, its own movie player, NesHawk core (the movie
 header selects it; quickerNES is the default), power-on start · ROM: Little
 Ninja Brothers (USA), SHA-1 153BAF5815CE17E6D094D59246844078E6D49C9A without
-the 16-byte header, 53F4950ED5723214184D9C706651C2BD1BAC5B8F with it. In
-BizHawk, set Opposing directions (in Config, Controllers) to **Allow**; the
-default setting drops one of the two and the run fails. **It does not work in
-Mesen 2.1.1** (tested with an earlier, slower version of the same trick): the
-two emulators have a different last byte on the data lines. It depends on that
-byte, so a console may differ too. Without the buttons on the two frames, with
-only one of the controllers, or with both frames one early or late, there is no
-ending. Not tested on a console.
+the 16-byte header, 53F4950ED5723214184D9C706651C2BD1BAC5B8F with it. Playback
+works with BizHawk's default settings; only to press the buttons live, Opposing
+directions (in Config, Controllers) has to be set to **Allow**. **It does not
+work in Mesen 2.1.1** (tested with an earlier, slower version of the same
+trick): the two emulators have a different last byte on the data lines. It
+depends on that byte, so a console may differ too. Without the buttons on the
+two frames, with only one of the controllers, or with both frames one early or
+late, there is no ending. Not tested on a console.
 
 **Credits:** the word ENDING was known before (nesworld.com lists it). We
 haven't found the code execution elsewhere.

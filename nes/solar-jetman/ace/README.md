@@ -43,12 +43,12 @@ a "game end glitch" run without a password, a different category.
 header selects it; quickerNES is the default), power-on start · ROM: Solar
 Jetman: Hunt for the Golden Warpship (USA), SHA-1
 CAA4D1AB710BD766F8505EF24F5702DAC6E988AF without the 16-byte header,
-872B91A2F7A2F635061EF43F79E7F7E9F59F5C50 with it. In BizHawk, set Opposing
-directions (in Config, Controllers) to **Allow**; the default setting drops one
-of the two and the run fails. In FCEUmm, set to allow opposite directions, a
-script played the same route with Reset one frame later, and the ending came
-there too. Without the ten buttons, or with them one frame late, there is no
-ending. Not tested on a console.
+872B91A2F7A2F635061EF43F79E7F7E9F59F5C50 with it. Playback works with BizHawk's
+default settings; only to press the buttons live, Opposing directions (in
+Config, Controllers) has to be set to **Allow**. In FCEUmm, set to allow
+opposite directions, a script played the same route with Reset one frame later,
+and the ending came there too. Without the ten buttons, or with them one frame
+late, there is no ending. Not tested on a console.
 
 **Credits:** ChucJo's 7461M showed that this game can be made to run its memory
 as code and jump to the ending. The Reset trick is from there too. That the

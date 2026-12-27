@@ -43,15 +43,15 @@ the picture of the villa.
 **Verify it:** BizHawk 2.11.1, its own movie player, NesHawk core (the movie
 header selects it; quickerNES is the default), power-on start · ROM: Rackets &
 Rivals (Europe), SHA-1 3F2AE24C129EE19A50248F85111B513B9C7A402B without the
-16-byte header, 327D7E9683C1CFD287C6411041E0046FFC08EB0C with it. In BizHawk,
-set Opposing directions (in Config, Controllers) to **Allow**; the default
-setting drops one of the two and the run fails. With memory filled with 00, FF,
-55 and a mixed pattern the last picture is the same in NesHawk. **It does not
-work in Mesen 2.1.1:** the two emulators disagree when the registers of the
-picture chip run as code, so what a console does is unknown. Without the
-controllers on that one frame, with one button changed on any of the three, or
-with Start one frame early or late, our jump does not run. Not tested on a
-console.
+16-byte header, 327D7E9683C1CFD287C6411041E0046FFC08EB0C with it. Playback
+works with BizHawk's default settings; only to press the buttons live, Opposing
+directions (in Config, Controllers) has to be set to **Allow**. With memory
+filled with 00, FF, 55 and a mixed pattern the last picture is the same in
+NesHawk. **It does not work in Mesen 2.1.1:** the two emulators disagree when
+the registers of the picture chip run as code, so what a console does is
+unknown. Without the controllers on that one frame, with one button changed on
+any of the three, or with Start one frame early or late, our jump does not run.
+Not tested on a console.
 
 **Credits:** We haven't found this elsewhere.
 
