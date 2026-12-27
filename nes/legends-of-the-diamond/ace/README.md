@@ -13,10 +13,14 @@ Genie, no memory edits. Two controllers. **Both hold opposite directions for
 one frame each,** Left+Right on controller 1 and Up+Down on controller 2, which
 a normal controller does not allow. No Reset and no sub-frame input.
 
-**How:** The agents disassembled the ROM with R.O.B., an annotated 6502
-disassembler ([github.com/sadovsky/rob](https://github.com/sadovsky/rob)), and
-found the missing check in the listing. Programs they wrote then worked out the
-inputs. No inputs were played or entered by a person.
+**How:** A scanner of ours plays games with random buttons and reports when the
+processor runs something that is not known as code
+([github.com/sadovsky/ace-ventura-nes-detective](https://github.com/sadovsky/ace-ventura-nes-detective)).
+It found a wrong jump in this game. The listing of the ROM, made with R.O.B.,
+an annotated 6502 disassembler
+([github.com/sadovsky/rob](https://github.com/sadovsky/rob)), then showed the
+missing check behind it. Programs that the agents wrote worked out the inputs.
+No inputs were played or entered by a person.
 
 ## How the run works
 
