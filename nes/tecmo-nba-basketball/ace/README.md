@@ -70,3 +70,6 @@ the play call, but an earlier movie of this kind did not reach the ending
 there. Not tested on a console.
 
 **Credits:** We haven't found this elsewhere.
+
+**Video:** [NBA Champion Without a Season: Tecmo NBA Basketball's Ending by ACE
+(NES)](https://youtu.be/JwfovaG1Ado)

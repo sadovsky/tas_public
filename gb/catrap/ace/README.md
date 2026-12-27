@@ -102,3 +102,6 @@ not tested. Not tested on a console.
 
 **Credits:** we haven't found code execution or an ending glitch for this game
 elsewhere, after three web searches.
+
+**Video:** [Catrap (Game Boy): Type These Passwords and Your Own Program Plays
+the Ending (ACE)](https://youtu.be/5suwFOmqCFc)
