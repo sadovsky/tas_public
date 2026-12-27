@@ -7,6 +7,9 @@ Tool-assisted speedruns made by AI agents (Claude) under human direction.
 | [The whole game](superman-anypercent.bk2) | any%, no password | 20:40.26 | 74,538 |
 | [Last chapter](superman-password.bk2) | password | 0:52.63 | 3,163 |
 
+A third run starts the ending with a password that runs as code, in 0:44.04
+(2,647 frames): [ace/](ace/).
+
 **How:** The agents disassembled the ROM with R.O.B., an annotated 6502
 disassembler ([github.com/sadovsky/rob](https://github.com/sadovsky/rob)), and
 read how the story flags, flights, item drops and passwords work. Programs they
