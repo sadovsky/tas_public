@@ -42,3 +42,6 @@ Not tested on a console.
 
 **Credits:** We haven't found this password elsewhere, but we could not read
 every published list, so a password for the final may be known.
+
+**Video:** [The Computer Wins It for You: A Little League Baseball Password
+Ends the Game in 3 Seconds (NES)](https://youtu.be/ZE3JLHt87s0)

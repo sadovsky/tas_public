@@ -49,3 +49,6 @@ emulator. The last letter of the game code matters: with Z in its place the
 code is accepted, but the teleporter is not there. Not tested on a console.
 
 **Credits:** We haven't found this elsewhere.
+
+**Video:** [His Luggage Is a Teleporter: Typed Codes Send Swords and Serpents
+(NES) Straight to the Dragon](https://youtu.be/EZSU8tBZ4DI)

@@ -66,4 +66,8 @@ and a password that is mostly "A". Their password is `AAAA AAAA AAQC KNAA AAAA
 AAAA cPPA AcWk`. A password for the gate of corridor 22 was posted on the forum
 of theguardianlegend.com ("[Password] Can you survive the gauntlet corridor?"):
 `VRxU SFFU P5gQ vSnq JdwR GVUB ?1UQ AVAO`. We saw that post only in a search
-result, so we cannot name its author. By our decoder it leads to the same room.
+result, so we cannot name its author. We typed it: it works and leads to the
+same room.
+
+**Video:** [The Guardian Legend (NES): 5 Typed Letters, One Boss, Mission
+Complete in 1:22 (Password TAS)](https://youtu.be/wpdCpWcLA-8)

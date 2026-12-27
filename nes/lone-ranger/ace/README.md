@@ -56,3 +56,6 @@ shot left out or one frame late, there is no ending.
 
 **Credits:** in the TASVideos forum Aqfaq (2007) described a warp to the last
 level with odd D-pad combinations. We haven't found the gun trick elsewhere.
+
+**Video:** [The Gun That Does Not Exist: The Lone Ranger's Ending by ACE
+(NES)](https://youtu.be/0qjwX8CXsMo)

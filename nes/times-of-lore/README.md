@@ -44,3 +44,6 @@ stays on the password screen. Not tested on a console.
 
 **Credits:** We haven't found this password elsewhere. A guide on speedrun.com
 for the game without passwords also ends with this Medallion.
+
+**Video:** [The Password Leaves the Medallion on the Floor: Times of Lore (NES)
+Ends After One Walk](https://youtu.be/FfTt2HltAn8)
