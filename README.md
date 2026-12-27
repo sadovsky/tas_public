@@ -135,6 +135,7 @@ Runs that use a debug menu, level select or cheat code the game itself offers, e
 | [Spider-Man](gb/spider-man/) (Game Boy Color) | 0:58.75 | 3,509 | none published; built password MXYZY straight to the ending. **Plays on BizHawk's Gambatte core** |
 | [Overlord](nes/overlord/) | any%, hardest enemy (no codes) | 3:39.70 | 13,204 | [publication 4239M](https://tasvideos.org/4239M) by FatRatKnight & link_7777, 14,268 frames: 1,064 faster. The route idea is theirs, all inputs are new; timed on different versions of the same core. **Plays on BizHawk's NesHawk core, not the default quickerNES** |
 | [Break Time: The National Pool Tour](nes/break-time/) | whole tour, shoot-offs skipped by holding Start (no codes) | 11:44.84 | 42,360 | [publication 4854M](https://tasvideos.org/4854M) by ShesChardcore, 55,476 frames: 13,116 faster, but **not like for like**: that run plays the five shoot-offs, which are about 8,780 of those frames. **Plays on BizHawk's NesHawk core, not the default quickerNES** |
+| [Willow](nes/willow/ace/) | 0:05.52 | 332 | **debug code + ACE:** a password turns on the debug switch, and the hit points on the screen run as code. [Publication 5147M](https://tasvideos.org/5147M) by TDrop (normal run, 52:52.66). Uses two controllers. **Plays on BizHawk's NesHawk core, not the default quickerNES;** works in Mesen 2.1.1, too |
 
 ## Arbitrary code execution and game end glitches
 
