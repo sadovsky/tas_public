@@ -12,6 +12,15 @@ typed letters as dungeon data. The game is unmodified: no Game Genie, no memory
 edits. Controller 1 only. No opposite directions, no Reset and no sub-frame
 input.
 
+## Two runs of this game
+
+| Run | Goal | Time | Frames |
+|---|---|---|---|
+| [ACE](ace/) | the typed codes run as a program, which starts the ending. No teleporter, no dragon | 1:59.74 | 7,196 |
+| this one, data only | the typed codes are read as dungeon data only. A teleporter leads to the dragon, and the fight is won | 2:09.79 | 7,800 |
+
+The two runs have different goals.
+
 **How:** The agents disassembled the ROM with R.O.B., an annotated 6502
 disassembler ([github.com/sadovsky/rob](https://github.com/sadovsky/rob)), and
 worked out the password format from the listing. Programs they wrote then built
@@ -49,6 +58,3 @@ emulator. The last letter of the game code matters: with Z in its place the
 code is accepted, but the teleporter is not there. Not tested on a console.
 
 **Credits:** We haven't found this elsewhere.
-
-**Video:** [His Luggage Is a Teleporter: Typed Codes Send Swords and Serpents
-(NES) Straight to the Dragon](https://youtu.be/EZSU8tBZ4DI)
