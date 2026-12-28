@@ -41,7 +41,7 @@ and the inputs. No inputs were played or entered by a person.
 
 ## Without a password: three presses and one goal
 
-The match is Chicago's first one in a new Super Cup.
+The match is Chicago's first one in a new Super Cup, against Philadelphia.
 
 | Press | Frames | Controller 1 | Controller 2 | Command | What it changes |
 |---|---|---|---|---|---|
@@ -128,6 +128,10 @@ press one frame later, there is no overtime and no goal.
 None of the movies was tested on a console.
 
 **Credits:** We haven't found this elsewhere, after one web search.
+
+**Video of the run without a password:** [Pro Sport Hockey (NES) ACE TAS:
+Champions After One Goal in 32 Seconds, No
+Password](https://youtu.be/8gFPqG0Bdkw)
 
 **Video of the run with a password:** [Pro Sport Hockey (NES) ACE TAS: One
 Button Press Makes It Overtime, and the Next Goal Wins the
