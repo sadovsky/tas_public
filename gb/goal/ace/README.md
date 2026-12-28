@@ -61,6 +61,20 @@ Three movies with a small change. None of them reaches the ending:
 | [control_late.bk2](control_late.bk2) | last press one frame later | the ball has another height, `1F` in place of `20`; the game hangs |
 | [control_demo.bk2](control_demo.bk2) | everything one frame later, from the end of the demo on | `CD EF` in place of `CD EC`, and the ball is at another spot; the game hangs |
 
+## The other impossible directions
+
+We tried each of them for the dive, in our own copy of the Gambatte core:
+
+| Directions held together | Number | Result |
+|---|---|---|
+| Left+Right | 3 | like no direction |
+| Left+Right+Up | 7 | like no direction |
+| Left+Right+Down | 11 | a wrong jump into the ROM, the game goes on |
+| Up+Down | 12 | a wrong jump into the ROM, the game goes on |
+| Right+Up+Down | 13 | a wrong jump into the ROM, the game goes on |
+| Left+Up+Down | 14 | this run |
+| all four | 15 | a wrong jump into the ROM, the game stops |
+
 **The ending** follows without input. The list of results shows Germany against
 England, Canada and Uruguay, and then Germany against Germany in the 1st round,
 the semifinal and the final. Every result is 00 - 00, because none of it was
@@ -92,12 +106,19 @@ start up and read the buttons at other moments, the ending comes in three more:
 | Emulator | How the presses were moved |
 |---|---|
 | Mesen 2 | 20,000, 40,000 or 60,000 clock cycles later; with the memory at power-on all 00, all FF or random. Not moved, or 20,000 cycles earlier: no ending |
-| SameBoy (in BizHawk) | 253 frames earlier, with a further shift of one frame in the shootout |
-| GBHawk (in BizHawk) | 6 frames earlier, with a further shift of two frames in the shootout |
+| SameBoy (in BizHawk) | 253 frames earlier, those in the shootout 254 |
+| GBHawk (in BizHawk) | 6 frames earlier, those in the shootout 8 |
 
-**Not tested on a console.** There nothing is connected at $ADCD, and it is not
-certain what the processor would read. The emulators give different values
+**Memory at power-on:** in our own copy of the Gambatte core the ending also
+comes with the memory all 00, all FF, 00 and FF in turns, or random.
+
+**Not tested on a console.** The run depends on what the processor reads at
+$ADCD, where this cartridge has nothing. The emulators give different values
 there (mostly FF, in GBHawk 00), but in all four the processor gets to $C000.
+[Pan Docs](https://gbdev.io/pandocs/MBC1.html), a technical reference for the
+Game Boy, says that cartridge memory that is not switched on often reads as FF,
+"but not guaranteed". It does not say what a cartridge without such memory
+gives.
 
 **Credits:** We haven't found this elsewhere. We checked one web search, the
 category rules on speedrun.com and the comments of the runs listed there, and
