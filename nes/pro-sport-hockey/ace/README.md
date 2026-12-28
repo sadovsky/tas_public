@@ -56,10 +56,11 @@ password for the final and one period of 2 minutes, we needed 11,021 frames
 header selects it; quickerNES is the default), power-on start · ROM: Pro Sport
 Hockey (USA), SHA-1 82BE2D76A4EE8C391D673977A27180C4283E55B1 without the
 16-byte header, 023855829D60DA990D5B9ECA775D2B5012D52FB6 with it. **The movie
-works in NesHawk only, as far as we know.** In Mesen 2 and in FCEUmm it plays
-the menus and starts the final, but the press misses there, and the match just
-goes on. With another button byte on controller 2 (`A8`), without the press, or
-with the press one frame later, there is no overtime and no goal. Not tested on
-a console.
+works in NesHawk only, as far as we know.** In Mesen 2.1.1, with 1 or 2 empty
+frames in front, it plays the menus and starts the final, but the game freezes
+at the press. In FCEUmm the final starts, too, but the press does not work.
+With another button byte on controller 2 (`A8`), without the press, or with the
+press one frame later, there is no overtime and no goal. Not tested on a
+console.
 
 **Credits:** We haven't found this elsewhere, after one web search.
