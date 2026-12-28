@@ -84,3 +84,6 @@ tested on a console.
 Left+Right crashes this game. That is a related mistake in another table, not
 the one used here. We haven't found this trick elsewhere: not in the published
 run, its submission and two forum topics, and not in one web search.
+
+**Video:** [North & South (NES) ACE TAS: Up + Down on a Ladder Calls the
+Ending](https://youtu.be/73ummDFGCiE)
