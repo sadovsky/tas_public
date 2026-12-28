@@ -1,17 +1,18 @@
-# Goal! Two - three directions at once, ending in 0:16.46 (989 frames)
+# Goal! Two - three directions at once, ending in 0:16.44 (988 frames)
 
 Tool-assisted run made by AI agents (Claude) under human direction.
 
 | Run | Time | Frames | Movie file |
 |---|---|---|---|
-| ACE, NesHawk only | 0:16.46 | 989 | [goal-two-ace.bk2](goal-two-ace.bk2) |
+| ACE, NesHawk only | 0:16.44 | 988 | [goal-two-ace.bk2](goal-two-ace.bk2) |
 
 **Category: ACE (arbitrary code execution), no password.** Power-on to the last
 input before the game's own ending. An ordinary match is started, and it is not
 finished. No cup is played. The game is unmodified: no Game Genie, no memory
 edits. Controller 1 only. **It holds opposite directions: Up+Left+Right, with
-B, on the last frame.** A normal, intact controller cannot do that. No Reset
-and no sub-frame input. **It works in BizHawk's NesHawk core only,** see below.
+B, on the last frame, 988.** A normal, intact controller cannot do that. No
+Reset and no sub-frame input. **It works in BizHawk's NesHawk core only,** see
+below.
 
 **How:** The listing of the ROM, made with R.O.B., an annotated 6502
 disassembler ([github.com/sadovsky/rob](https://github.com/sadovsky/rob)),
@@ -28,11 +29,11 @@ by a person.
    makes a long kick.
 3. **The steering.** While the ball rises, a direction with A or B steers it.
    Every frame of that takes 1 off a timer, which starts at 50. The run steers
-   until the timer is 19.
-4. **Three directions.** On the last frame Up, Left and Right are held with B.
-   The game has a table with 11 entries for the directions and does not check
-   the number. Three directions read past its end and give $2060: the registers
-   of the picture chip.
+   from frame 950 to 987, until the timer is 19.
+4. **Three directions.** On frame 988, the last one, Up, Left and Right are
+   held with B. The game has a table with 11 entries for the directions and
+   does not check the number. Three directions read past its end and give
+   $2060: the registers of the picture chip.
 5. **The registers as code.** The processor runs what those registers answer.
    Then the answer is $40, a return, and it lands in the memory of the sound
    driver.
