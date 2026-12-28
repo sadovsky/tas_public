@@ -46,9 +46,16 @@ that frame: WORLD CHAMPS! and the final score, 0 to 0. **The time stops there.
 The staff roll needs one more press after the final score, and the movie ends
 before it.**
 
-**Compared to:** TASVideos has no run of this game. An ordinary password is not
-a shortcut: with 3, 4, 5 or 7 wins the game still starts a full game. We have
-not timed an ordinary run to the ending.
+**Typed by hand?** No person has tried it. In 12 simulated tries in the NesHawk
+core, with slow typing, random pauses, and the five buttons pressed only after
+the field appears, 11 reached the ending. In the other one two letters were
+wrong, and the password was refused. With the buttons held from the stadium
+screen on, 1 of 5 tries hung. So the timing need not be exact, but Left and
+Right together are still needed.
+
+**Compared to:** TASVideos has no run of this game. The ordinary passwords that
+we tried, with 3, 4, 5 or 7 wins, start a full game. That does not prove that
+none is faster. We have not timed an ordinary run to the ending.
 
 **Verify it:** BizHawk 2.11.1, its own movie player, NesHawk core (the movie
 header selects it; quickerNES is the default), power-on start · ROM: Roger
@@ -65,7 +72,9 @@ of the cartridge (Rev 1) this movie does not work: the presses in the menus
 miss, and another game starts. The password does not work there either: typed
 on Rev 1 (SHA-1 E6A3738C6E5BD1416FEED8E1DAF594E5F6A79888 without the header) in
 the NesHawk core, it is refused. By the code, Rev 1 also checks some of the
-bytes that hold our program. Not tested on a console.
+bytes that hold our program. It still accepts a password with a team that does
+not exist, but we found no way to the ending there. We did not try everything.
+Not tested on a console.
 
 **Credits:** We haven't found this elsewhere, after two web searches.
 
