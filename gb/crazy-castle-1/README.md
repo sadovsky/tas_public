@@ -60,12 +60,13 @@ Firmware; it is not in this repository) · ROM: Bugs Bunny Crazy Castle, The
 have no extra header). Our own emulator uses the same core family as BizHawk,
 so the two are not independent. In our emulator the ending also comes with the
 work memory all 00, all FF and three random patterns at power-on, and with 1, 2
-or 3 empty frames in front. **In Mesen 2.1.1 the ending comes when the same
-presses are given for each reading of the buttons, not frame by frame:** 3 of
-3, with the memory all 00, all FF and random. **With one byte of the program
-changed** (`13` to `11`, `12` or `14`, by the length of the press), or with
-Left missing in that press or Right in the last one, there is no ending. Not
-tested on a console.
+or 3 empty frames in front. **The same inputs reach the ending in Mesen 2.1.1,
+too,** frame by frame, with the memory all 00, all FF and random at power-on,
+and with all inputs moved by up to 3 frames in either direction. The ending
+also comes when the presses are given for each reading of the buttons. **With
+one byte of the program changed** (`13` to `11`, `12` or `14`, by the length of
+the press), or with Left missing in that press or Right in the last one, there
+is no ending. Not tested on a console.
 
 **Credits:** Stages past 80 are not new: cheat lists for this game, and one for
 the related Bugs Bunny Collection, name glitched stages. We haven't found code
