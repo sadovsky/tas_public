@@ -5,6 +5,8 @@ Tool-assisted run made by AI agents (Claude) under human direction.
 | Run | Time | Frames | Movie file |
 |---|---|---|---|
 | ACE, main run | 0:30.52 | 1,823 | [atomic-punk-ace-1823.bk2](atomic-punk-ace-1823.bk2) |
+| Same presses, Bomber Boy (Japan) | 0:30.52 | 1,823 | [bomber-boy-ace-1823.bk2](bomber-boy-ace-1823.bk2) |
+| Same presses, Dynablaster (Europe) | 0:30.52 | 1,823 | [dynablaster-ace-1823.bk2](dynablaster-ace-1823.bk2) |
 | ACE, earlier version | 1:43.03 | 6,154 | [atomic-punk-ace-6160.bk2](atomic-punk-ace-6160.bk2) |
 
 **Category: ACE (arbitrary code execution), no password.** Power-on to the last
@@ -83,15 +85,22 @@ The movie file stops at the last press, and BizHawk may pause there: unpause it
 to see the ending. With BizHawk's SameBoy core the same presses lead to the
 same last picture.
 
-**Checks of the main run in our own copy of the Gambatte core:** With Start one
-frame earlier or later there is no wrong jump. With the last byte of the
-program changed from 40 to 42 in memory, the jump comes, but no ending; so it
-is our program that brings the ending. With the memory at power-on all 00, all
-FF or random, the ending comes. It also comes with one or two empty frames in
-front.
+**Checks of the main run, USA version, in our own copy of the Gambatte core:**
+With Start one frame earlier or later there is no wrong jump. With the last
+byte of the program changed from 40 to 42 in memory, the jump comes, but no
+ending; so it is our program that brings the ending. With the memory at
+power-on all 00, all FF or random, the ending comes. It also comes with one or
+two empty frames in front.
 
-**Other versions:** USA only. Bomber Boy (Japan) and Dynablaster (Europe) are
-not tested. Not tested on a real Game Boy.
+**Other versions:** the main run also works in the Japanese version, Bomber Boy
+(SHA-1 A9BADDFB693F20057B17C084422D7BFAC590F2BA), and in the European version,
+Dynablaster (SHA-1 3C284831353BE165E20B56F3728B0421EAEA274A), with exactly the
+same presses. The movie files differ only in the header. BizHawk's movie player
+(Gambatte core) reaches THE END from power-on in both; the picture there says
+1990, not 1991. The SameBoy core, the checks above and the earlier version were
+not tried with these two.
+
+Not tested on a real Game Boy.
 
 **The earlier version** (6,154 frames to the last input; the file has six more,
 empty frames) uses the same jump and nearly the same program. It first bombs
