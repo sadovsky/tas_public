@@ -62,7 +62,9 @@ buttons, or without B, the game just goes on. It does so, too, with the same
 program and an ordinary opponent. The trick needs an empty address to return
 the last byte on the data lines; both emulators do that. On the later version
 of the cartridge (Rev 1) this movie does not work: the presses in the menus
-miss, and another game starts. That does not show whether the password works
-there. Not tested on a console.
+miss, and another game starts. The password does not work there either: typed
+on Rev 1 (SHA-1 E6A3738C6E5BD1416FEED8E1DAF594E5F6A79888 without the header) in
+the NesHawk core, it is refused. By the code, Rev 1 also checks some of the
+bytes that hold our program. Not tested on a console.
 
 **Credits:** We haven't found this elsewhere, after two web searches.
