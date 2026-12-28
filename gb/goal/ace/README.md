@@ -51,6 +51,12 @@ No inputs were played or entered by a person.
    right once in 256 frames. The code there leads straight to the place where
    the game starts its champion screen.
 
+**The ending** follows without input. The list of results shows Germany against
+England, Canada and Uruguay, and then Germany against Germany in the 1st round,
+the semifinal and the final. Every result is 00 - 00, because none of it was
+played. After that come "CHAMPION!" with the flag of Germany and "PRESENTED BY
+JALECO", which stays on the screen.
+
 ## Controls
 
 Three movies with a small change. None of them reaches the ending:
@@ -75,11 +81,7 @@ We tried each of them for the dive, in our own copy of the Gambatte core:
 | Left+Up+Down | 14 | this run |
 | all four | 15 | a wrong jump into the ROM, the game stops |
 
-**The ending** follows without input. The list of results shows Germany against
-England, Canada and Uruguay, and then Germany against Germany in the 1st round,
-the semifinal and the final. Every result is 00 - 00, because none of it was
-played. After that come "CHAMPION!" with the flag of Germany and "PRESENTED BY
-JALECO", which stays on the screen.
+## Details
 
 **Timing:** power-on, with the logo of the boot ROM, to the last input,
 counting from 1, at 59.7275 frames a second. We have not shown that the run
@@ -123,3 +125,6 @@ gives.
 **Credits:** We haven't found this elsewhere. We checked one web search, the
 category rules on speedrun.com and the comments of the runs listed there, and
 TASVideos.
+
+**Video:** [Goal! (Game Boy): One Impossible Dive Runs the Ball as Code, and We
+Are Champions (ACE)](https://youtu.be/N3N9Hn6xKm0)
