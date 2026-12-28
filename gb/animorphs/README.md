@@ -69,3 +69,6 @@ last character one step off the password is refused; with animal 3 in place of
 **Credits:** the hidden fifth mission was found by others; a talk page of The
 Cutting Room Floor describes that, and we know it only from a search result. We
 haven't found this glitch elsewhere (one web search).
+
+**Video:** [Animorphs (Game Boy Color): Type This Password and You Are at the
+Ending](https://youtu.be/4R-BLe6rtZ4)
