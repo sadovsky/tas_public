@@ -39,8 +39,9 @@ played or entered by a person.
    controller 2 presses B+Up+Down+Right. That makes the bytes `20 45 E7`: `JSR
    $E745`.
 5. **The ending.** $E745 is in the middle of a command in the main loop.
-   Entered there, the game runs a few harmless commands and comes to $E74D,
-   where it calls its own ending.
+   Entered there, the processor runs a few harmless commands (the bytes `8B FC`
+   are an unofficial one, and the next command overwrites its result) and comes
+   to $E74D, where it calls its own ending.
 
 **Timing:** power-on to the last input, counting from 1. The ending plays
 without input. We have not shown that the run cannot be shorter.
@@ -53,16 +54,18 @@ normal one for a win by the North,** with the same two pages and texts,
 although the South attacks. No winner is set, and the game takes that for the
 North. **The first page is broken:** the split screen of the fort stays on, so
 the lower part of the page is shifted, and only the start of each line can be
-read. The second page is complete. In the slower movie, 2,327 frames, more of
-the first page can be read, but its second page is cut off in BizHawk. That
-movie runs `20 4D E7`, `JSR $E74D`.
+read. The second page flickers: it is drawn complete on every other frame, and
+shifted in the same way, with parts of the fort, on the frames between. In the
+slower movie, 2,327 frames, more of the first page can be read, and the second
+page flickers, too. That movie runs `20 4D E7`, `JSR $E74D`.
 
 **Verify it:** BizHawk 2.11.1, its own movie player, NesHawk core (the movie
 header selects it; quickerNES is the default), power-on start · ROM: North &
 South (USA), SHA-1 AF71701A85A22CFC330A60000E62CA188ECE73E3 without the 16-byte
 header, A6EB07D7606BB7414F420244D14D7AA715A1B327 with it. **The faster movie
-needs the exact frame.** The memory at power-on did not matter in our tries.
-The table shows how many tries reached the ending.
+needs the exact frame, and which one depends on the emulator.** The memory at
+power-on did not matter in our tries. The table shows how many tries reached
+the ending.
 
 | Movie | Emulator | 0 empty frames in front | 1 | 2 |
 |---|---|---|---|---|
