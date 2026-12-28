@@ -69,3 +69,6 @@ front. Not tested on a console.
 
 **Credits:** We haven't found this elsewhere, after one web search and a look
 at the submissions of this game on TASVideos.
+
+**Video:** [Castlevania II: Belmont's Revenge (Game Boy) ACE TAS: We Write a
+Program on the Stage Select Screen](https://youtu.be/EFoyqOgHuQQ)
