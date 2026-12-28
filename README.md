@@ -136,6 +136,7 @@ Runs that use a debug menu, level select or cheat code the game itself offers, e
 | [Spawn](gb/spawn/) (Game Boy Color) | 0:17.46 | 1,043 | none published; four-skulls code on Hard, full ending. Also on Easy, with the short ending: 0:13.31, 795 frames. **Plays on BizHawk's Gambatte core** |
 | [The Smurfs' Nightmare](gb/smurfs-nightmare/) (Game Boy Color) | 0:39.45 | 2,356 | none published; title skip code and the last password. **Plays on BizHawk's Gambatte core** |
 | [Spider-Man](gb/spider-man/) (Game Boy Color) | 0:58.75 | 3,509 | none published; built password MXYZY straight to the ending. **Plays on BizHawk's Gambatte core** |
+| [Shining Force II](genesis/shining-force-ii/debug/) (Genesis) | 0:24.68 | 1,479 | [publication 5711M](https://tasvideos.org/5711M) by Degreezy plays the whole game, another goal, 2:07:24.21; **not a played game:** a known code opens the test mode, where the last battle is marked as won. **Plays on BizHawk's Genesis Plus GX core** |
 | [Overlord](nes/overlord/) | any%, hardest enemy (no codes) | 3:39.70 | 13,204 | [publication 4239M](https://tasvideos.org/4239M) by FatRatKnight & link_7777, 14,268 frames: 1,064 faster. The route idea is theirs, all inputs are new; timed on different versions of the same core. **Plays on BizHawk's NesHawk core, not the default quickerNES** |
 | [Break Time: The National Pool Tour](nes/break-time/) | whole tour, shoot-offs skipped by holding Start (no codes) | 11:44.84 | 42,360 | [publication 4854M](https://tasvideos.org/4854M) by ShesChardcore, 55,476 frames: 13,116 faster, but **not like for like**: that run plays the five shoot-offs, which are about 8,780 of those frames. **Plays on BizHawk's NesHawk core, not the default quickerNES** |
 | [Willow](nes/willow/ace/) | 0:05.52 | 332 | **debug code + ACE:** a password turns on the debug switch, and the hit points on the screen run as code. [Publication 5147M](https://tasvideos.org/5147M) by TDrop (normal run, 52:52.66). Uses two controllers. **Plays on BizHawk's NesHawk core, not the default quickerNES;** works in Mesen 2.1.1, too |
@@ -214,7 +215,8 @@ Runs that type a password the game accepts, built from its own checksum rule, wi
 | [The Adventures of Rad Gravity](nes/adventures-of-rad-gravity/) | password, last two fights played | 5:00.36 | 18,051 | [publication 2850M](https://tasvideos.org/2850M) by Blublu and Alyosha plays the whole game, 16:45.69. Not optimized. **Plays on BizHawk's NesHawk core, not the default quickerNES** |
 
 Times count frames from power-on at the NES rate (60.0988 fps), or at
-the PAL rate (50.007 fps) for PAL cartridges, except where a row says
+the PAL rate (50.007 fps) for PAL cartridges, the Game Boy rate
+(59.7275 fps) or the Genesis rate (59.92 fps), except where a row says
 "in-game": that time is the game's own clock, as the category it is
 compared with uses; and except where a row names its own start and end
 points, which are counted between those. ROMs are not included.
