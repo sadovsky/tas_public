@@ -41,6 +41,6 @@ header, 4A0362C56711B6B78CB10ED2A149DBE13CC891EB with it. In a second emulator
 core of ours (memory filled with 00, FF and 55) the result is the same. Not
 tested on a console.
 
-**Credits:** We haven't found such a message elsewhere. The game is also said
-to have a built-in debug mode that plays the ending (The Cutting Room Floor);
-we have not tried it.
+**Credits:** We haven't found such a message elsewhere. A wiki page says that
+the game also has a built-in debug mode that plays the ending; we have not
+tried it.

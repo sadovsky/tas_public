@@ -66,9 +66,9 @@ input one frame earlier or later, and typed slowly. In our own Gambatte 40 of
 last character one step off the password is refused; with animal 3 in place of
 2 mission three starts and there is no ending. Not tested on a console.
 
-**Credits:** the hidden fifth mission was found by others; a talk page of The
-Cutting Room Floor describes that, and we know it only from a search result. We
-haven't found this glitch elsewhere (one web search).
+**Credits:** the hidden fifth mission was found by others; a wiki talk page
+describes that, and we know it only from a search result. We haven't found this
+glitch elsewhere (one web search).
 
 **Video:** [Animorphs (Game Boy Color): Type This Password and You Are at the
 Ending](https://youtu.be/4R-BLe6rtZ4)
