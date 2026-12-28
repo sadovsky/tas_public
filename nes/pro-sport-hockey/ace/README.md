@@ -5,6 +5,7 @@ Tool-assisted run made by AI agents (Claude) under human direction.
 | Run | Time | Frames | Movie file |
 |---|---|---|---|
 | Password + ACE | 0:26.72 | 1,606 | [pro-sport-hockey-ace.bk2](pro-sport-hockey-ace.bk2) |
+| Older, slower version, for Mesen 2.1.1 | 0:37.19 | 2,235 | [pro-sport-hockey-ace-slower.bk2](pro-sport-hockey-ace-slower.bk2) |
 
 **Category: password + ACE (arbitrary code execution).** Power-on to the last
 input before the game's own ending. The password starts the final, and one goal
@@ -55,12 +56,20 @@ password for the final and one period of 2 minutes, we needed 11,021 frames
 **Verify it:** BizHawk 2.11.1, its own movie player, NesHawk core (the movie
 header selects it; quickerNES is the default), power-on start · ROM: Pro Sport
 Hockey (USA), SHA-1 82BE2D76A4EE8C391D673977A27180C4283E55B1 without the
-16-byte header, 023855829D60DA990D5B9ECA775D2B5012D52FB6 with it. **The movie
-works in NesHawk only, as far as we know.** In Mesen 2.1.1, with 1 or 2 empty
-frames in front, it plays the menus and starts the final, but the game freezes
-at the press. In FCEUmm the final starts, too, but the press does not work.
-With another button byte on controller 2 (`A8`), without the press, or with the
-press one frame later, there is no overtime and no goal. Not tested on a
-console.
+16-byte header, 023855829D60DA990D5B9ECA775D2B5012D52FB6 with it. **The run is
+the movie with 1,606 frames. It works in NesHawk only, as far as we know.** In
+Mesen 2.1.1, with 1 or 2 empty frames in front, it plays the menus and starts
+the final, but the game freezes at the press. In FCEUmm the final starts, too,
+but the press does not work. **The older movie, 2,235 frames, reaches the
+ending in Mesen 2.1.1, too, but only with one empty frame added in front and
+with the right memory at power-on:** it works with all FF and with BizHawk's
+pattern (four bytes 00, four bytes FF), and the game freezes with all 00 and
+with six of six random patterns. It wins with New York and presses Up+Down as
+well, on frames 1,722 and 1,723. With another button byte on controller 2
+(`A8`), without the press, or with the press one frame later, there is no
+overtime and no goal. Not tested on a console.
 
 **Credits:** We haven't found this elsewhere, after one web search.
+
+**Video:** [Pro Sport Hockey (NES) ACE TAS: One Button Press Makes It Overtime,
+and the Next Goal Wins the Cup](https://youtu.be/MR6ezgyb9TA)
