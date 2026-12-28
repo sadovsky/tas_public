@@ -68,3 +68,6 @@ the NesHawk core, it is refused. By the code, Rev 1 also checks some of the
 bytes that hold our program. Not tested on a console.
 
 **Credits:** We haven't found this elsewhere, after two web searches.
+
+**Video:** [World Champs at the First Batter: Roger Clemens' MVP Baseball (NES) by
+ACE](https://youtu.be/di3rmTQid3U)

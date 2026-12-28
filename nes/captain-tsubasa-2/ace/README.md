@@ -65,14 +65,16 @@ the inputs. No inputs were played or entered by a person.
    before the levels.
 5. **The levels as code.** The processor slides into the levels and runs them.
    The first ones do nothing that matters. The last three, `4C 63 82`, are JMP
-   $8263, the game's own way on after the last win: the ending.
+   $8263, the game's own way to the ending.
 
 **Timing:** power-on to the last input, counting from 1. After the last input
 the game reads its memory as a story for about 26 seconds. Then our code runs.
 The ending goes on by itself to the TECMO logo. A shorter input is possible.
 
 **Compared to:** TASVideos has no run of this game. We have not timed an
-ordinary win.
+ordinary win. **After a real win a long story scene comes before the ending.
+Our run skips it** and starts at the pictures of the cast. We saw that scene in
+our own emulator core with a win that we forced, not by playing the match.
 
 **Verify it:** BizHawk 2.11.1, its own movie player, NesHawk core (the movie
 header selects it; quickerNES is the default), power-on start · ROM: Captain
@@ -95,3 +97,6 @@ rounds above 34 glitch or hang the game.
 passwords for the last match with all players at level 64. They do not start
 the ending: that match still has to be won. We haven't found a password that
 runs code or goes straight to the ending elsewhere, after two web searches.
+
+**Video:** [Captain Tsubasa II (Famicom): The Players' Levels Are a Program That
+Starts the Ending (ACE)](https://youtu.be/8cJ2OHwSlo0)
