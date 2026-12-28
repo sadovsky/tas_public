@@ -46,8 +46,10 @@ the password and the inputs. No inputs were played or entered by a person.
 follows without input. The run was shortened, but it is not proven to be the
 shortest.
 
-**Compared to:** no other run of this kind that we know of; TASVideos lists no
-run of this game.
+**Compared to:** TASVideos lists no run of this game. Runners know a wrong warp
+to the last boss: [speedrun.com](https://www.speedrun.com/swords_and_serpents)
+has a category without it, "Any% No Wrong Warp". Its rules ban passwords in
+both categories. Ours uses typed codes, and we don't know how theirs works.
 
 **Verify it:** BizHawk 2.11.1, its own movie player, NesHawk core (the movie
 header selects it; quickerNES is the default), power-on start · ROM: Swords and
@@ -57,7 +59,8 @@ random and was played for NesHawk, so the same input does not win in every
 emulator. The last letter of the game code matters: with Z in its place the
 code is accepted, but the teleporter is not there. Not tested on a console.
 
-**Credits:** We haven't found this elsewhere.
+**Credits:** We haven't found these typed codes, or the bag as a teleporter,
+elsewhere. A wrong warp to the last boss was known before; see above.
 
 **Video:** [His Luggage Is a Teleporter: Typed Codes Send Swords and Serpents
 (NES) Straight to the Dragon](https://youtu.be/LeqduZlfznM)

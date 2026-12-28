@@ -43,8 +43,13 @@ without input: the story, the staff roll and END.
 
 **Compared to:** [publication 5147M](https://tasvideos.org/5147M) by TDrop
 (52:52.66) plays the whole game. The debug mode is publicly known, and
-speedrun.com has a category Debug% for this game. We could not open those
-pages, so we say nothing about how our time compares.
+[speedrun.com](https://www.speedrun.com/willow) has a category Debug % for this
+game. Its rules ask for the password `5Dq Hg2 yN6 DqH g2z M7C`. The time there
+starts when the player gains control of Willow after the password, and ends
+with the defeat of Bavmorda; the best listed time is 1:15.55 by Crandor (seen
+on 2026-12-28), played by a person. Ours uses another password and jumps to the
+ending without that fight, and it is timed from power-on. That is another goal,
+so the two times are not a comparison.
 
 **Verify it:** BizHawk 2.11.1, its own movie player, NesHawk core (the movie
 header selects it; quickerNES is the default), power-on start · ROM: Willow

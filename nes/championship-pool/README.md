@@ -54,9 +54,13 @@ plan.
 
 **Timing:** power-on to the last input (counting from 1).
 
-**Compared to:** none that we know of. TASVideos has no publication or
-submission for this game. speedrun.com has only a Speed Pool category (1:50 by
-lackattack), a different goal.
+**Compared to:** TASVideos has no publication or submission for this game.
+[speedrun.com](https://www.speedrun.com/championship_pool_nes) has four
+categories: Tournament w/ Warp, Tournament Warpless, Speed Pool and Three Ball.
+The best listed time for Tournament w/ Warp is 25:43 by bydey (seen on
+2026-12-28), played by a person. The rules there don't say where the time of
+that category starts and ends, and ours counts from power-on through the
+interview, so we don't compare the two exactly.
 
 **Credit:** the warp is the game's own, explained on its SECRET WARP screen. No
 other run's route or inputs were used.

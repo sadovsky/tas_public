@@ -98,7 +98,11 @@ number of monsters matters** (tested in our own emulator core): with 1, 23, 39
 or 40 there is no jump and no ending, and with 42 or 44 the game crashes. USA
 version only. Not tested on a console.
 
-**Credits:** We haven't found this elsewhere, after two web searches.
+**Credits:** We haven't found code execution by typed codes in this game
+elsewhere, after two web searches. Runners know a wrong warp to the last boss
+([speedrun.com](https://www.speedrun.com/swords_and_serpents) has a category
+without it). We don't know how it works; in this run the last boss is not
+fought.
 
 **Video:** [Swords and Serpents (NES) ACE TAS: 43 Monsters Do Not Fit, and the
 Heroes' Bags Become a Program](https://youtu.be/lNiOZEWbfg8)
