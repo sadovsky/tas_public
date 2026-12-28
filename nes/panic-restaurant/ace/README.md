@@ -82,3 +82,5 @@ Japanese, a look at TASVideos pages of this game (4536M, 7219S, 6483S and
 forum topics. In [submission 6483S](https://tasvideos.org/6483S) (2019) dart193
 guesses that a glitched enemy in level 3-2 might lead to the credits. That is a
 guess about another glitch.
+
+**Video:** [From the Title Screen to THE END in 6.4 Seconds](https://youtu.be/IdmMv0W67-8)
