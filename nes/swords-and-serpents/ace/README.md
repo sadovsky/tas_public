@@ -44,7 +44,12 @@ not exist.
 6. **The colors pulse for about 16 seconds.** Then press A on each of the four
    pages with a new code, and stop. The Hall of Fame comes.
 
-No person has tried this yet. We have not tested it on a console.
+**No exact timing is needed.** In the NesHawk core, 20 of 20 simulated players
+reached the Hall of Fame, 4.8 to 9.7 minutes after power-on. They typed slowly,
+with random pauses, and pressed again when a press was missed. They never
+entered a wrong letter, so check each code before you choose DONE. All 20
+started with the same memory. No person has tried this yet, and we have not
+tested it on a console.
 
 **How:** The agents read how the game decodes its codes in the listing of the
 ROM, made with R.O.B., an annotated 6502 disassembler
