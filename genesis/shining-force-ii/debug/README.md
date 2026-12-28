@@ -47,12 +47,15 @@ were tried.
 (2:07:24.21) plays the whole game. That is another goal, so the two times are
 not a comparison.
 
-**Is it the real ending?** Yes: compared with the end of publication 5711M, the
-same scenes come in the same order: the kiss, the staff credits, the castle,
-the witch and "Fin". But only the hero, Bowie, is in the party here. So the
-credits show only his portrait, where the ordinary ending shows several members
-of the Force, and the other members are missing from the castle scene. The hero
-also looks different, and is called BOWIE here and Z in that run.
+**Is it the real ending?** Yes: compared with the end of publication 5711M,
+played in BizHawk 2.8, the same scenes come in the same order: the kiss, the
+staff credits, the castle, the witch and "Fin". But only the hero, Bowie, is in
+the party here. So the credits show only his portrait, where the ordinary
+ending shows several members of the Force, and the other members are missing
+from the castle scene. The hero also looks different, and is called BOWIE here
+and Z in that run. Basis: 242 pictures of that ending, one every 60 frames. 153
+are identical to a picture of ours, 11 of the others were looked at closely,
+and 78 were not checked one by one.
 
 **Verify it:** BizHawk 2.11.1, its own movie player, Genesis Plus GX core,
 power-on start · ROM: Shining Force II (USA), SHA-1
