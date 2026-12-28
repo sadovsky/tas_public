@@ -72,3 +72,6 @@ is no ending. Not tested on a console.
 the related Bugs Bunny Collection, name glitched stages. We haven't found code
 execution in this game elsewhere, after three web searches. We read the search
 results only, not the pages with the lists.
+
+**Video:** [Bugs Bunny Crazy Castle (Game Boy): Four Button Presses Are a Program
+(ACE)](https://youtu.be/5RoA7FuO2Ao)
