@@ -30,7 +30,7 @@ No inputs were played or entered by a person.
    from $C700 on: one byte for the buttons, one for the time they are held. The
    first press sets half of an address with its length, and the next one the
    other half with its buttons. With the presses after it, that one is also the
-   program: `C6 01 29 02 26 13 E9`.
+   program: `C6 02 29 02 26 13 E9`.
 5. **The start.** Start pauses the game, and Select lets it go on. The wrong
    song starts again. Now the byte at $C5CD makes the game read its next
    address from our recording. The processor slides into the recording and runs
