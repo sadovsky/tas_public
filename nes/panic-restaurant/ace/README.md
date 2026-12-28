@@ -98,8 +98,10 @@ and the normal title screen stays. The random tries suggest that some starts
 would work on a console and others would not.
 
 **The second run** plays to the end of the scene in BizHawk 2.11.1 (NesHawk).
-Without the Reset, or without the last press, the processor stops there. It is
-not tested in Mesen.
+Without the Reset, or without the last press, the processor stops there. In
+Mesen 2.1.1 with fixed alignment it works without the Reset and after 8 of 8
+different Resets. With random alignment and random memory it worked in 14 of 64
+tries (0 of 16 without a Reset, 14 of 48 with one); the others froze.
 
 **Neither run is tested on a console.**
 
