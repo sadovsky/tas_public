@@ -120,3 +120,6 @@ it listed. We haven't found this jump or code execution in this game elsewhere,
 after three web searches in English and Japanese, a look at TASVideos and at
 the category rules on speedrun.com, which name no glitch. We did not read
 forums, YouTube comments or Discord.
+
+**Video:** [Atomic Punk (Game Boy) ACE TAS: The Bombs Write the
+Program](https://youtu.be/iJdVumP40ZY)
