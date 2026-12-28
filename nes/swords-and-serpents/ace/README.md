@@ -93,4 +93,7 @@ number of monsters matters** (tested in our own emulator core): with 1, 23, 39
 or 40 there is no jump and no ending, and with 42 or 44 the game crashes. USA
 version only. Not tested on a console.
 
-**Credits:** We haven't found this elsewhere, after one web search.
+**Credits:** We haven't found this elsewhere, after two web searches.
+
+**Video:** [Swords and Serpents (NES) ACE TAS: 43 Monsters Do Not Fit, and the
+Heroes' Bags Become a Program](https://youtu.be/lNiOZEWbfg8)
