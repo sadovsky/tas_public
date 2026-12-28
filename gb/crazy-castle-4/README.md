@@ -65,10 +65,13 @@ extra header). The presses in the movie are two frames long and exact: with 2
 or 4 empty frames in front it still works, with 1 or 3 it does not. **The movie
 file does not play in Mesen 2.1.1:** it gets stuck on the letter screen. The
 code typed slowly works there, with the memory all 00, all FF and random at
-power-on. With stage number $45 instead of $46 the game starts stage 13-1, so
-it is the number that brings the ending. (For this check the letters were
-written into memory.) Not tested on a console.
+power-on. **The code `9M●●VT` is the same with stage number $45 instead of
+$46.** Typed in our Gambatte, it starts stage 13-1, so it is the number that
+brings the ending. Not tested on a console.
 
 **Credits:** Published password lists go up to the last stage, 13-1. We haven't
 found a code that starts at the ending elsewhere, after two web searches. We
 read the search results only, not the pages with the lists.
+
+**Video:** [Bugs Bunny in Crazy Castle 4 (Game Boy Color): Type This Code and
+You Are at the Ending](https://youtu.be/AP3jANkDae4)

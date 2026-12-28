@@ -58,10 +58,16 @@ are exact to the frame, give wrong letters, and moving them by 1 or 2 frames
 did not lead to the ending either. **The code works in Mesen 2.1.1, too,** when
 it is typed slowly, with the memory all 00, all FF and random at power-on. In
 our own Gambatte the code typed slowly, with random pauses (52 to 56 seconds
-from power-on), reached THE END in 6 of 6 tries. Not tested on a console.
+from power-on), reached THE END in 6 of 6 tries. **The code `LT♥VT MM2VV ♥♥118`
+is the same with the room number one lower.** Typed in our Gambatte, it is
+accepted and starts in that room, but no ending came in 40 seconds without
+playing. Not tested on a console.
 
 **Credits:** a code called "The End" was known before: `JHT87 ♥V7VN VG20Z`,
 listed on GameFAQs and by World of Nintendo. We have not found a name for who
 found it. In our test it starts on floor 4 with everything collected, and no
 ending came in 30 seconds without playing. We haven't found a code that starts
 at the ending elsewhere, after three web searches.
+
+**Video:** [Dr. Franken (Game Boy): Type This Code and You Are at the
+Ending](https://youtu.be/ASG6tH3Z_T8)
