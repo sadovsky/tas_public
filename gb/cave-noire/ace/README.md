@@ -107,3 +107,6 @@ by spotco, a decompilation of the game that guided our reading. We haven't
 found this elsewhere, after web searches in English and Japanese, a search on
 TASVideos and a look at the category rules on speedrun.com, which name no
 glitch. We did not read forums, YouTube comments or Discord.
+
+**Video:** [Cave Noire (Game Boy) Sub-Frame ACE TAS: The Player's Name Is the
+Program](https://youtu.be/_tOsdmrGW5c)
