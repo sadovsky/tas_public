@@ -7,12 +7,13 @@ Tool-assisted run made by AI agents (Claude) under human direction.
 | Password, straight to the ending | 0:17.48 | 1,044 | [atomic-punk-password-1044.bk2](atomic-punk-password-1044.bk2) |
 
 **Category: password, no ACE.** Power-on to the ending with one typed password.
-**The password is not new:** [Almar's
+**The password is not new:** it is listed on
+[GameFAQs](https://gamefaqs.gamespot.com/gameboy/196668-atomic-punk/cheats) and
+in [Almar's
 Guides](https://almarsguides.com/retro/walkthroughs/gameboy/games/atomicpunk/)
-lists it as the ending password of the North American version. Nothing is
-played, and no typed byte runs as code. The game is unmodified: no Game Genie,
-no memory edits. It starts from a clean cartridge. No opposite directions and
-no Reset.
+as the ending password of the North American version. Nothing is played, and no
+typed byte runs as code. The game is unmodified: no Game Genie, no memory
+edits. It starts from a clean cartridge. No opposite directions and no Reset.
 
 ## Type this yourself
 
@@ -53,8 +54,12 @@ in this repository) · ROM: Atomic Punk (USA), SHA-1
 The movie file stops soon after the last press, and BizHawk may pause there:
 unpause it to see the ending. Not tested in another emulator.
 
-**Credits:** [Almar's
-Guides](https://almarsguides.com/retro/walkthroughs/gameboy/games/atomicpunk/)
-for the published password. It names no source for it, and we have not found
-out who found it first. For the Japanese version, Bomber Boy, the same guide
-lists QQ88Q8Q7; we have not tried that one.
+**Credits:** The ending password is listed on
+[GameFAQs](https://gamefaqs.gamespot.com/gameboy/196668-atomic-punk/cheats) and
+in [Almar's
+Guides](https://almarsguides.com/retro/walkthroughs/gameboy/games/atomicpunk/).
+The guide names no source for it. We know the GameFAQs entry from search
+results only, because the site did not let us open the page. So we don't know
+who found the password first. For the Japanese version, Bomber Boy, the
+password listed there is QQ88Q8Q7; Wazap, a Japanese site, lists it, too. We
+have not tried that one.

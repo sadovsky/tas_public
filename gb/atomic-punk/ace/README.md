@@ -102,9 +102,12 @@ It was played in the same two BizHawk cores. In our own copy of the core it
 does not reach the ending with one or two empty frames in front, because the
 game then plays differently.
 
-**Credits:** The ending password was published by others; [Almar's
-Guides](https://almarsguides.com/retro/walkthroughs/gameboy/games/atomicpunk/)
-lists it. We haven't found this jump or code execution in this game elsewhere,
+**Credits:** The ending password is listed on
+[GameFAQs](https://gamefaqs.gamespot.com/gameboy/196668-atomic-punk/cheats) and
+in [Almar's
+Guides](https://almarsguides.com/retro/walkthroughs/gameboy/games/atomicpunk/);
+our agents had also worked it out from the code of the game before they found
+it listed. We haven't found this jump or code execution in this game elsewhere,
 after three web searches in English and Japanese, a look at TASVideos and at
 the category rules on speedrun.com, which name no glitch. We did not read
 forums, YouTube comments or Discord.
