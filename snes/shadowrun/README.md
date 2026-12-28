@@ -54,7 +54,7 @@ not every possibility was tried.
 **Compared to:** nothing, because this is another goal than playing the game.
 For scale: the top any% time on
 [speedrun.com](https://www.speedrun.com/shadowrun_snes), played by a person, is
-1:08:00 by DentedRazor (seen on 2026-12-28).
+1:08:00 by DentedRazor (seen on 2026-12-28). Its rules ban this trick.
 
 **Verify it:** BizHawk 2.11.1, its own movie player, BSNESv115+ core (the movie
 header selects it), power-on start, no firmware needed · ROM: Shadowrun (USA),
@@ -74,6 +74,10 @@ our own copy of the core. Not tested in another emulator or on a console.
 by Stefan Kubsch, a disassembly and port of the game. The condition can be read
 there; it has no comment on it. [Notes on the any%
 route](https://github.com/glitchedDoku/shadowrun_snes_notes) by glitchedDoku,
-for the normal game. We haven't found this trick elsewhere, after searches in
-English, German and Japanese. One forum thread that may be about it could not
-be opened.
+for the normal game.
+
+**The trick was already known.** The category rules on
+[speedrun.com](https://www.speedrun.com/shadowrun_snes) name a "Torn paper
+warp" and ban it from any%. We found the check ourselves by reading the code
+and saw that rule only afterward. We don't know who found it first. The rules
+don't describe it, so that it is the same trick is our reading of the name.
