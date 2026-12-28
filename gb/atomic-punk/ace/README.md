@@ -14,9 +14,9 @@ opposite directions. Both runs use the game's own soft reset (A+B+Start+Select)
 once, not the power switch.
 
 **This is not the fast way to the ending.** An ending password for this game is
-already known (it is on Wazap). With an ending password our own movie takes
-1,047 frames; that movie is not in this repository. This run shows that the
-ending can be reached without a password, by playing.
+already known, and with it our own [password run](../password/) takes 1,044
+frames. This run shows that the ending can be reached without a password, by
+playing.
 
 **How:** A program of ours plays games with random buttons and reports when the
 processor runs something that is not code. It found the wrong jump in the shop.
@@ -90,8 +90,8 @@ is our program that brings the ending. With the memory at power-on all 00, all
 FF or random, the ending comes. It also comes with one or two empty frames in
 front.
 
-**Other versions:** USA only. Bomber Boy (Japan) and Dynablaster (Europe) are not
-tested. Not tested on a real Game Boy.
+**Other versions:** USA only. Bomber Boy (Japan) and Dynablaster (Europe) are
+not tested. Not tested on a real Game Boy.
 
 **The earlier version** (6,154 frames to the last input; the file has six more,
 empty frames) uses the same jump and nearly the same program. It first bombs
@@ -102,8 +102,9 @@ It was played in the same two BizHawk cores. In our own copy of the core it
 does not reach the ending with one or two empty frames in front, because the
 game then plays differently.
 
-**Credits:** The ending password was published by others, on Wazap. We haven't
-found this jump or code execution in this game elsewhere, after three web
-searches in English and Japanese, a look at TASVideos and at the category rules
-on speedrun.com, which name no glitch. We did not read forums, YouTube comments
-or Discord.
+**Credits:** The ending password was published by others; [Almar's
+Guides](https://almarsguides.com/retro/walkthroughs/gameboy/games/atomicpunk/)
+lists it. We haven't found this jump or code execution in this game elsewhere,
+after three web searches in English and Japanese, a look at TASVideos and at
+the category rules on speedrun.com, which name no glitch. We did not read
+forums, YouTube comments or Discord.
