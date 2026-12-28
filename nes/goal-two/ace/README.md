@@ -14,11 +14,14 @@ B, on the last frame, 988.** A normal, intact controller cannot do that. No
 Reset and no sub-frame input. **It works in BizHawk's NesHawk core only,** see
 below.
 
-**How:** The listing of the ROM, made with R.O.B., an annotated 6502
-disassembler ([github.com/sadovsky/rob](https://github.com/sadovsky/rob)),
-shows the missing check. Programs that the agents wrote then searched for a
-match in which the jump leads to the ending. No inputs were played or entered
-by a person.
+**How:** A script that the agents wrote went over the listings of the games,
+made with R.O.B., an annotated 6502 disassembler
+([github.com/sadovsky/rob](https://github.com/sadovsky/rob)). It tries all 16
+direction values after every read of the buttons and lists the jumps that only
+impossible directions send outside the code of the game. That named the table
+in this game. The agents then read the code, and their search programs found
+the kick, the steering and the last press. No inputs were played or entered by
+a person.
 
 ## How the run works
 
@@ -52,24 +55,30 @@ sound driver. We choose the moment, and the steering timer picks the screen.
 without input: "ITALY CONGRATULATIONS! YOU ARE NOW THE WORLD CHAMPIONS!", then
 the cup stays on the screen. We do not claim that this is the shortest.
 
-**Compared to:** TASVideos has no run of this game. By reading, a won cup final
-sets the same two numbers and shows the same screen. We have not played a final
-to compare.
+**Compared to:** TASVideos has no run of this game. **The ending is the same as
+after a won cup:** we let the game go through a Super Cup, 7 matches, and it
+chose this ending by itself, with the same text, pictures and flag. The
+confetti is a little different. That was not a fully played win: to save time
+we set the clock and one goal in every match in memory. Without ACE, we
+estimate about 15 to 16 minutes for the whole cup, with the shortest halves of
+1 minute, and about two and a half minutes for only the final, with a password.
+Neither was played.
 
 **Verify it:** BizHawk 2.11.1, its own movie player, NesHawk core (the movie
 header selects it; quickerNES is the default), power-on start · ROM: Goal! Two
 (USA), SHA-1 2043F789A7B75E72DE91847C4818256733D4B406 without the 16-byte
 header, 1979E2D553EE4A9874EED566B51CDC8F883760F4 with it. **The run depends on
 what NesHawk answers when the registers of the picture chip run as code, and on
-its exact timing.** In Mesen 2.1.1 there is no ending in 18 of 18 tries, with
+its exact timing.** In Mesen 2.1.1 there is no ending in 30 of 30 tries, with
 0, 1 and 2 empty frames in front and different memory at power-on. With 2 empty
 frames the match starts on time there, but the last press does nothing that we
-can see, and the match goes on. In FCEUmm and Mesen 0.9.9 we have tested only
-an older version of the run, with 1,016 frames: no ending in 16 tries. In most
-of those the menu presses miss already; in the others the match starts on time,
-but the jump doesn't give the ending. With the last press left out or one frame
-late, with only Up, with the option not changed, or with the whole run one
-frame later, there is no ending. Not tested on a console, and we do not expect
-it to work there with these buttons.
+can see, and the match goes on. In FCEUmm and Mesen 0.9.9 there is no ending,
+either, in 6 tries each. In many of those the menu presses miss already. With
+the last press left out or one frame late, with only Up, with the option not
+changed, or with the whole run one frame later, there is no ending. Not tested
+on a console, and we do not expect it to work there with these buttons.
 
 **Credits:** We haven't found this elsewhere, after two web searches.
+
+**Video:** [Goal! Two (NES) ACE TAS: One Kick, World Champions in 16 Seconds,
+No Password](https://youtu.be/U_DBftYPsP4)
