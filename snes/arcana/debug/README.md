@@ -36,6 +36,14 @@ frames. A normal, intact gamepad cannot do that.
 a guide. Programs they wrote searched for the presses. No inputs were played or
 entered by a person.
 
+**Other memory at power-on,** same presses, in our own copy of the bsnes core:
+credits with the work memory all FF and with four random fills. No credits with
+the work memory all 00, the save memory all 00 or the save memory random: the
+presses lose step. The last trade reads its price from outside the price list,
+at $1E0F, and that number has to be at least 200. Its low byte is left over
+from power-on, but the game sets the high byte, and it was far above 200 in the
+fills we looked at.
+
 **Timing:** power-on to the last input, counting from 1, at 60.0988 frames a
 second. The credits follow without input, up to "The End". We have not shown
 that the run cannot be shorter.

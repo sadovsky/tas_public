@@ -70,30 +70,40 @@ jump.
 ## Why there are two runs
 
 The faster run does not store a 2 first. It starts from what is at $1060
-already, and part of that was never set by the game. So it needs memory that
-looks as in BizHawk at power-on. The main run is 192 frames longer and does not
-depend on that. One thing still comes from memory outside the price list in
-both: the price of the last trade.
+already, and the game never sets the low byte of that. The program only works
+if this byte is 50 or D0 (hexadecimal) at power-on. BizHawk's core puts 50
+there, Snes9x puts 55, so the run fails in Snes9x. The main run is 192 frames
+longer and does not depend on this byte.
+
+The last trade also reads its price from outside the price list, at $1DCB. That
+number has to be at least 80. The game itself sets it to 256 early in the main
+run, so it is no risk there.
 
 | Test | Faster run | Main run |
 |---|---|---|
 | BizHawk's movie player (BSNESv115+) | credits | credits |
+| work memory all 50 or all D0, same presses | credits | not tried |
 | work memory at power-on all FF, same presses | program fails | credits |
 | work memory random, same presses | program fails (2 of 2) | credits (4 of 4) |
-| work memory or save memory all 00, same presses | fails, the start takes another time | not tried |
+| work memory or save memory all 00, same presses | no credits, the start takes another time | no credits, the presses lose step before the shop |
 | work memory all 00, presses timed anew | not tried | credits, 13,332 frames |
 | save memory all 00, presses timed anew | not tried | credits, 13,382 frames |
-| save memory random, same presses | credits | not tried |
+| save memory random, same presses | credits | credits |
 | Snes9x, same presses | glitch works, program fails | credits, only with "allow opposite directions" on |
 
-The tests with other memory ran in our own copy of the bsnes core. **Not tested
-on a console.**
+The tests with other memory ran in our own copy of the bsnes core. So the
+presses in the movie files fit one timing of the start; with memory all 00 the
+main run needs its presses timed anew. **Not tested on a console.**
 
 **Controls, made with the faster run,** all without credits: the first command
 changed; one command left out; all commands or only one of them a frame late;
 the last jump left out; pad 2 never pressed; no program at all.
 
 ## Details
+
+**Other places to jump to:** we tried every address from $8000 to $FFFF in bank
+0 of the game. Only $9A1C started the credits (within 9 frames). Other banks
+were not tried.
 
 **Timing:** power-on to the last input, counting from 1, at 60.0988 frames a
 second. The credits follow without input. We have not shown that the runs
