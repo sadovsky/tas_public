@@ -76,7 +76,9 @@ a playback that had gone out of step, and there both showed the kills.
 **Timing:** power-on to the last input, which is the goal of round 99 (counting from 1),
 at 60.0988 frames a second.
 
-**Compared to:** we know of no other tool-assisted run of all 99 rounds. The published
+**Compared to:** a [TAS of all 99 rounds](https://www.youtube.com/watch?v=zVyI4QO7kFc)
+by ザ・スーパー rePlay has been on YouTube since June 2021. Its video lasts 25:35, and
+no time is given. It is not described as a run without kills. The published
 movie [7370M](https://tasvideos.org/7370M) by JahHaze (3:39.08 by its own clock, 13,617
 frames in the file, FCEUX) plays rounds 1 to 16 and has another goal: speed only, with
 kills allowed. We replayed it in FCEUmm and counted 18 enemies killed.

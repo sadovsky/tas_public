@@ -16,8 +16,9 @@ Four things to know first:
   11, 19, 28, 37, 44, 51, 58, 59 and 60.
 - **Every floor from 61 to 100 is played.** No chest up there leads forward.
 - **The published tool-assisted run stops at floor 60**
-  ([3363M](https://tasvideos.org/3363M)). For the whole game the only comparison
-  we found is with a person playing in real time.
+  ([3363M](https://tasvideos.org/3363M)). Tool-assisted runs
+  of the whole game are on YouTube, and one is faster than this one: see
+  "Compared to".
 
 No codes, passwords, Game Genie, RAM edits or opposite directions. No life is lost.
 
@@ -95,7 +96,15 @@ frame is 1.
 frames, 16:47.9. The last input comes before that screen, because the score count
 of floor 100 runs by itself.
 
-**Compared to:** speedrun.com, game The Quest of Ki, category "Good Ending" (looked
+**Compared to:** **a faster run by someone else exists.** リヒト's
+[TAS](https://www.youtube.com/watch?v=AjGEYMB2CEo) (December 2024) takes 60,023 frames
+from power-on by its description, 668 fewer than ours. As far as we can see in the
+video, it goes the same way: warps to floor 58, then every floor from 61 to 100, and
+the same ending. An older [TAS](https://www.youtube.com/watch?v=m0ijWWF63Xw), first on
+Niconico (sm294312), takes 20:13 and plays the ending of floor 60, too. We found both
+on 2026-12-29, after our run was done.
+
+speedrun.com, game The Quest of Ki, category "Good Ending" (looked
 up 2026-12-23): 18:12 by nico, 2010, played by a person in real time. By the same
 clock this run is 1:24 faster. The published tool-assisted run
 [3363M](https://tasvideos.org/3363M) takes 2:27.51 and ends with floor 60. From

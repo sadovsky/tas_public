@@ -57,7 +57,8 @@ boss fight. No ship is lost. No inputs were played or entered by a person.
 PAL rate of 50.007 fps.
 
 **Compared to:** nothing has been published or submitted for this game on
-TASVideos in any category. The speedrun.com Any% record (Japanese NTSC
+TASVideos. A [TAS by AZK-BAC](https://www.youtube.com/watch?v=R7sIhy4B4ho) plays the
+whole Japanese version for points, about 34 minutes, another goal. The speedrun.com Any% record (Japanese NTSC
 cartridge) is 26:47 by Darthclops (May 2024).
 
 **Verify it:** BizHawk 2.11.1 (checked), NesHawk core with the region set to
