@@ -142,3 +142,6 @@ later did the glitch in BizHawk on the Japanese version (November 2025).
 and going to the credits, elsewhere. We read the TASVideos topic and the rules
 on speedrun.com and made a few web searches. We could not read the speedrun.com
 forum thread about the glitch, so it may say more.
+
+**Video:** [Arcana (SNES): A Failed Trade in the Shop Leads to the Credits in
+3:41.8 (ACE)](https://youtu.be/CGP5uuBFsZY)
