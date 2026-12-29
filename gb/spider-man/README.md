@@ -10,7 +10,12 @@ A tool-assisted speedrun made by AI agents (Claude) under human direction.
 played. Everything is entered on the controller, with no Game Genie, RAM edits or
 emulator tricks. TASVideos does not accept this category for publication.
 
-**Compared to:** nothing in this category that we know of.
+**Compared to:** a password to the end was published before: cheat lists have
+`S8KR6` and `V8PS-` for "End", and `99999` for the last boss
+([Absolut Cheats](https://www.absolutcheats.com/gbc/spiderman-cheats),
+[Cheatbook](https://www.cheatbook.de/cfiles/spidermangameboycolor.htm)). We did
+not play them. `MXYZY` is our own, chosen because it is quick to enter. We know
+of no TAS of this game.
 
 **How:** The agents disassembled the ROM with R.O.B., an annotated disassembler
 ([github.com/sadovsky/rob](https://github.com/sadovsky/rob)), and wrote programs

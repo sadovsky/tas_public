@@ -10,7 +10,15 @@ A tool-assisted speedrun made by AI agents (Claude) under human direction.
 level is played. Everything is entered on the controller, with no Game Genie, RAM edits or
 emulator tricks. TASVideos does not accept this category for publication.
 
-**Compared to:** nothing in this category. We found no published TAS of the game.
+**Compared to:** speedrunners did this before us, in real time. In "Passwords
+allowed" a password gives all 34 remotes, and only the last boss is left:
+[2:25 by KAJ](https://www.youtube.com/watch?v=xYFas2FTKIA) (2020) and
+[6:50.57 by Surg1calSwanz](https://www.youtube.com/watch?v=WKOe1-lWMH8) (2021).
+Their clocks don't start at power-on like ours, so the times are not a
+comparison. [speedrun.com](https://www.speedrun.com/gex2gbc) doesn't list that
+category now (checked 2026-12-29). Passwords for all remotes and for 256 lives
+are on [Cheat Happens](https://www.cheathappens.com/3502-Game_Boy_Color-GEX_Enter_The_Gecko_cheats).
+The password here is our own. We know of no TAS of the Game Boy Color game.
 
 **How:** The agents disassembled the ROM with R.O.B., an annotated disassembler
 ([github.com/sadovsky/rob](https://github.com/sadovsky/rob)), and wrote programs

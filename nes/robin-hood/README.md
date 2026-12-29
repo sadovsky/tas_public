@@ -116,7 +116,11 @@ The battle and the duel are the best the searches found, not proven minimums.
 
 **Compared to:** TASVideos has no published run of this game. The only
 submission, [#1524 by Cardboard](https://tasvideos.org/1524S) (2007, cancelled),
-plays the whole game without codes. None of its inputs are used here.
+plays the whole game without codes. None of its inputs are used here. The code
+and both passwords were known before: cheat lists have CASTLEIN for the
+Sheriff's castle and WEDDING for the end
+([Console Database](https://www.consoledatabase.com/cheats/nes/robinhoodpriceofthieves/),
+[GameGenie.com](https://gamegenie.com/cheats/nes/RobinHoodPrinceThieves.html)).
 
 **Verify it:** BizHawk 2.11.1 (checked), quickerNES core (its default NES
 core), default settings, power-on start, controller 1 · ROM: Robin Hood -

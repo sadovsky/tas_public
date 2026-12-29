@@ -48,8 +48,9 @@ without input: the score screen with THE WORLD IS SAFE AGAIN, the speech, the
 White House and the medal. We have not shown that the run cannot be shorter;
 the steering is not tuned.
 
-**Compared to:** Mad Punkerz made a [TAS of the whole
-game](https://www.youtube.com/watch?v=qh-B7Wm4YGo) (1:23:16, 2019). That is another goal. TASVideos has no run of this game. By reading, this is the
+**Compared to:** TASVideos has no run of this game. On YouTube,
+[Mad Punkerz](https://www.youtube.com/watch?v=qh-B7Wm4YGo) has a TAS of the whole
+game, 1:23:16 (2019). That is another goal. By reading, this is the
 game's only ending, and a normal game gets to it from the same place, by
 winning the last mission. We have not played a normal game to compare.
 
@@ -66,4 +67,6 @@ password screen. Not tested on a console.
 
 **Credits:** The cheat screen of this game, S3CR3T, was known
 ([GameFAQs](https://gamefaqs.gamespot.com/nes/587742-ultimate-air-combat/cheats)).
-It is not used here. We haven't found NNNNNNN elsewhere.
+It is not used here. Passwords for the levels are on cheat lists, too
+([Console Database](https://www.consoledatabase.com/cheats/nes/ultimateaircombat/)).
+We haven't found NNNNNNN elsewhere.

@@ -12,7 +12,12 @@ the ending. Both passwords are built from the game's checksum: the game accepts 
 can't print them. Everything is entered on the controller, with no Game Genie, RAM edits or
 emulator tricks. TASVideos does not accept this category for publication.
 
-**Compared to:** nothing in this category. We found no published TAS of the game.
+**Compared to:** passwords for the levels and for the fight with Evil Jim were
+published before. We know them from search results only (GameFAQs, SuperCheats);
+those pages could not be opened. Ours are built from the checksum. We know of no
+TAS of this game. The speedrun.com record without passwords is
+[31:02 by Koffingrockz](https://www.youtube.com/watch?v=tNZSMuUmivw), played by
+a person in real time.
 
 **How:** The agents disassembled the ROM with R.O.B., an annotated disassembler
 ([github.com/sadovsky/rob](https://github.com/sadovsky/rob)), and wrote programs

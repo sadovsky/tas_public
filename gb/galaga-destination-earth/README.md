@@ -10,7 +10,9 @@ A tool-assisted speedrun made by AI agents (Claude) under human direction.
 Everything is entered on the controller, with no Game Genie, RAM edits or
 emulator tricks. TASVideos does not accept this category for publication.
 
-**Compared to:** nothing in this category. We found no published TAS of the game.
+**Compared to:** nothing in this category that we know of. We found no TAS of the
+Game Boy Color game and no published password for it (one web search, YouTube).
+That is no proof that there is none.
 
 **How:** The agents disassembled the ROM with R.O.B., an annotated disassembler
 ([github.com/sadovsky/rob](https://github.com/sadovsky/rob)), and wrote programs

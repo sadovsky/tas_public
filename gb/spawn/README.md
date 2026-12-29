@@ -11,7 +11,10 @@ Tool-assisted speedruns made by AI agents (Claude) under human direction.
 straight to the ending. No level is played. Everything is entered on the controller, with no Game Genie, RAM edits or
 emulator tricks. TASVideos does not accept this category for publication.
 
-**Compared to:** nothing in this category. We found no published TAS of the game.
+**Compared to:** the passwords of the chapters are on cheat lists
+([Absolut Cheats](https://www.absolutcheats.com/gbc/spawn-cheats)). We haven't
+found the code with the four skulls there or in one web search. That is no proof
+that it is unknown. We know of no TAS of the Game Boy Color game.
 
 **How:** The agents disassembled the ROM with R.O.B., an annotated disassembler
 ([github.com/sadovsky/rob](https://github.com/sadovsky/rob)), and wrote programs

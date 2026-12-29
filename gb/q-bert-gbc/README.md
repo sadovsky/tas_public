@@ -10,7 +10,11 @@ A tool-assisted speedrun made by AI agents (Claude) under human direction.
 played. Everything is entered on the controller, with no Game Genie, RAM edits or
 emulator tricks. TASVideos does not accept this category for publication.
 
-**Compared to:** nothing in this category that we know of.
+**Compared to:** passwords for the last stages of Adventure and Arcade were
+published before. We know them from search results only (GameSpot, Chapter
+Cheats); those pages could not be opened. We haven't found one that goes
+straight to the ending. That is no proof that none is known. We know of no TAS
+of the Game Boy Color game.
 
 **How:** The agents disassembled the ROM with R.O.B., an annotated disassembler
 ([github.com/sadovsky/rob](https://github.com/sadovsky/rob)), and wrote programs

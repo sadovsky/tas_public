@@ -59,8 +59,9 @@ random and was played for NesHawk, so the same input does not win in every
 emulator. The last letter of the game code matters: with Z in its place the
 code is accepted, but the teleporter is not there. Not tested on a console.
 
-**Credits:** We haven't found these typed codes, or the bag as a teleporter,
-elsewhere. A wrong warp to the last boss was known before; see above.
+**Credits:** Ordinary codes for levels 1 to 10 are on cheat lists
+([Console Database](https://www.consoledatabase.com/cheats/nes/swordsandserpents/)).
+We haven't found these typed codes, or the bag as a teleporter, elsewhere. A wrong warp to the last boss was known before; see above.
 
 **Video:** [His Luggage Is a Teleporter: Typed Codes Send Swords and Serpents
 (NES) Straight to the Dragon](https://youtu.be/LeqduZlfznM)

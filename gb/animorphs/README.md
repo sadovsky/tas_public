@@ -54,7 +54,9 @@ second.
 
 **Compared to:** the game has a fixed password of its own for a hidden fifth
 mission. Typed in the same way it takes until frame 2,465, and the mission
-still has to be played. TASVideos lists no movie for this game.
+still has to be played. TASVideos lists no movie for this game. On YouTube,
+[Fizztastic](https://www.youtube.com/watch?v=k3Scsw79i60) has a TAS of the whole
+game, 20:13.779 (72,496 frames, 2020). That is another goal.
 
 **Verify it:** BizHawk 2.11.1, its own movie player, Gambatte core, Game Boy
 Color mode, power-on start with the original Game Boy Color boot ROM (set it up

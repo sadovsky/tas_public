@@ -10,7 +10,13 @@ A tool-assisted speedrun made by AI agents (Claude) under human direction.
 skipped, and a password starts near the end. No level is played. Everything is entered on the controller, with no Game Genie, RAM edits or
 emulator tricks. TASVideos does not accept this category for publication.
 
-**Compared to:** nothing in this category. We found no published TAS of the game.
+**Compared to:** the skip code was known before, for example in
+[StarBlog's review](https://starboy91.blogspot.com/2024/08/the-smurfs-nightmare-gbc-review.html)
+and, by the search results, on GameFAQs. So are lists of the passwords. The
+speedrun.com record on easy without codes is
+[37:09](https://youtu.be/o1mtSrfJ494), played by a person in real time. The only
+TAS we found is [a first level by eSit0](https://www.youtube.com/watch?v=hJsMR4etjZI)
+(2016, work in progress).
 
 **How:** The agents disassembled the ROM with R.O.B., an annotated disassembler
 ([github.com/sadovsky/rob](https://github.com/sadovsky/rob)), and wrote programs

@@ -36,8 +36,11 @@ inputs were played or entered by a person.
 
 **Timing:** power-on to the last input (frame 655, counting from 1).
 
-**Compared to:** nothing has been published or submitted for this game in
-any category.
+**Compared to:** TASVideos has no run of this game. By a search result, GameFAQs
+lists passwords for every level for the name ADAML (that page could not be
+opened). Ours is another one, for the name A. The
+[speedrun.com](https://www.speedrun.com/Trolls_on_Treasure_Island) record for all
+32 stages is 38:17, played by a person in real time.
 
 **Verify it:** BizHawk 2.11.1 (checked), quickerNES core (its default NES
 core), default settings, power-on start, controller 1 · ROM: Trolls on Treasure Island

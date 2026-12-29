@@ -73,8 +73,12 @@ nothing).
 **Timing:** power-on to the last input (frame 1,267), the Start that shows
 the ending screen.
 
-**Compared to:** nothing has been published or submitted for this game in
-any category.
+**Compared to:** TASVideos has no run of this game. Passwords for every level were
+published before, for the name CDB
+([Console Database](https://www.consoledatabase.com/cheats/nes/dudeswithattitude/)).
+Ours is another one, for the name "B-". The
+[speedrun.com](https://www.speedrun.com/dudes_with_attitude) record for all 32
+stages is 23:48, played by a person in real time.
 
 **Verify it:** BizHawk 2.11.1 (checked), QuickNes core, default settings,
 power-on start, controller 1 · ROM: Dudes With Attitude (USA) (Unl), SHA-1

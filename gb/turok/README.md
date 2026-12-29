@@ -59,7 +59,11 @@ minimum. Four flights miss a door by one pixel, which costs 2 frames each.
 **Timing:** power-on to the last input, frame 5,277, at 59.7275 frames a second:
 1:28.35. The ending needs no input; THE END stops moving on frame 10,234.
 
-**Compared to:** nothing in this category. The
+**Compared to:** the cheat word was known before, as "Free-Movement Mode", and so
+were passwords for level 8, one of them with all seven pieces of the
+Chronoscepter ([Cheating Dome](http://cheatingdome.com/gameboy/turokbattleofthebionosaurs-cheats.htm),
+[World of Nintendo](https://www.world-of-nintendo.com/game_boy/turok_battle_bionosaurs.shtml)).
+The password here is our own. The
 [speedrun.com](https://www.speedrun.com/) record for the whole game on hard,
 without codes, is 23:48 (looked up 2026-12-23). We found no TAS of the Game Boy
 game.

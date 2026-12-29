@@ -29,8 +29,11 @@ the ending itself. No inputs were played or entered by a person.
 
 **Timing:** power-on to the last input (frame 31, counting from 1).
 
-**Compared to:** nothing has been published or submitted for this game in
-any category.
+**Compared to:** TASVideos has no run of this game. The password was known before:
+by a search result, NES World lists 9425 for the ending, and 8708, 1965 and 7777,
+too (that page could not be opened). The
+[speedrun.com](https://www.speedrun.com/dynowarz_destruction_of_spondylus) record
+for the whole game is 17:34, played by a person in real time.
 
 **Verify it:** BizHawk 2.11.1 (checked), quickerNES core (its default NES
 core), default settings, power-on start, controller 1 · ROM: Dynowarz -

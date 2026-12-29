@@ -29,7 +29,9 @@ the password and the inputs. No inputs were played or entered by a person.
 **Timing:** power-on to the last input, counting from 1. The ending follows
 without input. The movie has two empty frames at the end.
 
-**Compared to:** no TAS that we know of; TASVideos lists none for this game.
+**Compared to:** TASVideos lists no run of this game. On YouTube,
+[musickid43](https://www.youtube.com/watch?v=8fwteYy6czY) has a TAS that plays
+around with the computer players (2018), another goal.
 
 **Verify it:** BizHawk 2.11.1, its own movie player, NesHawk core (the movie
 header selects it; quickerNES is the default), power-on start · ROM: Little
@@ -40,8 +42,10 @@ password is refused. A slower movie with the same password also reached the
 ending in a second emulator core of ours with five kinds of memory at power-on.
 Not tested on a console.
 
-**Credits:** We haven't found this password elsewhere, but we could not read
-every published list, so a password for the final may be known.
+**Credits:** Passwords for rounds 1 and 2 were published before
+([Console Database](https://www.consoledatabase.com/cheats/nes/littleleaguebaseballchampionshipseries/)).
+We haven't found this one elsewhere, but we could not read every published
+list, so a password for the final may be known.
 
 **Video:** [The Computer Wins It for You: A Little League Baseball Password
 Ends the Game in 3 Seconds (NES)](https://youtu.be/ZE3JLHt87s0)

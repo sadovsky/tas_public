@@ -42,7 +42,10 @@ header, CA18DE07CC44E38767E3C57237809FDB0AAF148A with it. The enemies depend on
 exact timing, so this input is for NesHawk. With one wrong letter the game
 stays on the password screen. Not tested on a console.
 
-**Credits:** We haven't found this password elsewhere. A guide on speedrun.com
+**Credits:** A late password was published before: `JGTnn fWbgl ZkXHV PVJkZ LH`,
+"Before Defeating Clerics"
+([Console Database](https://www.consoledatabase.com/cheats/nes/timesoflore/)). We
+did not play it. We haven't found our password elsewhere. A guide on speedrun.com
 for the game without passwords also ends with this Medallion.
 
 **Video:** [The Password Leaves the Medallion on the Floor: Times of Lore (NES)

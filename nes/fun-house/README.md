@@ -77,8 +77,9 @@ cheaper than the one used.
 
 **Timing:** power-on to the last input (the key touch in room 72).
 
-**Compared to:** nothing published. We found no TASVideos publication or
-submission for this game.
+**Compared to:** we found no TASVideos publication or submission for this game.
+The [speedrun.com](https://www.speedrun.com/fun_house) record with warps is
+26:39, played by a person in real time and timed from the start of the game.
 
 **Verify it:** BizHawk 2.11.1 (checked), QuickNes core, default settings,
 power-on start · ROM: Fun House (USA), SHA-1 7FFF854EEFB50E0A36AE9D0C63CC3E9EE34630C1 (as BizHawk shows it) ·
