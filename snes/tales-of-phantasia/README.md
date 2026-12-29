@@ -11,6 +11,9 @@ starts the ending.
 |---|---|---|---|
 | ACE, ending | 5:03.77 | 18,256 | [tales-of-phantasia-glitch-v3-short.bk2](tales-of-phantasia-glitch-v3-short.bk2) |
 
+**Video:** [Tales of Phantasia (SNES): An Item That Does Not Exist Starts the
+Ending in 5:03.8 (ACE)](https://youtu.be/w-eWW1nRhEg), with the steps explained.
+
 **Category: ACE (arbitrary code execution) with console resets.** Power-on to
 the last input. The last input is the last piece of the program; the game then
 loads its own ending and plays it to "Fin" without any button. No cheat code, no
