@@ -44,5 +44,8 @@ without the 16-byte header, 2457E899AC869F204418AC4544DF3892C103AE5B with it.
 In a second emulator core of ours the same input reaches the ending with memory
 filled with 00, FF and 55. Not tested on a console.
 
-**Credits:** We haven't found this password elsewhere. Published passwords for
-the last level may exist.
+**Credits:** other passwords for Telos and Kakos are in cheat lists, for example
+`1$2N0K!C5530FWMX7$NS` for Telos
+([Console Database](https://www.consoledatabase.com/cheats/nes/adventuresofradgravity/)).
+We did not play them. We haven't found this one elsewhere. That is no proof
+that it is unknown.
