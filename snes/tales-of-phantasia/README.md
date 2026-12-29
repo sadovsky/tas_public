@@ -74,7 +74,9 @@ cartridge.
 | the core's start setting "High" | **fails** |
 
 All rows but the first were tested in our own copy of the core, up to the start
-of the ending. What a real console holds at power-on was not checked.
+of the ending. What a real console holds at power-on was not checked. It may
+be neither all 00 nor what BizHawk uses, so **on a console these presses may often
+fail.**
 
 ## Details
 
