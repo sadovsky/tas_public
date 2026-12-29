@@ -40,8 +40,9 @@ played. No inputs were played or entered by a person.
 **Timing:** power-on to the last input (frame 54). The ending text is on
 screen in full from frame 59.
 
-**Compared to:** nothing has been published or submitted for this game in
-any category.
+**Compared to:** TASVideos lists no run of this game. On YouTube,
+a [TAS by JkLoser](https://www.youtube.com/watch?v=svi40D8PXhU) (2017, about
+7:40) plays the whole game, which is another goal.
 
 **Verify it:** BizHawk 2.11.1 (checked), QuickNes core, default settings,
 power-on start, controllers 1 and 2 · ROM: Robodemons (USA) (Unl), SHA-1 1BEBBDA9F3F6019C5A32028F684E97E3BCEE09AD (as BizHawk shows it) ·

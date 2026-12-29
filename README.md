@@ -15,9 +15,9 @@ the category, time, timing rule, comparison and how to verify it.
 | [Palamedes](nes/palamedes/) | Tournament mode, 3 SET | 5:12.44 | 18,777 | [submission #5104](https://tasvideos.org/5104S) (rejected), 23,232 frames: 4,455 faster |
 | [Dash Galaxy in the Alien Asylum](nes/dash-galaxy/) | any% (baseline, no level select) | 6:07.35 | 22,077 | [publication 4254M](https://tasvideos.org/4254M), 22,133 frames: 56 faster |
 | [Hollywood Squares](nes/hollywood-squares/) | baseline (one player vs. the computer, win the car) | 0:50.70 | 3,047 | [publication 4915M](https://tasvideos.org/4915M), 3,275 frames: 228 faster |
-| [Godzilla: Monster of Monsters!](nes/godzilla/) | new game, all eight planets (no passwords) | 49:42.41 | 179,239 | none published for the full game ([publication 5003M](https://tasvideos.org/5003M) uses a password to the last planet); an unpublished user file (Godzilla only, NesHawk) is 281,942 frames: 102,703 faster |
+| [Godzilla: Monster of Monsters!](nes/godzilla/) | new game, all eight planets (no passwords) | 49:42.41 | 179,239 | none on TASVideos for the full game; AngryPunk 2077 has a [TAS with Godzilla only](https://www.youtube.com/watch?v=72bqq9pnIIo) in 1:08:33 ([publication 5003M](https://tasvideos.org/5003M) uses a password to the last planet); an unpublished user file (Godzilla only, NesHawk) is 281,942 frames: 102,703 faster |
 | [Godzilla: Monster of Monsters!](nes/godzilla/#password-mode-destr0y-all-m0nsters-in-63864-23958-frames) | password mode "Destr0y All M0nsters" | 6:38.64 | 23,958 | [publication 5003M](https://tasvideos.org/5003M) by SpaceColonizer, 24,515 frames: 557 faster. Its inputs up to frame 431 (the password) |
-| [Zombie Nation](nes/zombie-nation/) | any% (no resets, no debug menu) | 17:32.63 | 63,262 | none published |
+| [Zombie Nation](nes/zombie-nation/) | any% (no resets, no debug menu) | 17:32.63 | 63,262 | **not the fastest:** a [TAS of the Japanese version](https://www.youtube.com/watch?v=oGRcvBgUVqw) takes 17:28.69 (63,025 frames) |
 | [Kid Niki: Radical Ninja](nes/kid-niki/) | any% | 9:35.25 | 34,572 | [publication 3391M](https://tasvideos.org/3391M), 35,121 frames: 549 faster |
 | [Fun House](nes/fun-house/) | any% | 18:34.20 | 66,962 | none found on TASVideos in any category; four hidden warp holes, 22 of 72 rooms played |
 | [Mad Max](nes/mad-max/) | any% (no password) | 5:53.05 | 21,218 | [publication 2197M](https://tasvideos.org/2197M), 47,390 frames: 26,172 faster. **Plays on BizHawk's NesHawk core, not the default quickerNES** |
@@ -25,7 +25,7 @@ the category, time, timing rule, comparison and how to verify it.
 | [Robin Hood: Prince of Thieves](nes/robin-hood/) | any% (no codes, no passwords) | 22:32.09 | 81,259 | none published; [submission 1524S](https://tasvideos.org/1524S) (2007, cancelled) is 85,332 frames: 4,073 faster |
 | [Crystal Mines](nes/crystal-mines/) | any%, no code (levels 81 to 100) | 43:06.09 | 155,421 | none published; the game itself lets a new game start at level 81. No deaths |
 | [Who Framed Roger Rabbit](nes/roger-rabbit/) | any% (no password) | 3:44.88 | 13,515 | [submission 7354](https://tasvideos.org/7354S) by Arc & Alyosha, 13,634 frames: 119 faster. Their inputs up to frame 11,649, new fight with Judge Doom. **Plays on BizHawk's NesHawk core, not the default quickerNES** |
-| [Superman](nes/superman/) | any% (no password) | 20:40.26 | 74,538 | none published; the real-time record is [22:15 by JSR_](https://www.speedrun.com/superman_nes/runs/m3nedjdy) (Japanese version, played live); by that board's timing ours is 20:39.33 |
+| [Superman](nes/superman/) | any% (no password) | 20:40.26 | 74,538 | **not the fastest:** a [TAS of the Japanese version](https://www.youtube.com/watch?v=2TOsL6bxG5E) takes 20:25.17 by its title. The real-time record is [22:15 by JSR_](https://www.speedrun.com/superman_nes/runs/m3nedjdy) (Japanese version, played live); by that board's timing ours is 20:39.33 |
 | [The Addams Family](nes/addams-family/) | any% (no codes) | 9:01.89 | 32,567 | [publication 4904M](https://tasvideos.org/4904M) by ktwo, 38,882 frames: 6,315 faster, with a treasury trick instead of the million dollars. Much of the route follows ktwo's. **Plays on BizHawk's NesHawk core, not the default quickerNES** |
 | [Barbie](nes/barbie/) | any% | 11:58.93 | 43,207 | [publication 2984M](https://tasvideos.org/2984M) by link_7777, 43,591 frames: 384 faster. About 90% of the inputs are theirs. **Plays on BizHawk's NesHawk core, not the default quickerNES** |
 | [Star Trek: The Next Generation](nes/star-trek-tng/) | any% (no password) | 9:09.28 | 33,011 | none that we know of. The game has no ending; the goal is the Borg mission's success text, 14 wins from Ensign to Captain first |
@@ -48,7 +48,7 @@ the category, time, timing rule, comparison and how to verify it.
 | [Ghostbusters II](gb/ghostbusters-ii/) (Game Boy) | any% | 18:20.36 | 65,722 | none known (no TAS and no speedrun.com board found). **Plays on BizHawk's Gambatte core** |
 | [Adventure Island](gb/adventure-island/) (Game Boy) | warpless, all 40 stages and 8 bosses | 28:06.0 | 100,702 | none published. speedrun.com record 33:58, played by a person in real time. **Plays on BizHawk's Gambatte core** |
 | [Adventure Island](gb/adventure-island/) (Game Boy) | any%, three key warps | 23:21.6 | 83,713 | none published. speedrun.com record 25:58, played by a person in real time. **Plays on BizHawk's Gambatte core** |
-| [Dragon Warrior I](gb/dragon-warrior-1/) (Game Boy Color) | any% | 17:33.40 | 62,917 | none published. speedrun.com record (English) 1:25:48, played by a person in real time. One death on purpose. **Plays on BizHawk's Gambatte core** |
+| [Dragon Warrior I](gb/dragon-warrior-1/) (Game Boy Color) | any% | 17:33.40 | 62,917 | **not the fastest:** a [TAS of the Japanese version](https://www.youtube.com/watch?v=CWFx2fqSDDc) takes 16:46.45 by its title. speedrun.com record (English) 1:25:48, played by a person in real time. One death on purpose. **Plays on BizHawk's Gambatte core** |
 | [BreakThru](nes/breakthru/) | pacifist (nothing destroyed, no shot fired) | 6:35.98 | 23,798 | [publication 2789M](https://tasvideos.org/2789M) by MESHUGGAH, 23,778 frames: 20 **slower**, but that run destroys 378 targets and this one none |
 | [Final Command: Akai Yousai](nes/final-command/) (Famicom Disk System) | any%, one player | 6:28.94 | 23,375 | no TAS found. speedrun.com record 6:43 with loads, 6:05 without; by its clock (jeep control to the last hit) ours is 5:52.92 and 5:08.89. **Disk game: plays on BizHawk's NesHawk core and needs the disk BIOS** |
 | [The Quest of Ki](nes/quest-of-ki/) (Famicom) | Good Ending, all special floors (61 to 100) | 16:49.85 | 60,691 | speedrun.com record 18:12 (nico, 2010), played by a person in real time; by its clock (Normal Start to the congratulations screen) ours is 16:47.9. The published tool-assisted run, [3363M](https://tasvideos.org/3363M), stops at floor 60. One Reset after floor 60, which the category allows. **Plays on BizHawk's NesHawk core, not the default quickerNES** |
@@ -67,31 +67,31 @@ Runs that use a debug menu, level select or cheat code the game itself offers, e
 |---|---|---|---|
 | [Ghoul School](nes/ghoul-school/) | 0:03.51 | 211 | [submission 3533S](https://tasvideos.org/3533S) (rejected), same inputs, 213 frames on FCEUX |
 | [The Rocketeer](nes/rocketeer/) | 0:25.62 | 1,540 | none published |
-| [Menace Beach](nes/menace-beach/) | 0:03.13 | 188 | none published (no run of this game in any category) |
-| [Raid 2020](nes/raid-2020/) | 0:01.71 | 103 | none published (no run of this game in any category) |
+| [Menace Beach](nes/menace-beach/) | 0:03.13 | 188 | none in this category; a [TAS of the whole game](https://www.youtube.com/watch?v=Eeo6g94KAcU) by punching player penguin takes 7:18 |
+| [Raid 2020](nes/raid-2020/) | 0:01.71 | 103 | none published (we found no TAS of this game) |
 | [Vice: Project Doom](nes/vice-project-doom/) | 0:00.32 | 19 | none published |
 | [Commando](nes/commando/) | 2:13.35 | 8,014 | none published (the final area is played) |
-| [Destination Earthstar](nes/destination-earthstar/) | 1:43.38 | 6,213 | none published (no run of this game in any category) |
+| [Destination Earthstar](nes/destination-earthstar/) | 1:43.38 | 6,213 | none published (we found no TAS of this game) |
 | [Space Shuttle Project](nes/space-shuttle-project/) | 0:39.14 | 2,352 | none published |
-| [Robodemons](nes/robodemons/) | 0:00.90 | 54 | none published (no run of this game in any category) |
-| [Metal Fighter](nes/metal-fighter/) | 0:11.38 | 684 | none published (no run of this game in any category) |
-| [Shockwave](nes/shockwave/) | 0:02.66 | 160 | none published (no run of this game in any category) |
-| [Castle of Deceit](nes/castle-of-deceit/) | 0:00.93 | 56 | none published (no run of this game in any category); needs the header-fixed ROM |
-| [King Neptune's Adventure](nes/king-neptunes-adventure/) | 0:00.25 | 15 | none published (no run of this game in any category) |
+| [Robodemons](nes/robodemons/) | 0:00.90 | 54 | none in this category; a [TAS of the whole game](https://www.youtube.com/watch?v=svi40D8PXhU) by JkLoser takes about 7:40 |
+| [Metal Fighter](nes/metal-fighter/) | 0:11.38 | 684 | none published (we found no TAS of this game) |
+| [Shockwave](nes/shockwave/) | 0:02.66 | 160 | none published (we found no TAS of this game) |
+| [Castle of Deceit](nes/castle-of-deceit/) | 0:00.93 | 56 | none published (we found no TAS of this game); needs the header-fixed ROM |
+| [King Neptune's Adventure](nes/king-neptunes-adventure/) | 0:00.25 | 15 | none published (we found no TAS of this game) |
 | [Rollerblade Racer](nes/rollerblade-racer/) | 0:10.15 | 610 | [4211M](https://tasvideos.org/4211M) is 15,308 (normal run); lowest-score ending |
 | [Zombie Nation](nes/zombie-nation/) | 0:09.52 | 572 | none published (uses 25 console resets) |
 | [Crystal Mines](nes/crystal-mines/) | 0:55.54 | 3,338 | none published (title code, then the last level at once) |
-| [Moon Ranger](nes/moon-ranger/) | 0:20.17 | 1,212 | none published (no run of this game in any category); skips, then loses 3 lives for the game-over-to-ending skip |
+| [Moon Ranger](nes/moon-ranger/) | 0:20.17 | 1,212 | none published (we found no TAS of this game); skips, then loses 3 lives for the game-over-to-ending skip |
 | [Robo Warrior](nes/robo-warrior/) | 1:12.40 | 4,351 | inputs to frame 4,262 from [submission 5411S](https://tasvideos.org/5411S) by ruadath (rejected, 4,903); ours: level 27 is the ending, and the select inputs |
-| [Ultimate League Soccer](nes/ultimate-league-soccer/) | 0:00.33 | 20 | none published (no run of this game in any category) |
+| [Ultimate League Soccer](nes/ultimate-league-soccer/) | 0:00.33 | 20 | none published (we found no TAS of this game) |
 | [Whomp 'Em](nes/whomp-em/) | 0:42.88 | 2,577 | [publication 6807](https://tasvideos.org/6807M) by Exonym is 39,642 (baseline any%, all stages) |
-| [Wurm](nes/wurm/) | 0:22.91 | 1,377 | none published (no run of this game in any category); final boss beaten through its talk tree |
+| [Wurm](nes/wurm/) | 0:22.91 | 1,377 | none published (we found no TAS of this game); final boss beaten through its talk tree |
 | [Dudes With Attitude](nes/dudes-with-attitude/) | 0:21.08 | 1,267 | none on TASVideos; password opens only level 28, played |
 | [Dynowarz](nes/dynowarz/) | 0:00.52 | 31 | none on TASVideos; known password 9425 |
 | [The Flintstones: The Surprise at Dinosaur Peak!](nes/flintstones-2/) | 0:06.29 | 378 | [publication 5872](https://tasvideos.org/5872M) (normal run, 14:06.74); title debug code, pad 2 area clear |
 | [The Jungle Book](nes/jungle-book/) | 0:18.95 | 1,139 | [publication 5292](https://tasvideos.org/5292M) (normal run, 16:31.85); sound-test cheat menu, level 12, one Reset |
-| [Pesterminator: The Western Exterminator](nes/pesterminator/) | 0:01.38 | 83 | none published (no run of this game in any category); two-pad debug code, ten scene skips |
-| [Secret Scout in the Temple of Demise](nes/secret-scout/) | 0:03.13 | 188 | none published (no run of this game in any category); two-pad debug code, room skips and a door |
+| [Pesterminator: The Western Exterminator](nes/pesterminator/) | 0:01.38 | 83 | none published (we found no TAS of this game); two-pad debug code, ten scene skips |
+| [Secret Scout in the Temple of Demise](nes/secret-scout/) | 0:03.13 | 188 | none published (we found no TAS of this game); two-pad debug code, room skips and a door |
 | [The Immortal](nes/immortal/) | 1:34.36 | 5,671 | [publication 3923](https://tasvideos.org/3923M) (full game, 9:25.37); level-7 certificate worked out from the checksum; dragon scene by DrD2k9 |
 | [Dr. Jekyll and Mr. Hyde](nes/jekyll-hyde/) | 0:18.90 | 1,136 | [publication 3011](https://tasvideos.org/3011M) (normal run, 16:51.25); two-pad title code, six pad-2 stage skips |
 | [Trolls on Treasure Island](nes/trolls-on-treasure-island/) | 0:10.90 | 655 | none on TASVideos; password to level 31, Up+Down level pass. **Presses Up+Down together, which a real pad can't** |
@@ -118,10 +118,10 @@ Runs that use a debug menu, level select or cheat code the game itself offers, e
 | [Shingen the Ruler](nes/shingen-the-ruler/) | 0:03.66 | 220 | none published (no TAS of this game); power-on debug combo, pad 2 picks the win ending. **Presses Left+Right together, which a real pad can't** |
 | [Asterix](nes/asterix/) | 0:16.98 | 849 | [publication 1701](https://tasvideos.org/1701M) by Aglar and Randil (full game, 5:43.05); pause code and world select to the final arena, boss fight played. **PAL cartridge: plays on BizHawk's NesHawk core with Region: PAL** |
 | [The Lion King](nes/lion-king/) | 0:15.28 | 764 | [publication 4113](https://tasvideos.org/4113M) by Lobsterzelda and Bluely (full game, 5:09.10); pause code B, A, Right, Down ends all six levels. **PAL cartridge: plays on BizHawk's NesHawk core with Region: PAL** |
-| [Noah's Ark](nes/noahs-ark/) | 0:49.23 | 2,462 | none published (no run of this game in any category); title cheat, start in land 6, three stage skips. **PAL cartridge: plays on BizHawk's NesHawk core with Region: PAL** |
+| [Noah's Ark](nes/noahs-ark/) | 0:49.23 | 2,462 | none published (we found no TAS of this game); title cheat, start in land 6, three stage skips. **PAL cartridge: plays on BizHawk's NesHawk core with Region: PAL** |
 | [Trolls in Crazyland](nes/trolls-in-crazyland/) | 1:12.67 | 3,634 | [publication 3121](https://tasvideos.org/3121M) is of the Japanese original (full game); password "DW \*" to the end screen. **PAL cartridge: plays on BizHawk's NesHawk core with Region: PAL** |
 | [Aladdin](nes/aladdin/) | 1:32.13 | 4,607 | none published for this cartridge (speedrun.com Any% Normal: 12:55); pause code, nine stage skips. **PAL cartridge: plays on BizHawk's NesHawk core with Region: PAL** |
-| [The Legend of Prince Valiant](nes/legend-of-prince-valiant/) | 2:08.12 | 6,407 | none published (no run of this game in any category; speedrun.com Any% PAL: 23:16); attract-screen cheat ends all five levels. **PAL cartridge: plays on BizHawk's NesHawk core with Region: PAL** |
+| [The Legend of Prince Valiant](nes/legend-of-prince-valiant/) | 2:08.12 | 6,407 | none published (we found no TAS of this game; speedrun.com Any% PAL: 23:16); attract-screen cheat ends all five levels. **PAL cartridge: plays on BizHawk's NesHawk core with Region: PAL** |
 | [Casino Kid](nes/casino-kid/) | 0:54.38 | 3,268 | none on TASVideos (speedrun.com Any%: 35:03 by TascoDLX); password phrase I WANNA SEE THE KING, debug menu's WIN PLAYER |
 | [Over Horizon](nes/over-horizon/) | 0:54.65 | 2,733 | none on TASVideos (speedrun.com Any%, Japanese cartridge: 26:47 by Darthclops); pad-2 stage select, one Reset, final boss fought. **PAL cartridge: plays on BizHawk's NesHawk core with Region: PAL** |
 | [Mission: Impossible](nes/mission-impossible/) | 0:49.04 | 2,947 | [publication 3178](https://tasvideos.org/3178M) by Zakem66 (normal run, 23:27.52); pad-2 password YGKX to the final terminal, board game drawn twelve times |

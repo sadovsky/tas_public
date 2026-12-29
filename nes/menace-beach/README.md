@@ -43,8 +43,10 @@ Each press is at the earliest frame the game takes it, checked in RAM
 **Timing:** power-on to the last input (frame 188). The ending appears at
 frame 195.
 
-**Compared to:** no run of this game, in any category, has been published
-or submitted.
+**Compared to:** TASVideos lists no run of this game. On YouTube,
+a [TAS by punching player penguin](https://www.youtube.com/watch?v=Eeo6g94KAcU)
+(2018, 7:18) plays the whole game, which is another goal.
+[speedrun.com](https://www.speedrun.com/menace_beach) has real-time runs.
 
 **Verify it:** BizHawk 2.11.1 (checked), QuickNes core, default settings,
 power-on start, controllers 1 and 2 · ROM: Menace Beach (USA), the good dump

@@ -38,8 +38,9 @@ Robodemons and Raid 2020 runs:
 **Timing:** power-on to the last input (frame 56). The ending text is on
 screen in full from frame 62.
 
-**Compared to:** nothing has been published or submitted for this game in
-any category.
+**Compared to:** TASVideos lists no run of this game. We found no TAS of it in
+YouTube titles either.
+[speedrun.com](https://www.speedrun.com/Castle_of_Deceit) has real-time runs.
 
 **Verify it:** BizHawk 2.11.1 (checked), QuickNes core, default settings,
 power-on start, controllers 1 and 2 · Movie file:

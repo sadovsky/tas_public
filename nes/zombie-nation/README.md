@@ -57,7 +57,7 @@ person.
    - The area ends only when one of its actors is in state $86, which sets
      `Scroll_Speed` to 0 (`$eccb`). The $86 comes from the area's boss actor
      (state $c2, 50 hit points in $03b5,X).
-   - A shot takes 1 hit point. While the head's centre is within 16 px of
+   - A shot takes 1 hit point. While the head's center is within 16 px of
      the actor, it loses 1 hit point every frame (`$aa9f`), and the head
      loses 4 energy a frame.
    - So the run rams it: it appears around frame 53,410 and dies at 53,801.
@@ -76,7 +76,12 @@ person.
 
 **Timing:** power-on to the last input; the ending follows.
 
-**Compared to:** none published (TASVideos has no submission for any version).
+**Compared to:** **a faster run by someone else exists.** A
+[TAS of the Japanese version](https://www.youtube.com/watch?v=oGRcvBgUVqw),
+Abarenbou Tengu, takes 17:28.69. It was first on Niconico (sm20966126, since
+deleted); a [copy](https://www.youtube.com/watch?v=3nhUI58XW8k) gives 63,025
+frames, 237 fewer than ours. The copies don't name the author, and we don't know
+the difficulty setting. TASVideos has no submission for any version.
 
 **Verify it:** BizHawk 2.11.1 (checked), QuickNes core, default settings,
 power-on start · ROM: Zombie Nation (USA), SHA-1 F060DEE9D67471D3BFB78CBA3C5BAEE881085244 (as BizHawk shows it) ·

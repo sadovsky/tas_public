@@ -39,8 +39,9 @@ the shortest possible skip:
 **Timing:** power-on to the last input (frame 15). The ending text is on
 screen in full from frame 19.
 
-**Compared to:** nothing has been published or submitted for this game in
-any category.
+**Compared to:** TASVideos lists no run of this game. We found no TAS of it in
+YouTube titles either.
+[speedrun.com](https://www.speedrun.com/kna) has real-time runs.
 
 **Verify it:** BizHawk 2.11.1 (checked), QuickNes core, default settings,
 power-on start, controllers 1 and 2 · ROM: King Neptune's Adventure (USA) (Unl), SHA-1 FA6ED1BAB491647789FD92E4F0E8E6BDA7A01C5E (as BizHawk shows it) ·

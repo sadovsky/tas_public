@@ -48,8 +48,8 @@ PATTERN BY : BON". No inputs were played or entered by a person.
 **Timing:** power-on to the last input (frame 684), the shot that destroys the
 boss. The credits are on screen by frame 2,684.
 
-**Compared to:** nothing has been published or submitted for this game in
-any category.
+**Compared to:** TASVideos lists no run of this game. We found no TAS of it in
+YouTube titles either.
 
 **Verify it:** BizHawk 2.11.1 (checked), QuickNes core, default settings,
 power-on start · ROM: Metal Fighter (USA) (Unl), SHA-1 DD0CAE6814531736FABDA996ABC7339F70F21EC3 (as BizHawk shows it) ·

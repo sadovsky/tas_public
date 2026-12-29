@@ -118,7 +118,9 @@ frames, made on FCEU with the Japanese version. TASVideos lists it as 10:52.35,
 counted at 60 frames a second. In
 [the author's text](https://tasvideos.org/1324S) the warp from stage 1 to 3 needs four
 destroyed hatches, the one from stage 3 to 5 at least ten stone heads, and one death
-in stage 6 is intentional. We did not replay that movie, and none of its inputs are
+in stage 6 is intentional. Daniel X Moore's
+[run](https://www.youtube.com/watch?v=tSNG7hR6jR8) (December 2026) is faster still:
+37,869 frames (10:30.11), with the same two warps. We did not replay either movie, and none of their inputs are
 used.
 
 **Verify it:** BizHawk 2.11.1 (checked with this file in the movie player, through

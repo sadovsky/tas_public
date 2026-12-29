@@ -72,7 +72,10 @@ came between.
 
 **Timing:** power-on to the last input; the ending follows.
 
-**Compared to:** no full-game run has been published.
+**Compared to:** TASVideos has no full-game run. On YouTube, AngryPunk 2077 has
+TASes of the whole game with Godzilla only, another goal:
+[1:08:33](https://www.youtube.com/watch?v=72bqq9pnIIo) from a new game (May 2026) and
+[1:05:24](https://www.youtube.com/watch?v=fVxESVckn-s) in New Game+ (July 2026).
 [Publication 5003M](https://tasvideos.org/5003M) (24,515 frames) enters a
 password and plays only Planet X. A TASVideos user file by AngryPunk plays a
 new game with Godzilla only in 281,942 frames (1:18:11) on BizHawk's NesHawk

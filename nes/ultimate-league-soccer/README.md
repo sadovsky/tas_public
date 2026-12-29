@@ -37,8 +37,9 @@ this route.
 **Timing:** power-on to the last input (frame 20). The champion picture is
 up from frame 23.
 
-**Compared to:** nothing has been published or submitted for this game in
-any category.
+**Compared to:** TASVideos lists no run of this game. We found no TAS of it in
+YouTube titles either.
+[speedrun.com](https://www.speedrun.com/Ultimate_League_Soccer) has real-time runs.
 
 **Verify it:** BizHawk 2.11.1 (checked), QuickNes core, default settings,
 power-on start, controller 1 · ROM: Ultimate League Soccer (USA) (Unl), SHA-1 05E1C8E4ED3CD6AF304744A8DFC6F96FF200FF39 (as BizHawk shows it) ·

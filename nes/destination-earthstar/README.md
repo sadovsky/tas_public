@@ -45,8 +45,9 @@ Each step is at the earliest frame the game takes it, checked in RAM.
 **Timing:** power-on to the last input (frame 6,213). The ending text ("THE
 PEOPLE OF EARTH WELCOME YOU... HOME AGAIN") shows at frame 7,035.
 
-**Compared to:** no run of this game, in any category, has been published or
-submitted.
+**Compared to:** TASVideos lists no run of this game. We found no TAS of it in
+YouTube titles either.
+[speedrun.com](https://www.speedrun.com/destination_earthstar) has real-time runs.
 
 **Verify it:** BizHawk 2.11.1 (checked), QuickNes core, default settings,
 power-on start, controllers 1 and 2 · ROM: Destination Earthstar (USA), SHA-1 69CA48C3A8F6CCDA31DF7A7EA280077287C85585 (as BizHawk shows it) ·

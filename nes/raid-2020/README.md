@@ -37,8 +37,9 @@ or entered by a person.
 **Timing:** power-on to the last input (frame 103). The ending text is on
 screen in full from frame 114.
 
-**Compared to:** no run of this game, in any category, has been published or
-submitted.
+**Compared to:** TASVideos lists no run of this game. We found no TAS of it in
+YouTube titles either.
+[speedrun.com](https://www.speedrun.com/raid_2020) has real-time runs.
 
 **Verify it:** BizHawk 2.11.1 (checked), QuickNes core, default settings,
 power-on start, controllers 1 and 2 · ROM: Raid 2020 (USA), SHA-1 38E3580D7750263495E0639C703C974D5F3B0074 (as BizHawk shows it) ·

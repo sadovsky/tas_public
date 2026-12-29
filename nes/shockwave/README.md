@@ -49,8 +49,8 @@ were played or entered by a person.
 **Timing:** power-on to the last input (frame 160). The ending text, which
 ends "YOUR FINAL CODE IS WXW", finishes typing by frame 640.
 
-**Compared to:** nothing has been published or submitted for this game in
-any category.
+**Compared to:** TASVideos lists no run of this game. We found no TAS of it in
+YouTube titles either.
 
 **Verify it:** BizHawk 2.11.1 (checked), QuickNes core, default settings,
 power-on start · ROM: Shockwave (USA) (Unl), SHA-1 64364E791E88DA1558B1E2D9E50C26029B5C6BCD (as BizHawk shows it) ·

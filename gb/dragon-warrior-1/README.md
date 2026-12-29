@@ -10,8 +10,12 @@ A tool-assisted speedrun made by AI agents (Claude) under human direction.
 the last press before the credits. No codes. The hero dies once, on purpose.
 
 **Compared to:** the any% record (English) on [speedrun.com](https://www.speedrun.com/) is
-1:25:48, played by a person in real time (looked up 2026-12-23). We found no TAS of
-this version.
+1:25:48, played by a person in real time (looked up 2026-12-23). **A faster
+TAS by someone else exists:** a
+[TAS of the Japanese version](https://www.youtube.com/watch?v=CWFx2fqSDDc), Dragon
+Quest I, takes 16:46.45 by its title, 47 seconds less than ours. It was first on
+Niconico (sm19818791). The video doesn't name the author. The text of the two
+versions differs, and we don't know how it was timed.
 
 **How:** The agents disassembled the ROM with R.O.B., an annotated disassembler
 ([github.com/sadovsky/rob](https://github.com/sadovsky/rob)), and wrote programs
@@ -24,7 +28,7 @@ that searched for the inputs. No inputs were played or entered by a person.
    frames, against 297 at the normal speed 5.
 2. **The name AAAB.** The name picks the growth tables. This one gives 50 HP at
    level 9, enough to live through DracoLord's opening flame when that rolls low.
-3. **Every kill is a critical hit.** They come 8 times in 256 and ignore defence.
+3. **Every kill is a critical hit.** They come 8 times in 256 and ignore defense.
    Waiting one frame changes every roll, and so do extra buttons held on frames where
    the game ignores them, which costs nothing.
 4. **No random fight on the way.** Other buttons held during a step change the roll

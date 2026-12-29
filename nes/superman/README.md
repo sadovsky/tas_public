@@ -24,7 +24,7 @@ emulator tricks or opposite directions.
 
 | Chapter | Starts at | What happens |
 |---|---|---|
-| 1 | 167 | one flight to the theatre, a capsule for more flight power, the boss |
+| 1 | 167 | one flight to the theater, a capsule for more flight power, the boss |
 | 2 | 6,210 | three rooms to clear, two messages, the boss |
 | 3 | 21,678 | the professor in the sewers, the computer, the boss |
 | 4 | 39,944 | three fire beasts, a deliberate death, Lex Luthor |
@@ -70,6 +70,12 @@ None of the texts we could read say how it is done, so ours was worked out from 
 game's code and may differ from theirs. No inputs were taken from anyone's run.
 
 ## Compared to the real-time record
+
+**A faster TAS by someone else exists:** a
+[TAS of the Japanese version](https://www.youtube.com/watch?v=2TOsL6bxG5E) takes
+20:25.17 by its title, 15 seconds less than ours. The video doesn't name the
+author. It passes a screen with letters to pick right after the start, then plays
+from the first city, and we don't know how it was timed.
 
 TASVideos lists no movie for this game. The best any% run on speedrun.com is
 [22:15 by JSR_](https://www.speedrun.com/superman_nes/runs/m3nedjdy) (read

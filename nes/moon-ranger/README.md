@@ -75,8 +75,9 @@ that walk. The first death could come sooner in level 1 (it loads at frame
 starts at frame 1,213; "CONGRADULATIONS" appears at about frame 2,000 and
 the last line, "OR CAN YOU?", at about frame 2,420.
 
-**Compared to:** nothing has been published or submitted for this game in
-any category. The route found when the game was first annotated (skip to
+**Compared to:** TASVideos lists no run of this game. We found no TAS of it in
+YouTube titles either.
+[speedrun.com](https://www.speedrun.com/moon_ranger) has real-time runs. The route found when the game was first annotated (skip to
 level 11 and walk into the robot) took 1,594 frames; this one is 382
 frames shorter.
 

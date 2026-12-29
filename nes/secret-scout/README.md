@@ -34,8 +34,9 @@ the game's 89 rooms. No inputs were played or entered by a person.
 
 **Timing:** power-on to the last input (frame 188, counting from 1).
 
-**Compared to:** nothing has been published or submitted for this game in
-any category.
+**Compared to:** TASVideos lists no run of this game. We found no TAS of it in
+YouTube titles either.
+[speedrun.com](https://www.speedrun.com/secret_scout_in_the_temple_of_demise) has real-time runs.
 
 **Verify it:** BizHawk 2.11.1 (checked), quickerNES core (its default NES
 core), default settings, power-on start, controllers 1 and 2 · ROM: Secret
