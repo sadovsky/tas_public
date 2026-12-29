@@ -52,7 +52,13 @@ inputs. No inputs were played or entered by a person.
 **Timing:** power-on to the last input, counting from 1. The ending follows
 without input. Each movie has one empty frame at the end.
 
-**Compared to:** we have not found runs like these elsewhere.
+**Compared to:** **a faster run by someone else exists.** Daniel X Moore's
+[credits warp](https://www.youtube.com/watch?v=p_cg7-83dkQ) (published 2026-12-28)
+needs 94 frames (0:01.56) on the same emulator, 7 fewer than our shortest, and
+uses only one controller and no opposite directions. Before it came RandyCabbage's
+[credits warp](https://www.youtube.com/watch?v=vd5ESLkf8QM) in 123 frames, also
+without opposite directions. Both use the same missing check as ours, with other
+passwords.
 
 **Verify it:** BizHawk 2.11.1, its own movie player, NesHawk core (the movie
 header selects it; quickerNES is the default), power-on start · ROM: Metroid
@@ -66,7 +72,13 @@ does not work. That one fails in FCEUmm, too. The 0:02.23 movie was not tried
 in other emulators. With nothing pressed after Start, or with a wrong last
 letter, there is no ending. Not tested on a console.
 
-**Credits:** that Metroid passwords can hold invalid start areas, and that
+**Credits:** RandyCabbage published this method first:
+[nes-metroid-ace](https://github.com/RandyCabbages/nes-metroid-ace) (2026-12-26),
+with area 15, the jump to $EF20 and the return into the password, one day before
+this page. Our notes on these runs don't mention it; we found it on 2026-12-29.
+FinleyTegu had suspected in October 2026 that Metroid's passwords can run code
+([nes-rambo-ace](https://github.com/FinleyTegu/nes-rambo-ace)). That Metroid
+passwords can hold invalid start areas, and that
 these crash the game, was already known ([password format
 guide](https://games.technoplaza.net/mpg/password.txt)). SelflessVanity's
 [submission 10327](https://tasvideos.org/10327S) already used a password to

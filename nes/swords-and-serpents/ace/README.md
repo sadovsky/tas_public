@@ -86,7 +86,10 @@ of Fame follows. **The gold and the experience in the Hall of Fame are
 garbage,** because the copy of the monsters ran over those numbers. We have not
 shown that the typing cannot be faster.
 
-**Compared to:** TASVideos has no run of this game.
+**Compared to:** TASVideos has no run of this game. On YouTube there are two TASes,
+another goal: [6:34 by CoolHandMike](https://www.youtube.com/watch?v=XBh_k65-DO4)
+(2026), with the wrong warp to the last boss, and
+[7:11 by peraxel](https://www.youtube.com/watch?v=UCZyPNC9Qdw) (2019).
 
 **Verify it:** BizHawk 2.11.1, its own movie player, NesHawk core (the movie
 header selects it; quickerNES is the default), power-on start · ROM: Swords and

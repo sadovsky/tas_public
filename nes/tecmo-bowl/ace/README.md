@@ -55,7 +55,9 @@ without input, up to END. The run is not optimized.
 
 **Compared to:** TASVideos has no run to this ending. Its only entry for the
 game, [submission 524](https://tasvideos.org/524S) by addbball (rejected), is a
-single game of the opening week, played without tools for a high score.
+single game of the opening week, played without tools for a high score. On
+YouTube, [The Rest](https://www.youtube.com/watch?v=iHOZ11eOwPw) has a TAS that
+wins one game in 6:54.26 (2017).
 
 **Verify it:** BizHawk 2.11.1, its own movie player, NesHawk core (the movie
 header selects it; quickerNES is the default), power-on start · ROM: Tecmo Bowl

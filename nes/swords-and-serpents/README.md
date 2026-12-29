@@ -46,8 +46,11 @@ the password and the inputs. No inputs were played or entered by a person.
 follows without input. The run was shortened, but it is not proven to be the
 shortest.
 
-**Compared to:** TASVideos lists no run of this game. Runners know a wrong warp
-to the last boss: [speedrun.com](https://www.speedrun.com/swords_and_serpents)
+**Compared to:** TASVideos lists no run of this game. On YouTube there are two
+TASes that play it, another goal:
+[6:34 by CoolHandMike](https://www.youtube.com/watch?v=XBh_k65-DO4) (2026), with
+the wrong warp, and [7:11 by peraxel](https://www.youtube.com/watch?v=UCZyPNC9Qdw)
+(2019). Runners know a wrong warp to the last boss: [speedrun.com](https://www.speedrun.com/swords_and_serpents)
 has a category without it, "Any% No Wrong Warp". Its rules ban passwords in
 both categories. Ours uses typed codes, and we don't know how theirs works.
 

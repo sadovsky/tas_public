@@ -45,7 +45,10 @@ empty frames (1,047). The ending follows without input. Not optimized.
 **Compared to:** our [ACE run](../ace/) reaches the same ending without a
 password in 1,823 frames. TASVideos has no publication or submission for this
 game. The Any% category on [speedrun.com](https://www.speedrun.com/atomic_punk)
-is for playing Game A to its end, which is another goal.
+is for playing Game A to its end, which is another goal. A
+[TAS by Ryuto138](https://www.youtube.com/watch?v=2nnZnt0aYYU) (2008, Bomber Boy,
+the Japanese version) already types a password and gets to the ending, 3.70
+seconds by its title.
 
 **Verify it:** BizHawk 2.11.1, its own movie player, Gambatte core, power-on
 start with the original Game Boy boot ROM (set it up under Firmware; it is not

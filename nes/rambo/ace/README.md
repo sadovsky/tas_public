@@ -44,7 +44,14 @@ header, 7E98BB35E267FF8C7BACE94CE650EF8CA6AA1615 with it. The same buttons also
 work in FCEUmm and Mesen 2.1.1. With one wrong character the game says Code Error.
 Not tested on a console.
 
-**Credits:** we have not found the code 049 or this program elsewhere.
+**Credits:** code execution with a mission code of this game was published before
+ours: [nes-rambo-ace](https://github.com/FinleyTegu/nes-rambo-ace) by FinleyTegu
+(October 2026) uses another code to load a scene of its own through the
+controller. Codes for the ending were known, too: a full one is on
+[Console Database](https://www.consoledatabase.com/cheats/nes/rambo/), and a
+[video by Old School Gaming & Entertainment for Adults](https://www.youtube.com/watch?v=HAWsNNFZuDo)
+(2023) shows two, found by trying words. We haven't found the code 049 or a
+program that starts the ending elsewhere.
 
 **Video:** [Beating Rambo in 6.5 Seconds With a 3-Character Code, Then Again
 With a Program (ACE, NES)](https://youtu.be/HwCvIGyOQN8)
