@@ -67,7 +67,7 @@ Here the game changes the room straight from the menu. Most steps in the
 menu take two frames here, and four there.
 
 **Timing:** power-on to the last input; 2,835,340,075 cycles at 33,868,800 a
-second. The credits begin about 11 seconds later. Not proven to be the shortest:
+second. The credits begin about 9 seconds later. Not proven to be the shortest:
 the way through the menu was found by a search that keeps only the best partial
 ways.
 
