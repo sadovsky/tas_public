@@ -76,12 +76,16 @@ person.
 
 **Timing:** power-on to the last input; the ending follows.
 
-**Compared to:** **a faster run by someone else exists.** A
-[TAS of the Japanese version](https://www.youtube.com/watch?v=oGRcvBgUVqw),
-Abarenbou Tengu, takes 17:28.69. It was first on Niconico (sm20966126, since
-deleted); a [copy](https://www.youtube.com/watch?v=3nhUI58XW8k) gives 63,025
-frames, 237 fewer than ours. The copies don't name the author, and we don't know
-the difficulty setting. TASVideos has no submission for any version.
+**Compared to:** a [TAS of the Japanese version](https://www.youtube.com/watch?v=oGRcvBgUVqw),
+Abarenbou Tengu, 17:28.69. It was first on Niconico (sm20966126, since deleted); a
+[copy](https://www.youtube.com/watch?v=3nhUI58XW8k) gives 63,025 frames, 237 fewer
+than our movie. But the two movies stop at different moments. The other one stops
+while the last boss still stands, and its ending appears at 17:36.9 by the clock in the
+video. Ours appears at 17:32.7, because our last 409 frames of input change nothing.
+Without them the movie has **62,853 frames (17:25.83)** and reaches the same ending:
+[zombie-nation-62853.bk2](zombie-nation-62853.bk2), checked in BizHawk 2.11.1. The
+copies don't name the author, and we don't know the difficulty setting. The versions
+may differ in speed. TASVideos has no submission for any version.
 
 **Verify it:** BizHawk 2.11.1 (checked), QuickNes core, default settings,
 power-on start · ROM: Zombie Nation (USA), SHA-1 F060DEE9D67471D3BFB78CBA3C5BAEE881085244 (as BizHawk shows it) ·
