@@ -49,8 +49,7 @@ White House and the medal. We have not shown that the run cannot be shorter;
 the steering is not tuned.
 
 **Compared to:** Mad Punkerz made a [TAS of the whole
-game](https://www.youtube.com/watch?v=qh-B7Wm4YGo) without a password (1:23:16,
-2019). That is another goal. TASVideos has no run of this game. By reading, this is the
+game](https://www.youtube.com/watch?v=qh-B7Wm4YGo) (1:23:16, 2019). That is another goal. TASVideos has no run of this game. By reading, this is the
 game's only ending, and a normal game gets to it from the same place, by
 winning the last mission. We have not played a normal game to compare.
 
