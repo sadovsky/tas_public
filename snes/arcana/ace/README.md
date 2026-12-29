@@ -114,12 +114,12 @@ copier header). The movie file stops at the last press, and BizHawk may pause
 there: unpause it to see the credits. Only to press the buttons live, Opposing
 directions (in Config, Controllers) has to be set to **Allow**.
 
-**Credits:** The shop glitch was explained by SarahShinespark, on the
-speedrun.com forum and in the [TASVideos forum topic
-9870](https://tasvideos.org/Forum/Topics/9870). Iceplug gave the Greater Shop
-Glitch its name. In the same topic Invariel wrote on 2024-12-28 that it is
-"probably ACE-able". The rules on
-[speedrun.com](https://www.speedrun.com/arcana) allow it in Any% and ban it
+**Credits:** The shop glitch was explained by SarahShinespark in the [TASVideos
+forum topic 9870](https://tasvideos.org/Forum/Topics/9870). Iceplug gave the
+Greater Shop Glitch its name. In the same topic Invariel wrote on 2024-12-28
+that it is "probably ACE-able". The glitch is also discussed in the
+[speedrun.com forum](https://www.speedrun.com/arcana/forums/xghqt). The rules
+on [speedrun.com](https://www.speedrun.com/arcana) allow it in Any% and ban it
 from Any% NMG. SarahShinespark's [disassembly of the
 game](https://github.com/SarahShinespark/arcana-disassembly) helped our reading
 a lot.
@@ -130,7 +130,5 @@ later did the glitch in BizHawk on the Japanese version (November 2025).
 
 **What we looked at:** We haven't found this use of the glitch, running code
 and going to the credits, elsewhere. We read the TASVideos topic and the rules
-on speedrun.com and made a few web searches. We could not read the thread about
-the glitch in the [speedrun.com
-forum](https://www.speedrun.com/arcana/forums/xghqt) in full, so it may say
-more.
+on speedrun.com and made a few web searches. We could not read the speedrun.com
+forum thread about the glitch, so it may say more.
