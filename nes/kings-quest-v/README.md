@@ -61,6 +61,11 @@ A39BCDAED0DFFDEC5E3FBECA39FE95D62CBDDA8A without the 16-byte header,
 3CF076080861E25A8F404E0F2AB0C6D9C84AFA24 with it. No other emulator was tried.
 Not tested on a console.
 
-**Credits:** we found no mention of either password in one web search; that is
-no proof that they are unknown, and a player who saves in the last round should
-get one as good as ours.
+**Credits:** passwords for earlier rounds of this duel were published before,
+for example `5Y1204002258HQN`
+([53lu](https://gamegenie.53lu.com/cheats/nes/kings-quest-v/1.html)) and
+`630287000058MQN`
+([Console Database](https://www.consoledatabase.com/cheats/nes/kingsquest5/)).
+We read what they hold, but did not play them. We haven't found our two
+passwords elsewhere. That is no proof that they are unknown, and a player who
+saves in the last round should get one as good as ours.
