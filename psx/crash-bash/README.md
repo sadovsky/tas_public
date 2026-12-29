@@ -66,6 +66,9 @@ the check at the warp pads, leaves the menu and walks to the pad of warp room 5.
 Here the game changes the room straight from the menu. Most steps in the
 menu take two frames here, and four there.
 
+**Video:** [Crash Bash (PS1) ACE TAS: we type a program as our name and get the
+credits in 1:23.72](https://youtu.be/jwS9oGlbJrU), with the steps explained.
+
 **Timing:** power-on to the last input; 2,835,340,075 cycles at 33,868,800 a
 second. The credits begin about 9 seconds later. Not proven to be the shortest:
 the way through the menu was found by a search that keeps only the best partial
