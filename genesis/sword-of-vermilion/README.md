@@ -72,6 +72,6 @@ C18FC75E0C5FA0E98C8664903E978EC4F73EF5D2. The movie sets PAL and
 goes on without input to the END screen (26,948 frames in all). Not tested in
 another emulator or on a console.
 
-**Credits:** The agents read how the game saves in the disassembly by
-RAMPKORV. The movie was made with programs the agents wrote; no inputs were
+**Credits:** The agents read how the game saves in the
+[disassembly by RAMPKORV](https://github.com/RAMPKORV/sword-of-vermilion-disassembly). The movie was made with programs the agents wrote; no inputs were
 played or entered by a person.
