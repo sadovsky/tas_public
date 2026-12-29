@@ -60,7 +60,7 @@ or entered by a person.
 
 **Why level 28:** the open level must be 26-31. Express Route (31) also has
 only 2 jewels, but they are hidden inside a ring of deadly ice. Each one needs
-the dude's colour to match, which takes a trip to a different coloured jar
+the dude's color to match, which takes a trip to a different colored jar
 first. The full search's best was 1,188 frames for that round. Sleeping Dogs
 took 773 (beam search of 15,000 states). The other open-able levels have 14
 to 95 jewels.
