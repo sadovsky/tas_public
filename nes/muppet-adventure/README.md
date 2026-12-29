@@ -64,7 +64,11 @@ clock (from choosing the first ride to Miss Piggy starting down) the run is
 
 **Compared to:** speedrun.com Any%: NESCardinality, 24:33 real time (2024).
 This run is 1:52.59 faster on the same clock. TASVideos has no movie for this
-game.
+game. An older TAS by racharlesacegeorgefritz (2015) is on YouTube in two parts
+([1](https://www.youtube.com/watch?v=JD5qNhFi2GY),
+[2](https://www.youtube.com/watch?v=uOuAcqRmlFs)), "something like 24 minutes" in its
+own words. drunkatgt has an [unfinished one](https://www.youtube.com/watch?v=fNhkbiAJ4fo)
+(2023).
 
 **Credit:** no other run's route or inputs were used.
 

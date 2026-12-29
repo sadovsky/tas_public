@@ -55,7 +55,8 @@ person.
 frame numbers above count from 0).
 
 **Compared to:** nothing has been published or submitted for this game on
-TASVideos in any category. The speedrun.com Any% record is 35:03 by TascoDLX
+TASVideos. A [TAS by Arc](https://www.youtube.com/watch?v=YD2JN3ilKGo) (2026-12-28)
+plays the whole game in 27:20.03, which is another goal. The speedrun.com Any% record is 35:03 by TascoDLX
 (2015).
 
 **Verify it:** BizHawk 2.11.1 (checked), quickerNES core (its default NES

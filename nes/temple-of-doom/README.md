@@ -114,8 +114,10 @@ Each of the 59 guards was followed until it was gone from memory.
 **Timing:** power-on to the last input (counting from 1), at 60.0988 frames a second. The
 last input is on the frame "YOU WIN" begins.
 
-**Compared to:** no TAS of this game was found on TASVideos (checked 2026-12-19), so this is
-the first as far as we know.
+**Compared to:** TASVideos has no TAS of this game (checked 2026-12-19). A
+[TAS by KHAN "Mr. Cool" anaphone](https://www.youtube.com/watch?v=_3MN8PFhsqM)
+(2020) reaches the ending in a video of 2:16, another goal: it is much shorter than
+this pacifist run.
 
 **Verify it:** BizHawk 2.11.1 (checked with this file in the movie player, through the
 ending), **NesHawk core** (the movie names it), default settings, power-on start,

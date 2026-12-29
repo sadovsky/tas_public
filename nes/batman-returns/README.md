@@ -72,7 +72,10 @@ to the last hit) it is 21:51.2.
 
 **Compared to:** speedrun.com "Beat the Game" record 23:14 by KEENO_SCOPE,
 then Nobleboy77 24:04. This run is 1:22.8 faster on the same clock. TASVideos
-has no NES movie of this game.
+has no NES movie of this game. **A shorter TAS by someone else exists:** the video of
+[SIMPLE PERFECT 1998 PH](https://www.youtube.com/watch?v=A8EnVG7YiXw) (January 2020)
+lasts 20:21 with the ending. It gives no time, and we didn't check whether anything
+is cut.
 
 **Credit:** the route was found in the code. No route or inputs were taken
 from other runs.
