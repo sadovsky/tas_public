@@ -58,7 +58,11 @@ second. Not proven to be the shortest: the way was searched step by step, but
 not every possibility was tried. For the end of the walk and the menu we listed
 438 shorter ways and tried a part of them; none of those worked.
 
-**Compared to:** nothing, because this is another goal than playing the game.
+**Compared to:** Fizztastic's earlier TAS of the same warp, ["Torn
+Paper%"](https://www.youtube.com/watch?v=3CJMe_kBtcw), uploaded in May 2021.
+Its description says 3,106 frames, 51.681 seconds. This run has 3,013 frames to
+the last input. We know the older run only from its title and description, so we
+don't know where its count ends. This is another goal than playing the game.
 For scale: the top any% time on
 [speedrun.com](https://www.speedrun.com/shadowrun_snes), played by a person, is
 1:08:00 by DentedRazor (seen on 2026-12-28). Its rules ban this trick.
@@ -76,7 +80,8 @@ all FF at power-on. These controls were made with the earlier version: with the
 paper read one unit beside the spot, at (550,497), the game shows only
 "Warehouse No. 5." and no ending (played in BizHawk, too). In our own copy of
 the core, there is no ending with another direction, with one unit off in
-either axis, or when the paper was read once before. Not tested in another
+either axis (the other axis was tested with the new version, at (549,496)), or
+when the paper was read once before. Not tested in another
 emulator or on a console.
 
 **Credits:** [SNES_Shadowrun](https://github.com/StefanKubsch/SNES_Shadowrun)
@@ -88,7 +93,7 @@ for the normal game.
 **The trick was already known.** Runners call it the "Torn paper warp". The
 category rules on [speedrun.com](https://www.speedrun.com/shadowrun_snes) ban
 it from Any% and from Any% No Major Exploits. We found the check ourselves by
-reading the code and saw those rules only afterward. We found no name of the
-person who found it, no date and no description. We did not read the guides and
+reading the code and saw those rules only afterward. Fizztastic made a TAS of
+it in 2021 (see "Compared to"). We don't know who found it. We did not read the guides and
 the forum there. The rules don't describe the trick, so that it is the same one
 is our reading of the name.
