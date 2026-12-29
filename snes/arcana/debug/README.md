@@ -52,6 +52,9 @@ that the run cannot be shorter.
 category. [Publication 4841M](https://tasvideos.org/4841M) by Jiseed
 (1:00:14.48) plays the whole game, which is another goal.
 
+**Video:** [Arcana (SNES): Stage-Select Code + Shop Glitch to the Credits in
+1:44.9 (Debug Code + ACE)](https://youtu.be/KpojHfssh14)
+
 **Verify it:** BizHawk 2.11.1, its own movie player, BSNESv115+ core (the movie
 header selects it), power-on start, a gamepad in both ports, empty save memory
 · ROM: Arcana (USA), SHA-1 35D04611F815672D02104E174624F9610994B0B5 (without a
