@@ -141,6 +141,7 @@ Runs that use a debug menu, level select or cheat code the game itself offers, e
 | [Overlord](nes/overlord/) | any%, hardest enemy (no codes) | 3:39.70 | 13,204 | [publication 4239M](https://tasvideos.org/4239M) by FatRatKnight & link_7777, 14,268 frames: 1,064 faster. The route idea is theirs, all inputs are new; timed on different versions of the same core. **Plays on BizHawk's NesHawk core, not the default quickerNES** |
 | [Break Time: The National Pool Tour](nes/break-time/) | whole tour, shoot-offs skipped by holding Start (no codes) | 11:44.84 | 42,360 | [publication 4854M](https://tasvideos.org/4854M) by ShesChardcore, 55,476 frames: 13,116 faster, but **not like for like**: that run plays the five shoot-offs, which are about 8,780 of those frames. **Plays on BizHawk's NesHawk core, not the default quickerNES** |
 | [Willow](nes/willow/ace/) | 0:05.52 | 332 | **debug code + ACE:** a password turns on the debug switch, and the hit points on the screen run as code. [Publication 5147M](https://tasvideos.org/5147M) by TDrop (normal run, 52:52.66). Uses two controllers. **Plays on BizHawk's NesHawk core, not the default quickerNES;** works in Mesen 2.1.1, too |
+| [Arcana](snes/arcana/debug/) (SNES) | 1:44.93 | 6,306 | **debug code + ACE:** the known stage-select code, then the known shop glitch, credits warp without the last boss. [Publication 4841M](https://tasvideos.org/4841M) by Jiseed plays the whole game, another goal, 1:00:14.48. **Needs two gamepads and presses Up+Down together.** **Plays on BizHawk's BSNESv115+ core** |
 
 ## Arbitrary code execution and game end glitches
 
@@ -195,9 +196,10 @@ Runs that make an unmodified game execute its own memory, a typed password or th
 | [Swords and Serpents](nes/swords-and-serpents/ace/) | password + ACE, dragon not fought | 1:59.74 | 7,196 | our [data-only run](nes/swords-and-serpents/) with typed codes, where the dragon is fought, takes 2:09.79. No exact timing needed: 20 of 20 simulated players got the ending. None on TASVideos. **Plays on BizHawk's NesHawk core, not the default quickerNES;** works in Mesen 2.1.1, too |
 | [Catrap](gb/catrap/ace/) (Game Boy) | ACE typed as three passwords, no round solved | 2:04.16 | 7,416 | **you can type it yourself,** no exact timing needed. Not the fast way: the ordinary password R61H opens round 100, and solving that is probably faster. [Publication 4461M](https://tasvideos.org/4461M) by MattyXB and Alyosha solves all 100 rounds, another goal, 57:17.61. Plays on BizHawk's Gambatte core; works in Mesen 2.1.1, too |
 | [Child's Quest](nes/childs-quest/ace/) (Famicom) | password + ACE | 3:06.01 | 11,179 | the ending starts at 0:39.8. The known debug code is much faster: the ending starts on frame 249. **Plays on BizHawk's NesHawk core, not the default quickerNES** |
+| [Arcana](snes/arcana/ace/) (SNES) | ACE, credits warp with the known shop glitch, last boss not fought | 3:41.80 | 13,330 | does not fit Any% on speedrun.com, which ends with the last blow on the final boss. [Publication 4841M](https://tasvideos.org/4841M) by Jiseed plays the whole game, another goal, 1:00:14.48. Same folder: 13,138 frames, but it depends on the memory at power-on. **Needs two gamepads and presses Up+Down together.** **Plays on BizHawk's BSNESv115+ core;** works in Snes9x, too, with opposite directions allowed |
 | [Mr. Gimmick](nes/mr-gimmick/game-end-glitch/) (PAL) | game end glitch with sub-frame input, not ACE | 0:00.64 | 32 | none known. Changes the buttons many times within a frame, which no normal controller can. **Plays on BizHawk's SubNESHawk core** |
 
-ACE with a debug code: [Willow](nes/willow/ace/), see the debug code table above.
+ACE with a debug code: [Willow](nes/willow/ace/) and [Arcana](snes/arcana/debug/), see the debug code table above.
 
 ## Password runs
 
