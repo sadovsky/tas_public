@@ -1,6 +1,7 @@
 # Might and Magic III: Isles of Terra (SNES) - the mirror password BLASTOFF, 0:33.28 (2,000 frames)
 
-Tool-assisted run made by AI agents (Claude) under human direction.
+Tool-assisted run made by AI agents (Claude) under human direction. **Played
+with the SNES Mouse in port 2, no gamepad.**
 
 **This is not a normal run of the game.** A published password, spoken to a
 magic mirror in the first town, starts the ending. Nothing of the quest is
@@ -14,8 +15,8 @@ played, and the final score is 0.
 saved game, no Reset, no memory edits; the game is unmodified. It is not ACE
 and not a glitch: the game does what its own program says.
 
-**It is played with the SNES Mouse** in port 2. The game supports the mouse in
-every menu and for walking. The gamepad in port 1 is not used.
+**The mouse:** the game supports the SNES Mouse in its menus and for walking.
+The movie has a gamepad in port 1, but no button on it is ever pressed.
 
 **The password is not ours.** See Credits.
 
@@ -26,9 +27,11 @@ played or entered by a person.
 ## How the run works
 
 1. **New game.** The game does not read the buttons before the title, so the
-   first 760 frames are fixed. Then "Start new game" and "Yes". The ready-made
-   party stands in Fountain Head. The first view is drawn until about frame
-   1,350, and nothing can be done in that time.
+   first 760 frames are fixed. Then "Start new game", and "Yes" to the question
+   whether the saved game may be erased. The game always asks that, even if
+   there is no saved game. The ready-made party stands in Fountain Head. The
+   first view is drawn until about frame 1,350, and nothing can be done in that
+   time.
 2. **The walk,** 8 moves. The short way leads over a square with a fountain,
    which asks "Throw in a coin?". Clicking "No" costs about 20 frames; the way
    around it is two moves longer, about 70 frames.
@@ -70,9 +73,9 @@ briefly.
 **Verify it:** BizHawk 2.11.1, its own movie player, BSNESv115+ core (the movie
 header selects it and the mouse), power-on start, empty save memory · ROM:
 Might and Magic III - Isles of Terra (USA), SHA-1
-F09ADDFC729C6C3A000CE5ABED4B13EA3BBFDD6B (without a copier header). The movie
-file stops at the last click, and BizHawk may pause there: unpause it to see
-the ending.
+F09ADDFC729C6C3A000CE5ABED4B13EA3BBFDD6B (without a copier header). **The
+movie file stops at the last click, on frame 2,000. BizHawk pauses there:
+unpause it to see the ending.** The score comes about 11 seconds later.
 
 **Checks:** played in BizHawk to the score screen. In our own copy of the bsnes
 core it also reaches the score screen with other memory at power-on: save
