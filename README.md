@@ -229,6 +229,14 @@ Runs that type a password the game accepts, built from its own checksum rule, wi
 | [King's Quest V](nes/kings-quest-v/) | password, in effect a late save: last round of the duel played, final scene | 4:04.60 | 14,700 | [publication 4441M](https://tasvideos.org/4441M) by FractalFusion plays the whole game, 30:59.69. Not optimized. Same folder: a curiosity, a death titled THE END with 261 out of 260 points. **Plays on BizHawk's NesHawk core, not the default quickerNES** |
 | [The Adventures of Rad Gravity](nes/adventures-of-rad-gravity/) | password, last two fights played | 5:00.36 | 18,051 | [publication 2850M](https://tasvideos.org/2850M) by Blublu and Alyosha plays the whole game, 16:45.69. Not optimized. **Plays on BizHawk's NesHawk core, not the default quickerNES** |
 
+## For fun
+
+A run with a goal of its own. The frames are counted as exactly as in the others.
+
+| Game | Category | Time | Frames | Compared to |
+|---|---|---|---|---|
+| [Super Mario Bros.](nes/super-mario-bros/slowrun/) | slowrun, warpless: all 32 levels, no death, no Time Up, no pause | 85:53.68 | 309,730 | [publication 3728M](https://tasvideos.org/3728M) by HappyLee & Mars608, 18:36.78: 67:16.90 slower. A joke answer to the newest any% run. [Kosmic](https://www.youtube.com/watch?v=ww_rRwfIsB0) did a slowrun by hand in 2020, and two ideas in this one come from there. Parts of the movement come from three published movies, named in the README. **Plays on BizHawk's NesHawk core, not the default quickerNES** |
+
 Times count frames from power-on at the NES rate (60.0988 fps), or at
 the PAL rate (50.007 fps) for PAL cartridges, the Game Boy rate
 (59.7275 fps) or the Genesis rate (59.92 fps), except where a row says
