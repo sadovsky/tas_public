@@ -15,6 +15,8 @@ without the magic overflow glitch ("No MOG" on speedrun.com), 3 life bars. Norma
 and 3 life bars are what the game starts with; the options menu isn't opened.
 No codes, the game is unmodified. No continue is used.
 
+**Video:** [Golden Axe II (Genesis) TAS in 11:45](https://youtu.be/8dQSo6Pw0CQ)
+
 ## Next to a run played by a person
 
 The run we measured against at every step is
