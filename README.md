@@ -231,11 +231,12 @@ Runs that type a password the game accepts, built from its own checksum rule, wi
 
 ## For fun
 
-A run with a goal of its own. The frames are counted as exactly as in the others.
+Movies with goals of their own. The frames are counted as exactly as in the others.
 
 | Game | Category | Time | Frames | Compared to |
 |---|---|---|---|---|
 | [Super Mario Bros.](nes/super-mario-bros/slowrun/) | slowrun, warpless: all 32 levels, no death, no Time Up, no pause | 85:53.68 | 309,730 | [publication 3728M](https://tasvideos.org/3728M) by HappyLee & Mars608, 18:36.78: 67:16.90 slower. A joke answer to the newest any% run. [Kosmic](https://www.youtube.com/watch?v=ww_rRwfIsB0) did a slowrun by hand in 2020, and two ideas in this one come from there. Parts of the movement come from three published movies, named in the README. **Plays on BizHawk's NesHawk core, not the default quickerNES** |
+| [Vagrant Story](psx/vagrant-story/) (PlayStation) | glitch demonstration: a chest that never gets empty (item duplication), not a speedrun | 2:48:02.57 | 603,200 | Frames 1 to 259,400 are the first 72 minutes of [movie 6315M](https://tasvideos.org/6315M) by Darko; the inputs after that are ours. It doesn't make the game faster. **Plays on BizHawk 2.9.1's Nymashock core** |
 
 Times count frames from power-on at the NES rate (60.0988 fps), or at
 the PAL rate (50.007 fps) for PAL cartridges, the Game Boy rate
