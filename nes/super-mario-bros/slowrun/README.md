@@ -15,6 +15,8 @@ have it: Kosmic did a slowrun by hand in 2020, and two things in this run come
 from there. We also know of ways to waste more time. See "Could it be slower?"
 below.
 
+**Video:** [Super Mario Bros. Slowrun, tool-assisted: 85:53 without dying](https://youtu.be/Ve7aHhVJpZw)
+
 ## Rules
 
 1. All 32 levels, no warps.
