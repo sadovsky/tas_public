@@ -12,6 +12,8 @@ inputs begin after that.
 
 The game is unmodified: no cheat device, no memory edits, controller 1 only.
 
+**Video:** [Vagrant Story (PS1) Glitch: A Chest That Never Gets Empty (Item Duplication)](https://youtu.be/4IMH-y3vJpA)
+
 ## How the glitch works
 
 The bag has 64 places for small items, and one stack holds up to 100 of a kind.
