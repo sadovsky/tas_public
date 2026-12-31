@@ -60,7 +60,13 @@ good to about a tenth of a second. "End of" is the moment the stage is clear.
 5. **The last boss.** Dark Guld has 128 life. Four plain hits on arrival take
    12, then ten jump stabs take the rest, one about every 1.7 seconds, each as
    the boss gets up again. The skeletons the boss calls are left alone.
-6. **The ending** starts by itself.
+6. **One enemy never comes.** The game has places for four enemies at a time and
+   crosses the next one off its list before it looks for a free place. In stage
+   3, at frame 14,303, two heaps of bones and two living enemies hold all four,
+   so an enemy with 32 life never appears, and the way still opens. The search
+   ran into this by itself; we understood it only later, when we took the
+   game's code apart. We estimate it is worth 150 to 300 frames.
+7. **The ending** starts by itself.
 
 **Two lives are lost,** both by falling: at 3:53 in stage 3, into the water, and at
 9:14 in stage 6, into the hole (speedrun.com's clock). Tyris comes back after
