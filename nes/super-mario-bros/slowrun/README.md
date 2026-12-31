@@ -15,7 +15,7 @@ have it: Kosmic did a slowrun by hand in 2020, and two things in this run come
 from there. We also know of ways to waste more time. See "Could it be slower?"
 below.
 
-**Video:** [Super Mario Bros. Slowrun, tool-assisted: 85:53 without dying](https://youtu.be/Ve7aHhVJpZw)
+**Video:** [Super Mario Bros. Slowrun, tool-assisted: 85:53 without dying](https://youtu.be/Ve7aHhVJpZw) (7 minutes, the waiting in fast-forward) and [the whole 85:53 uncut](https://youtu.be/5qz9uUfS0fQ)
 
 ## Rules
 
