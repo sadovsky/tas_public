@@ -111,6 +111,10 @@ some of it may be known to them):
 
 One herb is used in Cason and one in the castle. The fight ends with 10 health.
 
+In the Passage of Death a skeleton's hit brings the game's darkness condition. From
+there to the second floor of the castle, about six minutes, the picture is almost
+black. That is the game, not a fault of the movie file.
+
 ## Checked
 
 - Movie file: `kings-field-ii-any.bk2`. Played from power-on in the movie player of BizHawk
