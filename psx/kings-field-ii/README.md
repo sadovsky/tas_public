@@ -11,6 +11,8 @@ Seath, and takes longer: 53:52 is the best time listed for it.
 This is the game called *King's Field III* in Japan. It is not the game sold as
 *King's Field* in the USA.
 
+**Video:** [King's Field II (PS1) TAS - any% in 34:41.5](https://youtu.be/LwvuFV2dvbY)
+
 | Run | Time | Version and machine |
 |---|---|---|
 | This run | 34:41.5 | USA, BizHawk 2.9.1 |
@@ -113,7 +115,11 @@ One herb is used in Cason and one in the castle. The fight ends with 10 health.
 
 In the Passage of Death a skeleton's hit brings the game's darkness condition. From
 there to the golden door on the castle's second floor, more than six minutes, the
-picture is almost black. That is the game, not a fault of the movie file.
+picture is almost black. That is the game, not a fault of the movie file. The video
+shows this part lit, with the real picture in a corner. The lit pictures come from
+short copies of the running game, made every 4 frames (one longer copy where the game
+stands still, as in talks) with the darkness effect switched off; the run itself is
+unchanged.
 
 ## Checked
 
