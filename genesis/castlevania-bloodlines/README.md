@@ -8,6 +8,8 @@ fight against Dracula, and then the game's own ending.
 
 Movie: [dracula-password-v2.bk2](dracula-password-v2.bk2)
 
+**Video:** [Castlevania: Bloodlines (Genesis) TAS: One Password, Straight to Dracula in 2:50](https://youtu.be/DtFun4YyWCo)
+
 **Category: password run** (John Morris, Easy). The password is typed on
 controller 1. No cheat device, no memory edits, no ACE, no reset. TASVideos does
 not accept runs that start from a password, so this belongs in a table of its own.
