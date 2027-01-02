@@ -13,8 +13,6 @@ Movie file: [worst-teammates-26922.bk2](worst-teammates-26922.bk2). It goes on t
 credits to the score table, presses Right there, and ends after the game has started over
 (54,704 frames).
 
-**Video:** VIDEO_LINK
-
 ## The rules we gave ourselves
 
 1. Two players, Arcade mode, 5 life bars (set in the options menu, with the controller).
@@ -100,8 +98,8 @@ so there is time left in this run.
 
 - speedrun.com has six categories for Golden Axe, and none is about hurting the partner
   (2027-01-01).
-- Web searches for two-player videos of this game on YouTube found normal playthroughs, and nothing
-  built on this idea. There may be one that we didn't find.
+- Web searches and four searches on YouTube itself for two-player videos of this game found
+  normal playthroughs, and nothing built on this idea. There may be one that we didn't find.
 
 ## Verify it
 
